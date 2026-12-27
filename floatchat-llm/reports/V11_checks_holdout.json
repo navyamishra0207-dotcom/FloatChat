@@ -1,0 +1,1354 @@
+[
+  {
+    "id": "0.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.979041499998857,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "71b0b951de34847f"
+    ],
+    "reused": false
+  },
+  {
+    "id": "1.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7224121000017476,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "d2bcb7cef00fc2a7"
+    ],
+    "reused": false
+  },
+  {
+    "id": "2.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5890586000004987,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "dbfe0b9db3f2666e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "3.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6200940999988234,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0909b8a7e6b8b815"
+    ],
+    "reused": false
+  },
+  {
+    "id": "4.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8097273999992467,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c10eefa7fd0d8a81"
+    ],
+    "reused": false
+  },
+  {
+    "id": "5.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6886094000001322,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "77c7016a3bdfe682"
+    ],
+    "reused": false
+  },
+  {
+    "id": "6.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.812937000000602,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "478e201a6830b9f3"
+    ],
+    "reused": false
+  },
+  {
+    "id": "7.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.5979367999989336,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f075dbe7a042264d"
+    ],
+    "reused": false
+  },
+  {
+    "id": "8.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.9338039999984176,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "513d54f295e4b952"
+    ],
+    "reused": false
+  },
+  {
+    "id": "9.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6370733999992808,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "736d41919b2132fc"
+    ],
+    "reused": false
+  },
+  {
+    "id": "10.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6250213000002987,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "320b57e6c06d6ca5"
+    ],
+    "reused": false
+  },
+  {
+    "id": "11.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5874870999996347,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "d4d44e0dd525d3c8"
+    ],
+    "reused": false
+  },
+  {
+    "id": "12.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7561733999991702,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "a3d56facc547bfbd"
+    ],
+    "reused": false
+  },
+  {
+    "id": "13.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6602892999999312,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7e9c22f2e7b759c0"
+    ],
+    "reused": false
+  },
+  {
+    "id": "14.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.2900826999994024,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "87647a406b01abbb"
+    ],
+    "reused": false
+  },
+  {
+    "id": "15.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.764678499999718,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "59100b8c7c8ddda2"
+    ],
+    "reused": false
+  },
+  {
+    "id": "16.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8586606999997457,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "6ca3d86036633615"
+    ],
+    "reused": false
+  },
+  {
+    "id": "17.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7961914999996225,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "50a5dcb92bf2d563"
+    ],
+    "reused": false
+  },
+  {
+    "id": "18.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8764150999995763,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "2a7fecbe91743a6e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "19.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6562138999997842,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "a5da8a7680333e9b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "20.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6304831999987073,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "04120c65c105a2ae"
+    ],
+    "reused": false
+  },
+  {
+    "id": "21.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.1998414999998204,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "02ed914acc46fe0f"
+    ],
+    "reused": false
+  },
+  {
+    "id": "22.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.044958400001633,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "1ccec73549100484"
+    ],
+    "reused": false
+  },
+  {
+    "id": "23.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7688382000014826,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97cc71c5726f67d9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "24.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6820532999990974,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "608e20ae8d851339"
+    ],
+    "reused": false
+  },
+  {
+    "id": "25.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6589454999993904,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "eeb3489ece648a7b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "26.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6453827999994246,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f40f929e48871ec6"
+    ],
+    "reused": false
+  },
+  {
+    "id": "27.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5262265000001207,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7d1449043df6384a"
+    ],
+    "reused": false
+  },
+  {
+    "id": "28.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6905397999998968,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0da8a71b442d5c33"
+    ],
+    "reused": false
+  },
+  {
+    "id": "29.0",
+    "category": "numeric",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.109502799999973,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "87dcbdc237ae665d"
+    ],
+    "reused": false
+  },
+  {
+    "id": "30.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.546992700001283,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "31.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.18983079999998154,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "32.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1676919999990787,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "33.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5308917999991536,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "34.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.2338196999990032,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "35.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.2090909999988071,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "36.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.22174120000090625,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "37.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.38667090000126336,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "38.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.21101099999941653,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "39.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1964884000008169,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "40.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.1920975000011822,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "41.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.16561879999972007,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "42.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.18396369999936724,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "43.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.21196039999995264,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "44.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.19415830000070855,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "45.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1854652999991231,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "46.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.20379610000054527,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "47.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.17157889999907638,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "48.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.17960629999834055,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "49.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 0,
+    "seconds": 0.17649170000004233,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "50.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.5997934000006353,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "1dcddeecded2ff17"
+    ],
+    "reused": false
+  },
+  {
+    "id": "50.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 4.40520160000051,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "17cf6ad4082128ef"
+    ],
+    "reused": false
+  },
+  {
+    "id": "50.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.2967007999995985,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7750e8567757352a"
+    ],
+    "reused": false
+  },
+  {
+    "id": "50.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.12788490000093589,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7750e8567757352a"
+    ],
+    "reused": true
+  },
+  {
+    "id": "51.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.955532399999356,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f9a571ccde9b8fbc"
+    ],
+    "reused": false
+  },
+  {
+    "id": "51.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.902448100001493,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "bb37e391668c3c9c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "51.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.7890071000001626,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "b15f134f2d64695e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "51.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.12575770000148623,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "b15f134f2d64695e"
+    ],
+    "reused": true
+  },
+  {
+    "id": "52.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8273969000001671,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "05c4e448570c322d"
+    ],
+    "reused": false
+  },
+  {
+    "id": "52.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7610957000015333,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "73a3bcaa6abc22c3"
+    ],
+    "reused": false
+  },
+  {
+    "id": "52.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7952007000003505,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f3b409dc2ac6efbb"
+    ],
+    "reused": false
+  },
+  {
+    "id": "52.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.11350669999956153,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f3b409dc2ac6efbb"
+    ],
+    "reused": true
+  },
+  {
+    "id": "53.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8276337000006606,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "21f0add5e4f91c69"
+    ],
+    "reused": false
+  },
+  {
+    "id": "53.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7527855000007548,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "926413b64a030bae"
+    ],
+    "reused": false
+  },
+  {
+    "id": "53.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6906278000005841,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "a62ff7836bfc74e0"
+    ],
+    "reused": false
+  },
+  {
+    "id": "53.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1379254999992554,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "a62ff7836bfc74e0"
+    ],
+    "reused": true
+  },
+  {
+    "id": "54.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6729369999993651,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f78a8737d58b184a"
+    ],
+    "reused": false
+  },
+  {
+    "id": "54.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7826031999993575,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "fa156b772f6a20be"
+    ],
+    "reused": false
+  },
+  {
+    "id": "54.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.6225886000011087,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "9732f479f322e1e0"
+    ],
+    "reused": false
+  },
+  {
+    "id": "54.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1001194000000396,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "9732f479f322e1e0"
+    ],
+    "reused": true
+  },
+  {
+    "id": "55.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5588749999988067,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7acc1183200bdb8c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "55.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5248759000005521,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "971cabbe1f3a97a5"
+    ],
+    "reused": false
+  },
+  {
+    "id": "55.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.5159530000000814,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f45ed39a6ab4e7bd"
+    ],
+    "reused": false
+  },
+  {
+    "id": "55.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.10270919999857142,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "f45ed39a6ab4e7bd"
+    ],
+    "reused": true
+  },
+  {
+    "id": "56.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8222208000006503,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "59691c455fdd8606"
+    ],
+    "reused": false
+  },
+  {
+    "id": "56.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8956433000003017,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "5888199991dfd2cf"
+    ],
+    "reused": false
+  },
+  {
+    "id": "56.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7466332000003604,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0ac231a939c2f4b1"
+    ],
+    "reused": false
+  },
+  {
+    "id": "56.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1335280999992392,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0ac231a939c2f4b1"
+    ],
+    "reused": true
+  },
+  {
+    "id": "57.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.400121200000285,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "e06fb1233f8e21af"
+    ],
+    "reused": false
+  },
+  {
+    "id": "57.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.996709600000031,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "111495bde5d1f4c9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "57.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.563331700001072,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "552918c0aac5bdfb"
+    ],
+    "reused": false
+  },
+  {
+    "id": "57.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.15653220000058354,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "552918c0aac5bdfb"
+    ],
+    "reused": true
+  },
+  {
+    "id": "58.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.9082364000005327,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "6616fed3814b58a7"
+    ],
+    "reused": false
+  },
+  {
+    "id": "58.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.3810155000010127,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "5058fd5fcb16e272"
+    ],
+    "reused": false
+  },
+  {
+    "id": "58.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.2497058999997535,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "5850d0fcc31d33a9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "58.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.12495169999965583,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "5850d0fcc31d33a9"
+    ],
+    "reused": true
+  },
+  {
+    "id": "59.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8528384999990521,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "02788185387f577c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "59.1",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.1523785000008502,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0acb949c7bafef66"
+    ],
+    "reused": false
+  },
+  {
+    "id": "59.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8861127000000124,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "79e9f2b162e7f20a"
+    ],
+    "reused": false
+  },
+  {
+    "id": "59.3",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.12175610000122106,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "79e9f2b162e7f20a"
+    ],
+    "reused": true
+  },
+  {
+    "id": "60.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.1530297999997856,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "61.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.19170580000172777,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "62.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.2304519999997865,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "63.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.13960190000034345,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "64.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.10930480000024545,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "65.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.16665509999984351,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "66.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.12460269999974116,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "67.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.17231449999962933,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "68.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.20686550000027637,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "69.0",
+    "category": "challenge",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.18988890000036918,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  }
+]

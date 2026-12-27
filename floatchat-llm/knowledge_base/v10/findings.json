@@ -1,0 +1,84 @@
+[
+  {
+    "tags": [
+      "temperature",
+      "monsoon",
+      "upwelling",
+      "Arabian Sea",
+      "Bay of Bengal",
+      "rainfall",
+      "freshwater"
+    ],
+    "scope": "both",
+    "anchor": "While the southwesterlies produce some of the strongest coastal upwelling off Somalia and cool the Arabian Sea, the Bay of Bengal remains warm and largely above the convective threshold (28 °C) owing to the freshwater input from rainfall and rivers discharging into the bay",
+    "finding": "During the southwest monsoon, upwelling off Somalia cools parts of the Arabian Sea. In the Bay of Bengal, freshwater from rain and rivers helps the surface stay warm."
+  },
+  {
+    "tags": [
+      "freshwater",
+      "temperature",
+      "barrier layer",
+      "Bay of Bengal",
+      "stratification",
+      "mixing",
+      "rainfall"
+    ],
+    "scope": "bay",
+    "anchor": "The freshwater input creates a shallow density stratification (barrier layer) within the temperature mixed layer and thereby weakens the upwelling of cold water from the thermocline.",
+    "finding": "Freshwater can create a shallow density boundary within a layer of nearly uniform temperature. This barrier makes it harder for colder water from the thermocline to reach the surface."
+  },
+  {
+    "tags": [
+      "upwelling",
+      "wind",
+      "monsoon",
+      "Arabian Sea",
+      "Somalia",
+      "Oman",
+      "circulation"
+    ],
+    "scope": "arabian",
+    "anchor": "The southwesterlies are favourable for upwelling along the western boundary of the north Indian Ocean, particularly along the coast of Somalia and Oman.",
+    "finding": "Southwesterly winds favour coastal upwelling along Somalia and Oman."
+  },
+  {
+    "tags": [
+      "temperature",
+      "season",
+      "flux",
+      "Arabian Sea",
+      "Bay of Bengal",
+      "heat",
+      "upwelling"
+    ],
+    "scope": "both",
+    "anchor": "In the Bay of Bengal and Arabian Sea, surface heat fluxes dominate the seasonal cycle of SST, with the exception of the upwelling zone along the western boundary of the Arabian Sea",
+    "finding": "The contrast varies with place and season. Across much of both seas, heat exchange at the surface drives the seasonal temperature cycle. The western Arabian Sea upwelling zone is an important exception."
+  },
+  {
+    "tags": [
+      "nutrient",
+      "mixing",
+      "freshwater",
+      "Bay of Bengal",
+      "stratification",
+      "productivity"
+    ],
+    "scope": "bay",
+    "anchor": "In the Bay of Bengal, the large freshwater input gives rise to enhanced stratification that inhibits upwelling and wind mixing and therefore nutrient supply to surface waters",
+    "finding": "In the Bay of Bengal, freshwater strengthens stratification. By limiting upwelling and wind mixing, that stratification can reduce nutrient delivery to surface waters."
+  },
+  {
+    "tags": [
+      "wind",
+      "equator",
+      "Wyrtki",
+      "jet",
+      "current",
+      "circulation"
+    ],
+    "scope": "equator",
+    "anchor": "The westerly winds force strong eastward jets in the top 100 m along the Equator that are known as spring and autumn Wyrtki Jets",
+    "finding": "Westerly winds drive the eastward Wyrtki jets in the upper 100 m of the equatorial Indian Ocean in spring and autumn."
+  }
+]

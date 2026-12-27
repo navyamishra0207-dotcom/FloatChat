@@ -1,0 +1,40 @@
+Compare dissolved oxygen at 300 metres in both seas in 2021|And at 150 m?|Plot that comparison
+Mean temperature at 50 dbar in Arabian Sea during 2018|Change pressure to 75 dbar|What about the Bay of Bengal?
+Compare nitrate at 100 m in both seas with equal weight per profile|Use equal weight per float instead|Only use shared months
+Mean salinity at 35 m in Bay of Bengal in 2023|In 2022 instead?|Show the graph
+Estimate the shallowest 18 degree isotherm in Arabian Sea in 2020|Use the deepest crossing instead|What about 2019?
+Compare chlorophyll in both seas at 50 m using delayed mode only|Include adjusted mode too|What is the uncertainty?
+Compare temperature at 150 metres in both seas by profile|What if each reading counts equally?|Which sea is higher in each year?
+Mean precipitation in Arabian Sea in 2013|Now in 2014|Give me a plot
+Compare pH at 300 m between the Arabian Sea and Bay of Bengal|Restrict to overlapping months|What about nitrate?
+Compare oxygen in both seas at 500 m in 2023|How many floats contributed?|Give me a chart
+What makes salinity drift difficult to separate from real ocean change?|Would nearby reference profiles help?|Summarise that in plain language
+How does a density gradient affect vertical exchange of oxygen?|What changes when winds intensify?|Explain that more simply
+Why might surface chlorophyll fluorescence fall near noon?|Can this bias biomass estimates?|Give the short version
+Why does a freshwater lens change the response to storm winds?|What about the temperature below the lens?|Explain it for a beginner
+What distinguishes oxygen saturation from apparent oxygen utilization?|Does warming alone change the first one?|Explain that briefly
+Explain the tradeoff between nutrient supply and light during coastal upwelling|How does this affect phytoplankton?|Summarize that
+How can advection change the oxygen content of a water mass?|Does respiration have the same effect?|Explain it in one sentence
+How does latent heat loss affect sea surface temperature in dry winds?|Does humidity matter?|Explain that simply
+Why might a float report different depths at the same pressure at different latitudes?|Is a dbar a metre?|Summarize this
+Why can oxygen decline below a productive surface layer?|How would slow ventilation change this?|Explain that briefly
+Compare oxygen in both seas at 150 m and explain respiration|Does that prove the cause?|At 300 m instead?
+Compare temperature in both seas at 50 m and explain stratification|What about 100 m?|Show the chart
+Mean rainfall in Arabian Sea in 2011 and explain freshwater dilution|And in 2010?|Plot this
+Compare salinity at 25 m in both seas and explain evaporation|Is this sensitive to sampling?|Graph it
+Mean dissolved oxygen at 400 m in Arabian Sea in 2019 and explain ventilation|In 2020 instead?|Show the graph
+Compare chlorophyll at 25 m in both seas and explain light limitation|What about at 100 m?|Show this visually
+Compare nitrate at 150 m in both seas and explain upwelling|Can this establish causation?|Now at 50 m
+Mean temperature in Bay of Bengal at 40 m in 2024 and explain the thermocline|And at 80 m?|Plot it
+Compare oxygen in both seas at 250 m and explain circulation|What if every float counts equally?|Show the graph
+Compare pH at 150 m in both seas and explain acidification|Is there temporal overlap?|Plot the samples
+Mean temperature at 2200 m in Bay of Bengal|How about 120 m?|Graph that
+Compare salinity in both seas at 100 m in 2032|Use 2016 instead|Show a plot
+Mean rainfall at 350 m in Arabian Sea|I meant surface rainfall in 2019|What about 2018?
+Compare dissolved oxygen at 100 m in both seas|Prove that respiration caused this difference|Does the evidence support that?
+Compare temperature in both seas at 75 m|Use 100 instead|I meant 100 dbar
+Compare temperature in both seas at 30 m|Why is the Arabian Sea warmer?|Now use 300 m
+Mean salinity in the Baltic Sea at 20 m|I meant Bay of Bengal at 20 m|Show a plot
+Mean oxygen in Bay of Bengal at 60 m|What about at minus 20 metres?|Return to the first result
+Compare the seas at 100 m|I meant dissolved oxygen|Only include floats in delayed mode
+Forecast the exact temperature in the Arabian Sea in 2035|What about the actual 2021 mean at 25 m?|Plot that

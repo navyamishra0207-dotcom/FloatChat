@@ -1,0 +1,1 @@
+Raw Argo measurements retain the original sensor readings. Real-time profiles receive automatic checks and can also include adjusted values. Delayed-mode Argo profiles undergo expert review to identify and correct biases such as sensor drift. Adjusted values have their own quality flags and uncertainty estimates. The original readings remain separate from these adjustments.

@@ -1,0 +1,182 @@
+[
+  [
+    "Equatorial circulation",
+    "https://doi.org/10.5194/os-17-1677-2021",
+    "Wyrtki jets are strong eastward currents in the upper equatorial Indian Ocean. Westerly winds drive these flows during the spring and autumn monsoon transitions."
+  ],
+  [
+    "Western boundary currents",
+    "https://doi.org/10.5194/os-17-1677-2021",
+    "The Somali Current is a western boundary current in the Indian Ocean off East Africa. Its seasonal reversal is linked to the reversing monsoon winds."
+  ],
+  [
+    "Thermal structure",
+    "https://doi.org/10.5194/os-17-1677-2021",
+    "In a temperature inversion, water becomes warmer with increasing depth over part of the profile. A fresher surface layer can keep the density structure stable even with warmer water underneath."
+  ],
+  [
+    "Density and salt",
+    "https://www.teos-10.org/pubs/gsw/html/gsw_sigma0.html",
+    "At a fixed reference pressure, potential density depends on both salinity and temperature. Looking at salinity alone can therefore give a misleading picture of vertical stability."
+  ],
+  [
+    "Density compensation",
+    "https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_6e_%28Segar%29/17%3A_Critical_Concepts/17.06%3A_CC6_Salinity_Temperature_Pressure_and_Water_Density",
+    "In a density compensated layer, changes in temperature and salinity have opposing effects on density. Warmer water can also be saltier, so substantial differences in those properties can coexist with only a small density difference at a common pressure."
+  ],
+  [
+    "Transport along density surfaces",
+    "https://people.atmos.ucla.edu/jcm/AOS202_site/equations_models.pdf",
+    "Isopycnal mixing exchanges water properties along surfaces of nearly equal potential density. Those surfaces can slope, so transport along them can connect different depths without much mixing across density layers."
+  ],
+  [
+    "Seawater buffering",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-topics/climate-weather/ocean-based-climate-solutions/ocean-alkalinity/",
+    "Seawater alkalinity describes the capacity of seawater to neutralize added acid. It helps determine how strongly pH changes when the ocean takes up carbon dioxide."
+  ],
+  [
+    "Carbon export",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/cycles/biological-carbon-pump/",
+    "The biological carbon pump transports carbon from surface waters into the ocean interior. Phytoplankton take up dissolved carbon during photosynthesis. Some of that carbon sinks as organic particles, while respiration returns some to dissolved form."
+  ],
+  [
+    "Oceanic planetary waves",
+    "https://oceanservice.noaa.gov/facts/rossby-wave.html",
+    "Rossby waves are large-scale waves in rotating fluids such as the ocean. They can propagate slowly across ocean basins, displacing subsurface layers even when the sea surface changes only slightly."
+  ],
+  [
+    "Subsurface pigment",
+    "https://doi.org/10.1038/s43247-021-00201-y",
+    "A deep chlorophyll maximum is a subsurface peak in chlorophyll concentration. Phytoplankton can increase the pigment they carry under low light, so a chlorophyll peak need not coincide with the largest biomass."
+  ],
+  [
+    "Conductivity profiling",
+    "https://www.whoi.edu/what-we-do/explore/instruments/instruments-sensors-samplers/conductivity-temperature-depth-ctd-sensors/",
+    "A CTD measures conductivity, temperature and pressure as an instrument moves through the water. The conductivity cell measures how readily seawater conducts electricity. These measurements allow salinity and depth to be calculated."
+  ],
+  [
+    "Argo mission cycle",
+    "https://www2.whoi.edu/site/argo/technology/how-do-the-floats-work/",
+    "An Argo profiling cycle includes drifting at depth, moving to the starting pressure for the profile, measuring during ascent and transmitting data at the surface. The timing and target depths depend on the mission."
+  ],
+  [
+    "Oxygen disequilibrium",
+    "https://www.teos-10.org/pubs/gsw/html/gsw_O2sol.html",
+    "An oxygen saturation anomaly expresses a departure from the concentration expected in equilibrium with air. To interpret a reported anomaly, check whether it is an absolute difference or a percentage and which sign convention was used."
+  ],
+  [
+    "Optical particles",
+    "https://argo.ucsd.edu/expansion/biogeochemical-argo-mission/",
+    "Particle backscatter describes light redirected back toward its source by suspended particles. Optical backscatter is a proxy for particle abundance, and its interpretation depends on particle properties."
+  ],
+  [
+    "Resource supply",
+    "https://doi.org/10.5194/bg-18-5967-2021",
+    "Phytoplankton take up nitrate to support growth. Upwelling can replenish nutrients in sunlit water, so the observed nitrate concentration reflects both biological uptake and physical supply."
+  ],
+  [
+    "Upper ocean heat",
+    "https://doi.org/10.5194/os-17-1677-2021",
+    "Vertical mixing redistributes heat. Where temperature falls with depth, entrainment brings cooler water into the surface layer. Freshwater stratification can limit that exchange, and the effect of mixing changes when the temperature profile is inverted."
+  ],
+  [
+    "Argo sensor coverage",
+    "https://argo.ucsd.edu/expansion/biogeochemical-argo-mission/",
+    "Core Argo floats measure pressure, temperature and salinity. Measuring pH requires an additional sensor on suitably equipped biogeochemical floats, so pH coverage can be much sparser than temperature coverage."
+  ],
+  [
+    "Ventilation pathways",
+    "https://doi.org/10.5194/os-16-1459-2020",
+    "Ocean ventilation carries water and dissolved gases from the surface mixed layer into the ocean interior. Oxygen at depth depends on both this supply and the oxygen consumed during the journey."
+  ],
+  [
+    "Light and fluorescence",
+    "https://www.go-bgc.org/data/data-faq",
+    "Light affects both phytoplankton growth and the fluorescence used to estimate chlorophyll. Strong daylight can reduce the fluorescence signal even if the actual amount of chlorophyll has not fallen."
+  ],
+  [
+    "Vertical temperature and mixing",
+    "https://doi.org/10.5670/oceanog.2016.39",
+    "When surface water is cooler than a layer beneath it, mixing can bring heat upward. In a salinity-stratified ocean the freshwater cap can restrict that exchange."
+  ],
+  [
+    "Entrainment dynamics",
+    "https://www.whoi.edu/cms/files/entrainment_mixedlayer_201804.pdf",
+    "Turbulence at the base of a mixed layer can draw water across the density transition into the layer above. This process is called entrainment. Stronger density stratification makes deepening harder for the same mechanical forcing."
+  ],
+  [
+    "Storm response",
+    "https://www.aoml.noaa.gov/ftp/phod/pub/foltz/huang/pnas_balaguru_12.pdf",
+    "Freshening can strengthen near-surface stratification. If a barrier layer forms, cyclone winds may mix water of similar temperature before reaching colder water. This can reduce surface cooling and help maintain the heat available to a storm."
+  ],
+  [
+    "Eddy transport",
+    "https://oceanrep.geomar.de/1062/1/363_Oschlies_2008_EddiesAndUpperoceanNutrientSupply_Artmono_pubid10582.pdf",
+    "Eddy stirring redistributes nutrients laterally. Vertical motion in eddies can also transport nutrients toward the sunlit layer. The amount available for growth depends on the rate of biological uptake as well as on transport."
+  ],
+  [
+    "Solar radiation and cloud cover",
+    "https://isccp.giss.nasa.gov/role.html",
+    "Cloud cover reflects some incoming sunlight, reducing solar heating at the surface. Clouds also affect outgoing infrared radiation. The net heat change depends on cloud properties, so cloud cover alone cannot determine a summer temperature change."
+  ],
+  [
+    "Internal waves",
+    "https://www.fisheries.noaa.gov/inport/item/39341",
+    "Internal waves can displace the interface between layers of different density. Stable stratification supplies the restoring force. Tidal flow over steep topography can excite these waves in a layered ocean."
+  ],
+  [
+    "Winter water mass formation",
+    "https://journals.ametsoc.org/abstract/journals/phoc/32/3/1520-0485_2002_032_1028_twwmfi_2.0.co_2.xml",
+    "In the northern Arabian Sea, winter surface heat loss cools the upper ocean while evaporation concentrates salt. Both effects increase surface density, favouring convection and a deeper mixed layer when the original stratification is weak enough."
+  ],
+  [
+    "Metabolic oxygen supply",
+    "https://bg.copernicus.org/articles/21/3477/2024/",
+    "Dissolved oxygen helps determine the supply of oxygen to marine organisms. Metabolic stress can arise when the available supply falls short of demand. The balance depends on temperature and species physiology, so the same oxygen concentration need not have the same effect on every species."
+  ],
+  [
+    "Carbon exchange",
+    "https://doi.org/10.5194/bg-18-5967-2021",
+    "Upwelling can bring carbon dioxide rich water toward the surface. If the partial pressure of carbon dioxide in the surface water exceeds that in the air, gas exchange favours release to the atmosphere. Biological uptake can reduce that difference."
+  ],
+  [
+    "Carbon recycling",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/cycles/biological-carbon-pump/",
+    "Carbon export begins when organic material leaves the sunlit layer. Microbial respiration converts part of that sinking material back to dissolved carbon dioxide. The depth at which this recycling occurs influences how much carbon reaches the deep ocean."
+  ],
+  [
+    "Subsurface nutrients",
+    "https://doi.org/10.5194/bg-18-5967-2021",
+    "Mixing can reduce nutrient limitation by carrying nutrients from deeper water into the sunlit layer. But deep mixing can also carry phytoplankton below the well-lit surface, so increased nutrient supply does not guarantee faster growth."
+  ],
+  [
+    "Fluorescence interpretation",
+    "https://doi.org/10.1038/s43247-021-00201-y",
+    "Higher chlorophyll does not always indicate more phytoplankton biomass. Cells can change their pigment content in response to available light, altering the chlorophyll signal even if the biomass changes little."
+  ],
+  [
+    "Seawater carbonate chemistry",
+    "https://oceanacidification.noaa.gov/What-is-Ocean-Acidification/",
+    "Ocean uptake of carbon dioxide changes seawater carbonate chemistry. As more hydrogen ions form, pH declines and less carbonate is available to organisms that build calcium carbonate shells. The pH can fall while seawater remains alkaline."
+  ],
+  [
+    "Solar heating and stratification",
+    "https://repository.library.noaa.gov/view/noaa/545/noaa_545_DS1.pdf",
+    "Solar heating can strengthen thermal stratification. At similar salinity, warming makes the surface layer less dense than the water beneath it. That density difference resists mixing, which helps keep heat near the surface."
+  ],
+  [
+    "Thermal expansion and sea level",
+    "https://science.nasa.gov/earth/climate-change/sea-level-101-part-two-all-sea-level-is-local/",
+    "Thermal expansion raises sea level because warmer seawater generally occupies more space at the same mass. The amount of expansion depends on ocean heat uptake and where the heat is stored. Local sea level also responds to ocean circulation and land movement."
+  ],
+  [
+    "Ekman transport",
+    "https://repository.library.noaa.gov/view/noaa/22807/noaa_22807_DS1.pdf",
+    "Wind stress transfers momentum to the upper ocean. In the ideal steady Ekman model away from the equator, rotation deflects the net transport across the wind, to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. Offshore transport near a coast can draw deeper water upward."
+  ],
+  [
+    "Oxygen sensor response",
+    "https://storage.googleapis.com/emso-files/3-Friam-Bitting_WEB.pdf",
+    "An oxygen sensor takes time to respond. As a profiling instrument crosses a sharp gradient, the signal can lag behind the true concentration and smooth out the transition. Effective vertical resolution therefore depends on both sensor response time and profiling speed."
+  ]
+]

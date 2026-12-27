@@ -1,0 +1,1 @@
+An Argo float changes its buoyancy by moving oil between an internal reservoir and an external bladder. Pumping oil into the bladder increases the float’s volume without changing its mass, so its density decreases and it rises. Moving oil back inside increases the float’s density so it sinks.

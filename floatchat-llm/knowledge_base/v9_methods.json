@@ -1,0 +1,148 @@
+[
+  [
+    "Marine species distribution surveys",
+    "https://www.epa.gov/sites/default/files/2021-03/documents/marine-species_tech-doc.pdf",
+    "Warming can shift suitable habitat for fish toward cooler waters, sometimes farther poleward or deeper. North American trawl surveys measure shifts in the distribution of populations. That differs from tracking individual migration routes. Local migration in the northern Indian Ocean would require regional biological observations alongside temperatures.",
+    [
+      "fish|marine species",
+      "migrat|range shift|distribution",
+      "temperature|warm|climate"
+    ]
+  ],
+  [
+    "Aggregation and Simpson's paradox",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3740239/",
+    "A pooled correlation combines differences between groups with variation inside each group. If group averages move together strongly enough, the pooled correlation can have the opposite sign to the within-group correlations. For an ocean profile, compare pairs within depth bands before interpreting an all-depth relationship. A reversal alone does not identify a physical cause.",
+    [
+      "correlat|association",
+      "depth|pool|aggregat|subgroup|revers"
+    ]
+  ],
+  [
+    "Assessing causality and confounding",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224774/",
+    "An observed association alone cannot prove causation. Other factors may influence both variables, and changes in sampling can alter the relationship. Testing a proposed cause requires checking alternative explanations, timing and independent evidence for the mechanism.",
+    [
+      "prove|establish|infer",
+      "caus|causal"
+    ]
+  ],
+  [
+    "Ocean evaporation and air-sea humidity",
+    "https://www.whoi.edu/fileserver.do?id=117324&p=132469&pt=2",
+    "Evaporation depends on the humidity contrast between the sea surface and the air above it. With sea temperature and wind held fixed, moister air reduces the contrast and usually slows evaporation. Changes in wind or surface temperature can offset that effect.",
+    [
+      "humidity|humid air",
+      "evaporat"
+    ]
+  ],
+  [
+    "TEOS-10 Practical Salinity",
+    "https://www.teos-10.org/pubs/gsw/html/gsw_SP_from_C.html",
+    "Practical Salinity is inferred from conductivity. The conversion accounts for in-situ temperature and sea pressure because conductivity depends on both as well as on salt content. Using surface pressure for a deep measurement can therefore change the inferred salinity. The TEOS-10 conversion takes sea pressure in decibars.",
+    [
+      "salinity",
+      "pressure|conductivity"
+    ]
+  ],
+  [
+    "GO-BGC nitrate quality control",
+    "https://www.go-bgc.org/data/data-faq",
+    "A negative nitrate estimate need not indicate a failed sensor. Measurement noise around a concentration near zero produces estimates on both sides of zero. Removing only the negative estimates can bias the average upward. Replacing negative values with zero also raises the mean whenever any negative values are present. Check adjustment history and quality flags before interpreting a persistent offset.",
+    [
+      "nitrate",
+      "negative|below zero|offset|noise"
+    ]
+  ],
+  [
+    "Sea pressure and vertical coordinates",
+    "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_z_from_p.html",
+    "TEOS-10 converts sea pressure in decibars to height using latitude. Depth in metres is the negative of that height. A decibar measures pressure, so treating it as exactly one metre ignores the latitude dependence of the conversion.",
+    [
+      "pressure|dbar|decibar",
+      "latitude|depth|metre|meter|height"
+    ]
+  ],
+  [
+    "Oxygen reference quantities",
+    "https://www.ncei.noaa.gov/sites/default/files/2020-04/woa09_vol3_text.pdf",
+    "Percent oxygen saturation compares measured oxygen with its equilibrium concentration as a percentage. Apparent oxygen utilization (AOU) subtracts measured oxygen from that equilibrium concentration. This deficit is only an estimate of oxygen use because the starting water may not have been at equilibrium.",
+    [
+      "oxygen|aou",
+      "apparent oxygen|utili[sz]ation|aou|percent saturation"
+    ]
+  ],
+  [
+    "Oxygen transport and consumption",
+    "https://doi.org/10.5194/bg-9-5095-2012",
+    "Advection moves water and its oxygen with currents. It can bring either oxygen-rich or oxygen-poor water into a region. Respiration consumes oxygen locally. In the Arabian Sea, monsoon currents change the supply seasonally, while eddies also transport oxygen into the oxygen minimum zone.",
+    [
+      "oxygen|ventilation",
+      "advec|current|transport|circulation"
+    ]
+  ],
+  [
+    "Surface heat exchange",
+    "https://www.noaa.gov/jetstream/max-what-cycle",
+    "Evaporation carries heat away from the sea surface. Dry air can take up more water vapour than humid air at the same temperature. Wind carries vapour away, allowing further evaporation. This cooling is one contribution to surface temperature change.",
+    [
+      "evapor|latent heat|humidity",
+      "dry|heat|humid|cool|vapour|vapor"
+    ]
+  ],
+  [
+    "Reference measurements for Argo",
+    "https://argo.ucsd.edu/data/how-to-use-argo-files/",
+    "A slow sensor drift can resemble a change in ocean salinity. Delayed-mode checks compare float measurements with high-quality reference observations to assess calibration. The quality flag, adjustment and reported error help users judge whether a value is suitable for their analysis.",
+    [
+      "salinity|float|argo|drift",
+      "drift|calibrat|reference (?:profile|measurement|observation)"
+    ]
+  ],
+  [
+    "Ventilation and oxygen demand",
+    "https://doi.org/10.3389/fmars.2023.1122043",
+    "Microbes consume oxygen as they break down sinking organic matter. If ventilation replaces oxygen slowly, this demand can leave very little oxygen below the productive surface layer. In the Arabian Sea, seasonal blooms and sluggish circulation both contribute to the oxygen minimum zone.",
+    [
+      "oxygen|ventilat",
+      "respir|ventilat|productive|sinking|microb|decompos"
+    ]
+  ],
+  [
+    "Density structure and wind mixing",
+    "https://doi.org/10.1029/2000JC000679",
+    "Freshwater lowers surface density and makes it harder for wind to mix surface water with the water beneath it. During the summer monsoon, stratification and weaker winds can restrict mixing in the Bay of Bengal compared with the Arabian Sea.",
+    [
+      "freshwater|stratifi|density",
+      "wind|mixing|lens|storm"
+    ]
+  ],
+  [
+    "Stratification and subsurface oxygen",
+    "https://www.ipcc.ch/srocc/chapter/chapter-5/",
+    "A stable density gradient can restrict vertical mixing. This reduces one route by which oxygen from near the surface reaches deeper water. Respiration can still consume oxygen below the surface. Wind can promote mixing, but the response depends on the strength of stratification and other routes of ventilation.",
+    [
+      "oxygen|ventilation",
+      "density|stratifi|vertical exchange"
+    ]
+  ],
+  [
+    "Phytoplankton resource limitation",
+    "https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton/",
+    "Phytoplankton need light for photosynthesis as well as nutrients for growth. Upwelling can supply nutrients such as nitrate, but growth can still be light limited if cells spend too little time in sunlit water.",
+    [
+      "light",
+      "limitation|limit|nutrient|phytoplankton|chlorophyll|upwelling"
+    ]
+  ],
+  [
+    "Oxygen concentration and percent saturation",
+    "https://water.usgs.gov/water-resources/software/DOTABLES/",
+    "At fixed salinity and atmospheric pressure, warming lowers the oxygen concentration at equilibrium. Percent saturation divides the actual concentration by that equilibrium value and multiplies by 100. If oxygen concentration stays fixed during warming, percent saturation increases. If the water remains in equilibrium, it stays at 100 percent.",
+    [
+      "oxygen|solubility",
+      "warming|warm water|temperature",
+      "saturation|percent|equilibrium"
+    ]
+  ]
+]

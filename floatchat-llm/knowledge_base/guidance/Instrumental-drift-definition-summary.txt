@@ -1,0 +1,1 @@
+Sensor drift is a gradual or incremental change in what an instrument reports because its measurement properties change over time. Unlike a real change in the quantity being measured, drift can change a sensor reading even when that quantity stays constant. For a temperature sensor this distinction is between a changing instrument response and a changing temperature.

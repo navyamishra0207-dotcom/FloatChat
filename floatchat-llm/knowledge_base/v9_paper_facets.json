@@ -1,0 +1,57 @@
+[
+  {
+    "url": "https://bg.copernicus.org/articles/11/3819/2014/bg-11-3819-2014.pdf",
+    "page": 13,
+    "concepts": [
+      "bay of bengal",
+      "wind",
+      "runoff|river|freshwater|rain|stratif",
+      "mix|mixed layer"
+    ],
+    "required": [
+      "wind",
+      "mix",
+      "stratif|density|dense"
+    ],
+    "support": [
+      "freshwater influx from the adjoining rivers",
+      "unable to break the stratification and initiate deep wind mixing"
+    ],
+    "finding": "Wind can stir surface water, but the density contrast created by freshwater can limit how deeply that stirring reaches. In the northern Bay of Bengal, one study found that even strong winds failed to overcome the stratification."
+  },
+  {
+    "url": "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+    "page": 3,
+    "concepts": [
+      "barrier layer",
+      "mixed layer",
+      "salinity|shallow|thermocline|stratification"
+    ],
+    "required": [
+      "thermocline",
+      "salinity"
+    ],
+    "support": [
+      "A salinity-stratified mixed layer",
+      "defined as the region between the mixed layer and the thermocline"
+    ],
+    "finding": "Mixed-layer depth alone cannot establish a barrier layer. Check whether salinity stratification makes the density-defined mixed layer shallower than the top of the thermocline. The intervening water forms the barrier layer."
+  },
+  {
+    "url": "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf",
+    "page": 2,
+    "concepts": [
+      "oxygen|omz",
+      "ventilat",
+      "arabian sea|both seas|both basins"
+    ],
+    "required": [
+      "remineral|respirat|consum",
+      "ventilat"
+    ],
+    "support": [
+      "oxygen demand (remineralization) and supply (ventilation)"
+    ],
+    "finding": "In the Arabian Sea oxygen minimum zone, ventilation supplies oxygen while microbial breakdown of organic matter consumes it. If demand stays similar, slower replenishment can leave less oxygen at depth. A concentration difference alone cannot separate the two effects."
+  }
+]

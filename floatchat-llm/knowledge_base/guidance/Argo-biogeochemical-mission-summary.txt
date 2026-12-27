@@ -1,0 +1,1 @@
+Biogeochemical Argo (BGC-Argo) extends ordinary profiling floats with instruments for observing chemical, biological and optical properties in the ocean. BGC-Argo floats can observe dissolved oxygen, pH and nitrate. Other measurements include chlorophyll, light travelling down through the water column and suspended particles.

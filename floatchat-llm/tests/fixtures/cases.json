@@ -1,0 +1,1867 @@
+[
+  {
+    "id": 1,
+    "q": "Why can measuring chlorophyll from fluorescence be misleading under strong sunlight?",
+    "kind": "science"
+  },
+  {
+    "id": 2,
+    "q": "How do Argo floats change buoyancy to rise and sink?",
+    "kind": "science"
+  },
+  {
+    "id": 3,
+    "q": "What is a thermocline and how does temperature vary through it?",
+    "kind": "science"
+  },
+  {
+    "id": 4,
+    "q": "Why does rainfall help form a stable layer in the Bay of Bengal?",
+    "kind": "science"
+  },
+  {
+    "id": 5,
+    "q": "How does microbial respiration affect Arabian Sea oxygen?",
+    "kind": "science"
+  },
+  {
+    "id": 6,
+    "q": "What does the Argo DATA_MODE field represent?",
+    "kind": "science"
+  },
+  {
+    "id": 7,
+    "q": "Why are delayed mode salinity measurements useful for detecting sensor drift?",
+    "kind": "science"
+  },
+  {
+    "id": 8,
+    "q": "How do Argo floats transmit their profiles to shore?",
+    "kind": "science"
+  },
+  {
+    "id": 9,
+    "q": "How does a barrier layer affect vertical heat exchange in the Bay of Bengal?",
+    "kind": "science"
+  },
+  {
+    "id": 10,
+    "q": "Why does river discharge influence salinity in the northern Bay of Bengal?",
+    "kind": "science"
+  },
+  {
+    "id": 11,
+    "q": "What is a BGC-Argo float and which chemical properties can it observe?",
+    "kind": "science"
+  },
+  {
+    "id": 12,
+    "q": "Why do oxygen sensors on Argo floats need calibration?",
+    "kind": "science"
+  },
+  {
+    "id": 13,
+    "q": "How does ventilation influence the Arabian Sea oxygen minimum zone?",
+    "kind": "science"
+  },
+  {
+    "id": 14,
+    "q": "Why can strong stratification reduce the nutrient supply near the surface?",
+    "kind": "science"
+  },
+  {
+    "id": 15,
+    "q": "What does an Argo quality control flag indicate?",
+    "kind": "science"
+  },
+  {
+    "id": 16,
+    "q": "How does wind affect monsoon mixing in the Bay of Bengal?",
+    "kind": "science"
+  },
+  {
+    "id": 17,
+    "q": "Why does a float have a parking depth?",
+    "kind": "science"
+  },
+  {
+    "id": 18,
+    "q": "How does phytoplankton nutrient stress affect chlorophyll fluorescence?",
+    "kind": "science"
+  },
+  {
+    "id": 19,
+    "q": "What does an Argo synthetic profile file contain?",
+    "kind": "science"
+  },
+  {
+    "id": 20,
+    "q": "How do salinity and temperature affect upper ocean stratification?",
+    "kind": "science"
+  },
+  {
+    "id": 21,
+    "q": "Why can tropical cyclones cool the sea surface in the Bay of Bengal?",
+    "kind": "science"
+  },
+  {
+    "id": 22,
+    "q": "What does the Argo parameter data mode tell a BGC user?",
+    "kind": "science"
+  },
+  {
+    "id": 23,
+    "q": "How does photosynthesis influence dissolved oxygen?",
+    "kind": "science"
+  },
+  {
+    "id": 24,
+    "q": "Why does seawater warming affect oxygen solubility?",
+    "kind": "science"
+  },
+  {
+    "id": 25,
+    "q": "What is a marine heatwave and how is it defined in studies?",
+    "kind": "science"
+  },
+  {
+    "id": 26,
+    "kind": "numeric",
+    "q": "What was the mean temperature at 30 m in the Arabian Sea in 2019?",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2019,
+    "stat": "mean",
+    "level": 30,
+    "u": "m"
+  },
+  {
+    "id": 27,
+    "kind": "numeric",
+    "q": "Bay of Bengal, 2020: give me the median of salinity at 30 m.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2020,
+    "stat": "median",
+    "level": 30,
+    "u": "m"
+  },
+  {
+    "id": 28,
+    "kind": "numeric",
+    "q": "For 2021 in the Arabian Sea, calculate maximum dissolved oxygen at 30 dbar.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "maximum",
+    "level": 30,
+    "u": "dbar"
+  },
+  {
+    "id": 29,
+    "kind": "numeric",
+    "q": "What was the minimum temperature at 60 dbar in the Bay of Bengal in 2022?",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2022,
+    "stat": "minimum",
+    "level": 60,
+    "u": "dbar"
+  },
+  {
+    "id": 30,
+    "kind": "numeric",
+    "q": "Arabian Sea, 2023: give me the sample standard deviation of salinity at 60 m.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2023,
+    "stat": "std",
+    "level": 60,
+    "u": "m"
+  },
+  {
+    "id": 31,
+    "kind": "numeric",
+    "q": "For 2024 in the Bay of Bengal, calculate mean dissolved oxygen at 60 m.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2024,
+    "stat": "mean",
+    "level": 60,
+    "u": "m"
+  },
+  {
+    "id": 32,
+    "kind": "numeric",
+    "q": "What was the median temperature at 80 dbar in the Arabian Sea in 2025?",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2025,
+    "stat": "median",
+    "level": 80,
+    "u": "dbar"
+  },
+  {
+    "id": 33,
+    "kind": "numeric",
+    "q": "Bay of Bengal, 2019: give me the maximum of salinity at 80 dbar.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2019,
+    "stat": "maximum",
+    "level": 80,
+    "u": "dbar"
+  },
+  {
+    "id": 34,
+    "kind": "numeric",
+    "q": "For 2020 in the Arabian Sea, calculate minimum dissolved oxygen at 80 m.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2020,
+    "stat": "minimum",
+    "level": 80,
+    "u": "m"
+  },
+  {
+    "id": 35,
+    "kind": "numeric",
+    "q": "What was the sample standard deviation temperature at 125 m in the Bay of Bengal in 2021?",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2021,
+    "stat": "std",
+    "level": 125,
+    "u": "m"
+  },
+  {
+    "id": 36,
+    "kind": "numeric",
+    "q": "Arabian Sea, 2022: give me the mean of salinity at 125 dbar.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2022,
+    "stat": "mean",
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 37,
+    "kind": "numeric",
+    "q": "For 2023 in the Bay of Bengal, calculate median dissolved oxygen at 125 dbar.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2023,
+    "stat": "median",
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 38,
+    "kind": "numeric",
+    "q": "What was the maximum temperature at 175 m in the Arabian Sea in 2024?",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2024,
+    "stat": "maximum",
+    "level": 175,
+    "u": "m"
+  },
+  {
+    "id": 39,
+    "kind": "numeric",
+    "q": "Bay of Bengal, 2025: give me the minimum of salinity at 175 m.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2025,
+    "stat": "minimum",
+    "level": 175,
+    "u": "m"
+  },
+  {
+    "id": 40,
+    "kind": "numeric",
+    "q": "For 2019 in the Arabian Sea, calculate sample standard deviation dissolved oxygen at 175 dbar.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2019,
+    "stat": "std",
+    "level": 175,
+    "u": "dbar"
+  },
+  {
+    "id": 41,
+    "kind": "numeric",
+    "q": "What was the mean temperature at 250 dbar in the Bay of Bengal in 2020?",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2020,
+    "stat": "mean",
+    "level": 250,
+    "u": "dbar"
+  },
+  {
+    "id": 42,
+    "kind": "numeric",
+    "q": "Arabian Sea, 2021: give me the median of salinity at 250 m.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2021,
+    "stat": "median",
+    "level": 250,
+    "u": "m"
+  },
+  {
+    "id": 43,
+    "kind": "numeric",
+    "q": "For 2022 in the Bay of Bengal, calculate maximum dissolved oxygen at 250 m.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2022,
+    "stat": "maximum",
+    "level": 250,
+    "u": "m"
+  },
+  {
+    "id": 44,
+    "kind": "numeric",
+    "q": "What was the minimum temperature at 400 dbar in the Arabian Sea in 2023?",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2023,
+    "stat": "minimum",
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 45,
+    "kind": "numeric",
+    "q": "Bay of Bengal, 2024: give me the sample standard deviation of salinity at 400 dbar.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2024,
+    "stat": "std",
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 46,
+    "kind": "numeric",
+    "q": "For 2025 in the Arabian Sea, calculate mean dissolved oxygen at 400 m.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2025,
+    "stat": "mean",
+    "level": 400,
+    "u": "m"
+  },
+  {
+    "id": 47,
+    "kind": "numeric",
+    "q": "What was the median temperature at 550 m in the Bay of Bengal in 2019?",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2019,
+    "stat": "median",
+    "level": 550,
+    "u": "m"
+  },
+  {
+    "id": 48,
+    "kind": "numeric",
+    "q": "Arabian Sea, 2020: give me the maximum of salinity at 550 dbar.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2020,
+    "stat": "maximum",
+    "level": 550,
+    "u": "dbar"
+  },
+  {
+    "id": 49,
+    "kind": "numeric",
+    "q": "For 2021 in the Bay of Bengal, calculate minimum dissolved oxygen at 550 dbar.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "minimum",
+    "level": 550,
+    "u": "dbar"
+  },
+  {
+    "id": 50,
+    "kind": "numeric",
+    "q": "What was the sample standard deviation temperature at 700 m in the Arabian Sea in 2022?",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2022,
+    "stat": "std",
+    "level": 700,
+    "u": "m"
+  },
+  {
+    "id": 51,
+    "kind": "numeric",
+    "q": "Bay of Bengal, 2023: give me the mean of salinity at 700 m.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2023,
+    "stat": "mean",
+    "level": 700,
+    "u": "m"
+  },
+  {
+    "id": 52,
+    "kind": "numeric",
+    "q": "For 2024 in the Arabian Sea, calculate median dissolved oxygen at 700 dbar.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2024,
+    "stat": "median",
+    "level": 700,
+    "u": "dbar"
+  },
+  {
+    "id": 53,
+    "kind": "numeric",
+    "q": "What was the maximum temperature at 900 dbar in the Bay of Bengal in 2025?",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2025,
+    "stat": "maximum",
+    "level": 900,
+    "u": "dbar"
+  },
+  {
+    "id": 54,
+    "kind": "numeric",
+    "q": "Arabian Sea, 2019: give me the minimum of salinity at 900 m.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2019,
+    "stat": "minimum",
+    "level": 900,
+    "u": "m"
+  },
+  {
+    "id": 55,
+    "kind": "numeric",
+    "q": "For 2020 in the Bay of Bengal, calculate sample standard deviation dissolved oxygen at 900 m.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2020,
+    "stat": "std",
+    "level": 900,
+    "u": "m"
+  },
+  {
+    "id": 56,
+    "kind": "followup",
+    "q": "And for 2022?",
+    "parent": 26,
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2022,
+    "stat": "mean",
+    "level": 30,
+    "u": "m"
+  },
+  {
+    "id": 57,
+    "kind": "followup",
+    "q": "Now the other sea, please.",
+    "parent": 27,
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2020,
+    "stat": "median",
+    "level": 30,
+    "u": "m"
+  },
+  {
+    "id": 58,
+    "kind": "followup",
+    "q": "Same calculation at 55 dbar instead?",
+    "parent": 28,
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "maximum",
+    "level": 55,
+    "u": "dbar"
+  },
+  {
+    "id": 59,
+    "kind": "followup",
+    "q": "Can you use the median instead?",
+    "parent": 29,
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2022,
+    "stat": "median",
+    "level": 60,
+    "u": "dbar"
+  },
+  {
+    "id": 60,
+    "kind": "followup",
+    "q": "How about temperature instead?",
+    "parent": 30,
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2023,
+    "stat": "std",
+    "level": 60,
+    "u": "m"
+  },
+  {
+    "id": 61,
+    "kind": "followup",
+    "q": "Please, And for 2020?",
+    "parent": 31,
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2020,
+    "stat": "mean",
+    "level": 60,
+    "u": "m"
+  },
+  {
+    "id": 62,
+    "kind": "followup",
+    "q": "Please, Now the other sea, please.",
+    "parent": 32,
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2025,
+    "stat": "median",
+    "level": 80,
+    "u": "dbar"
+  },
+  {
+    "id": 63,
+    "kind": "followup",
+    "q": "Please, Same calculation at 105 dbar instead?",
+    "parent": 33,
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2019,
+    "stat": "maximum",
+    "level": 105,
+    "u": "dbar"
+  },
+  {
+    "id": 64,
+    "kind": "followup",
+    "q": "Please, Can you use the median instead?",
+    "parent": 34,
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2020,
+    "stat": "median",
+    "level": 80,
+    "u": "m"
+  },
+  {
+    "id": 65,
+    "kind": "followup",
+    "q": "Please, How about salinity instead?",
+    "parent": 35,
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2021,
+    "stat": "std",
+    "level": 125,
+    "u": "m"
+  },
+  {
+    "id": 66,
+    "kind": "followup",
+    "q": "One more thing, And for 2025?",
+    "parent": 36,
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2025,
+    "stat": "mean",
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 67,
+    "kind": "followup",
+    "q": "One more thing, Now the other sea, please.",
+    "parent": 37,
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2023,
+    "stat": "median",
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 68,
+    "kind": "followup",
+    "q": "One more thing, Same calculation at 200 m instead?",
+    "parent": 38,
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2024,
+    "stat": "maximum",
+    "level": 200,
+    "u": "m"
+  },
+  {
+    "id": 69,
+    "kind": "followup",
+    "q": "One more thing, Can you use the median instead?",
+    "parent": 39,
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2025,
+    "stat": "median",
+    "level": 175,
+    "u": "m"
+  },
+  {
+    "id": 70,
+    "kind": "followup",
+    "q": "One more thing, How about salinity instead?",
+    "parent": 40,
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2019,
+    "stat": "std",
+    "level": 175,
+    "u": "dbar"
+  },
+  {
+    "id": 71,
+    "kind": "followup",
+    "q": "Keeping everything else fixed, And for 2023?",
+    "parent": 41,
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2023,
+    "stat": "mean",
+    "level": 250,
+    "u": "dbar"
+  },
+  {
+    "id": 72,
+    "kind": "followup",
+    "q": "Keeping everything else fixed, Now the other sea, please.",
+    "parent": 42,
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2021,
+    "stat": "median",
+    "level": 250,
+    "u": "m"
+  },
+  {
+    "id": 73,
+    "kind": "followup",
+    "q": "Keeping everything else fixed, Same calculation at 275 m instead?",
+    "parent": 43,
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2022,
+    "stat": "maximum",
+    "level": 275,
+    "u": "m"
+  },
+  {
+    "id": 74,
+    "kind": "followup",
+    "q": "Keeping everything else fixed, Can you use the median instead?",
+    "parent": 44,
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2023,
+    "stat": "median",
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 75,
+    "kind": "followup",
+    "q": "Keeping everything else fixed, How about temperature instead?",
+    "parent": 45,
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2024,
+    "stat": "std",
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 76,
+    "kind": "followup",
+    "q": "For comparison, And for 2021?",
+    "parent": 46,
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "mean",
+    "level": 400,
+    "u": "m"
+  },
+  {
+    "id": 77,
+    "kind": "followup",
+    "q": "For comparison, Now the other sea, please.",
+    "parent": 47,
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2019,
+    "stat": "median",
+    "level": 550,
+    "u": "m"
+  },
+  {
+    "id": 78,
+    "kind": "followup",
+    "q": "For comparison, Same calculation at 575 dbar instead?",
+    "parent": 48,
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2020,
+    "stat": "maximum",
+    "level": 575,
+    "u": "dbar"
+  },
+  {
+    "id": 79,
+    "kind": "followup",
+    "q": "For comparison, Can you use the median instead?",
+    "parent": 49,
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "median",
+    "level": 550,
+    "u": "dbar"
+  },
+  {
+    "id": 80,
+    "kind": "followup",
+    "q": "For comparison, How about salinity instead?",
+    "parent": 50,
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2022,
+    "stat": "std",
+    "level": 700,
+    "u": "m"
+  },
+  {
+    "id": 81,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean temperature at 50 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 50,
+    "u": "dbar"
+  },
+  {
+    "id": 82,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean salinity at 50 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 50,
+    "u": "dbar"
+  },
+  {
+    "id": 83,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean dissolved oxygen at 75 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 75,
+    "u": "dbar"
+  },
+  {
+    "id": 84,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean temperature at 75 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 75,
+    "u": "dbar"
+  },
+  {
+    "id": 85,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 100 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 100,
+    "u": "dbar"
+  },
+  {
+    "id": 86,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean dissolved oxygen at 100 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 100,
+    "u": "dbar"
+  },
+  {
+    "id": 87,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean temperature at 125 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 88,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean salinity at 125 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 125,
+    "u": "dbar"
+  },
+  {
+    "id": 89,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean dissolved oxygen at 150 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 150,
+    "u": "dbar"
+  },
+  {
+    "id": 90,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 150 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 150,
+    "u": "dbar"
+  },
+  {
+    "id": 91,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean salinity at 175 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 175,
+    "u": "dbar"
+  },
+  {
+    "id": 92,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean dissolved oxygen at 175 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 175,
+    "u": "dbar"
+  },
+  {
+    "id": 93,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean temperature at 200 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 200,
+    "u": "dbar"
+  },
+  {
+    "id": 94,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean salinity at 200 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 200,
+    "u": "dbar"
+  },
+  {
+    "id": 95,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 225 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 225,
+    "u": "dbar"
+  },
+  {
+    "id": 96,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean temperature at 225 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 225,
+    "u": "dbar"
+  },
+  {
+    "id": 97,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean salinity at 250 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 250,
+    "u": "dbar"
+  },
+  {
+    "id": 98,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean dissolved oxygen at 250 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 250,
+    "u": "dbar"
+  },
+  {
+    "id": 99,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean temperature at 275 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 275,
+    "u": "dbar"
+  },
+  {
+    "id": 100,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 275 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 275,
+    "u": "dbar"
+  },
+  {
+    "id": 101,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean dissolved oxygen at 300 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 300,
+    "u": "dbar"
+  },
+  {
+    "id": 102,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean temperature at 300 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 300,
+    "u": "dbar"
+  },
+  {
+    "id": 103,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean salinity at 325 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 325,
+    "u": "dbar"
+  },
+  {
+    "id": 104,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean dissolved oxygen at 325 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 325,
+    "u": "dbar"
+  },
+  {
+    "id": 105,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 350 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 350,
+    "u": "dbar"
+  },
+  {
+    "id": 106,
+    "kind": "multi",
+    "q": "Calculate the signed change from the first to last year of annual mean salinity at 350 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "difference",
+    "year": null,
+    "level": 350,
+    "u": "dbar"
+  },
+  {
+    "id": 107,
+    "kind": "multi",
+    "q": "Calculate the linear trend of annual mean dissolved oxygen at 375 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "trend",
+    "year": null,
+    "level": 375,
+    "u": "dbar"
+  },
+  {
+    "id": 108,
+    "kind": "multi",
+    "q": "Calculate the annual anomalies relative to the period mean of annual mean temperature at 375 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "stat": "mean",
+    "transform": "anomaly",
+    "year": null,
+    "level": 375,
+    "u": "dbar"
+  },
+  {
+    "id": 109,
+    "kind": "multi",
+    "q": "Calculate the 95% confidence interval of the mean across years of annual mean salinity at 400 dbar in the Arabian Sea from 2019 to 2025.",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "stat": "mean",
+    "transform": "confidence",
+    "year": null,
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 110,
+    "kind": "multi",
+    "q": "Calculate the percentage change from the first to last year of annual mean dissolved oxygen at 400 dbar in the Bay of Bengal from 2019 to 2025.",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "stat": "mean",
+    "transform": "percent",
+    "year": null,
+    "level": 400,
+    "u": "dbar"
+  },
+  {
+    "id": 111,
+    "kind": "advanced",
+    "q": "Find the median potential density anomaly at 120 dbar in the Arabian Sea during 2021.",
+    "sea": "Arabian Sea",
+    "v": "sigma0",
+    "year": 2021,
+    "stat": "median",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 112,
+    "kind": "advanced",
+    "q": "Find the median Conservative Temperature at 120 dbar in the Arabian Sea during 2022.",
+    "sea": "Arabian Sea",
+    "v": "ct",
+    "year": 2022,
+    "stat": "median",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 113,
+    "kind": "advanced",
+    "q": "Find the median mixed layer depth in the Arabian Sea during 2023.",
+    "sea": "Arabian Sea",
+    "v": "mld",
+    "year": 2023,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 114,
+    "kind": "advanced",
+    "q": "Find the median thermocline depth in the Arabian Sea during 2024.",
+    "sea": "Arabian Sea",
+    "v": "thermocline",
+    "year": 2024,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 115,
+    "kind": "advanced",
+    "q": "Find the median halocline depth in the Arabian Sea during 2025.",
+    "sea": "Arabian Sea",
+    "v": "halocline",
+    "year": 2025,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 116,
+    "kind": "advanced",
+    "q": "Find the median pycnocline depth in the Arabian Sea during 2021.",
+    "sea": "Arabian Sea",
+    "v": "pycnocline",
+    "year": 2021,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 117,
+    "kind": "advanced",
+    "q": "Find the median upper 100 m heat content in the Arabian Sea during 2022.",
+    "sea": "Arabian Sea",
+    "v": "heat100",
+    "year": 2022,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 118,
+    "kind": "advanced",
+    "q": "Find the median apparent oxygen utilization at 120 dbar in the Arabian Sea during 2023.",
+    "sea": "Arabian Sea",
+    "v": "aou",
+    "year": 2023,
+    "stat": "median",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 119,
+    "kind": "advanced",
+    "q": "Find the median oxygen saturation at 120 dbar in the Arabian Sea during 2024.",
+    "sea": "Arabian Sea",
+    "v": "oxygen_sat",
+    "year": 2024,
+    "stat": "median",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 120,
+    "kind": "advanced",
+    "q": "Find the median NOAA sea surface temperature in the Arabian Sea during 2025.",
+    "sea": "Arabian Sea",
+    "v": "sst",
+    "year": 2025,
+    "stat": "median",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 121,
+    "kind": "advanced",
+    "q": "Find the mean potential density anomaly at 120 dbar in the Bay of Bengal during 2021.",
+    "sea": "Bay of Bengal",
+    "v": "sigma0",
+    "year": 2021,
+    "stat": "mean",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 122,
+    "kind": "advanced",
+    "q": "Find the mean Conservative Temperature at 120 dbar in the Bay of Bengal during 2022.",
+    "sea": "Bay of Bengal",
+    "v": "ct",
+    "year": 2022,
+    "stat": "mean",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 123,
+    "kind": "advanced",
+    "q": "Find the mean mixed layer depth in the Bay of Bengal during 2023.",
+    "sea": "Bay of Bengal",
+    "v": "mld",
+    "year": 2023,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 124,
+    "kind": "advanced",
+    "q": "Find the mean thermocline depth in the Bay of Bengal during 2024.",
+    "sea": "Bay of Bengal",
+    "v": "thermocline",
+    "year": 2024,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 125,
+    "kind": "advanced",
+    "q": "Find the mean halocline depth in the Bay of Bengal during 2025.",
+    "sea": "Bay of Bengal",
+    "v": "halocline",
+    "year": 2025,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 126,
+    "kind": "advanced",
+    "q": "Find the mean pycnocline depth in the Bay of Bengal during 2021.",
+    "sea": "Bay of Bengal",
+    "v": "pycnocline",
+    "year": 2021,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 127,
+    "kind": "advanced",
+    "q": "Find the mean upper 100 m heat content in the Bay of Bengal during 2022.",
+    "sea": "Bay of Bengal",
+    "v": "heat100",
+    "year": 2022,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 128,
+    "kind": "advanced",
+    "q": "Find the mean apparent oxygen utilization at 120 dbar in the Bay of Bengal during 2023.",
+    "sea": "Bay of Bengal",
+    "v": "aou",
+    "year": 2023,
+    "stat": "mean",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 129,
+    "kind": "advanced",
+    "q": "Find the mean oxygen saturation at 120 dbar in the Bay of Bengal during 2024.",
+    "sea": "Bay of Bengal",
+    "v": "oxygen_sat",
+    "year": 2024,
+    "stat": "mean",
+    "level": 120,
+    "u": "dbar"
+  },
+  {
+    "id": 130,
+    "kind": "advanced",
+    "q": "Find the mean NOAA sea surface temperature in the Bay of Bengal during 2025.",
+    "sea": "Bay of Bengal",
+    "v": "sst",
+    "year": 2025,
+    "stat": "mean",
+    "level": null,
+    "u": "dbar"
+  },
+  {
+    "id": 131,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median nitrate in the upper 30 metres?",
+    "sea": "Arabian Sea",
+    "v": "nitrate",
+    "year": 2024,
+    "level": 30,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 132,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median pH in the upper 30 metres?",
+    "sea": "Bay of Bengal",
+    "v": "ph",
+    "year": 2025,
+    "level": 30,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 133,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median particle backscatter in the upper 30 metres?",
+    "sea": "Arabian Sea",
+    "v": "bbp700",
+    "year": 2024,
+    "level": 30,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 134,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median chlorophyll-a in the upper 30 metres?",
+    "sea": "Bay of Bengal",
+    "v": "chlorophyll",
+    "year": 2025,
+    "level": 30,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 135,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median dissolved oxygen in the upper 30 metres?",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2024,
+    "level": 30,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 136,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median nitrate in the upper 80 metres?",
+    "sea": "Bay of Bengal",
+    "v": "nitrate",
+    "year": 2025,
+    "level": 80,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 137,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median pH in the upper 80 metres?",
+    "sea": "Arabian Sea",
+    "v": "ph",
+    "year": 2024,
+    "level": 80,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 138,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median particle backscatter in the upper 80 metres?",
+    "sea": "Bay of Bengal",
+    "v": "bbp700",
+    "year": 2025,
+    "level": 80,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 139,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median chlorophyll-a in the upper 80 metres?",
+    "sea": "Arabian Sea",
+    "v": "chlorophyll",
+    "year": 2024,
+    "level": 80,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 140,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median dissolved oxygen in the upper 80 metres?",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2025,
+    "level": 80,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 141,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median nitrate in the upper 180 metres?",
+    "sea": "Arabian Sea",
+    "v": "nitrate",
+    "year": 2024,
+    "level": 180,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 142,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median pH in the upper 180 metres?",
+    "sea": "Bay of Bengal",
+    "v": "ph",
+    "year": 2025,
+    "level": 180,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 143,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median particle backscatter in the upper 180 metres?",
+    "sea": "Arabian Sea",
+    "v": "bbp700",
+    "year": 2024,
+    "level": 180,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 144,
+    "kind": "bio",
+    "q": "In the Bay of Bengal in 2025, what is the median chlorophyll-a in the upper 180 metres?",
+    "sea": "Bay of Bengal",
+    "v": "chlorophyll",
+    "year": 2025,
+    "level": 180,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 145,
+    "kind": "bio",
+    "q": "In the Arabian Sea in 2024, what is the median dissolved oxygen in the upper 180 metres?",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2024,
+    "level": 180,
+    "u": "top",
+    "stat": "median"
+  },
+  {
+    "id": 146,
+    "kind": "informal",
+    "q": "hey whats avg temprature Arabian Sea 2019 at 40m pls",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2019,
+    "stat": "mean",
+    "level": 40,
+    "u": "m"
+  },
+  {
+    "id": 147,
+    "kind": "informal",
+    "q": "hey whats avg salinty Bay of Bengal 2020 at 60m pls",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2020,
+    "stat": "mean",
+    "level": 60,
+    "u": "m"
+  },
+  {
+    "id": 148,
+    "kind": "informal",
+    "q": "hey whats avg disolved oxygen Arabian Sea 2021 at 80m pls",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2021,
+    "stat": "mean",
+    "level": 80,
+    "u": "m"
+  },
+  {
+    "id": 149,
+    "kind": "informal",
+    "q": "hey whats avg temprature Bay of Bengal 2022 at 100m pls",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2022,
+    "stat": "mean",
+    "level": 100,
+    "u": "m"
+  },
+  {
+    "id": 150,
+    "kind": "informal",
+    "q": "hey whats avg salinty Arabian Sea 2023 at 120m pls",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2023,
+    "stat": "mean",
+    "level": 120,
+    "u": "m"
+  },
+  {
+    "id": 151,
+    "kind": "informal",
+    "q": "hey whats avg disolved oxygen Bay of Bengal 2024 at 140m pls",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2024,
+    "stat": "mean",
+    "level": 140,
+    "u": "m"
+  },
+  {
+    "id": 152,
+    "kind": "informal",
+    "q": "hey whats avg temprature Arabian Sea 2025 at 160m pls",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2025,
+    "stat": "mean",
+    "level": 160,
+    "u": "m"
+  },
+  {
+    "id": 153,
+    "kind": "informal",
+    "q": "hey whats avg salinty Bay of Bengal 2019 at 180m pls",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2019,
+    "stat": "mean",
+    "level": 180,
+    "u": "m"
+  },
+  {
+    "id": 154,
+    "kind": "informal",
+    "q": "hey whats avg disolved oxygen Arabian Sea 2020 at 200m pls",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2020,
+    "stat": "mean",
+    "level": 200,
+    "u": "m"
+  },
+  {
+    "id": 155,
+    "kind": "informal",
+    "q": "hey whats avg temprature Bay of Bengal 2021 at 220m pls",
+    "sea": "Bay of Bengal",
+    "v": "temperature",
+    "year": 2021,
+    "stat": "mean",
+    "level": 220,
+    "u": "m"
+  },
+  {
+    "id": 156,
+    "kind": "informal",
+    "q": "hey whats avg salinty Arabian Sea 2022 at 240m pls",
+    "sea": "Arabian Sea",
+    "v": "salinity",
+    "year": 2022,
+    "stat": "mean",
+    "level": 240,
+    "u": "m"
+  },
+  {
+    "id": 157,
+    "kind": "informal",
+    "q": "hey whats avg disolved oxygen Bay of Bengal 2023 at 260m pls",
+    "sea": "Bay of Bengal",
+    "v": "doxy",
+    "year": 2023,
+    "stat": "mean",
+    "level": 260,
+    "u": "m"
+  },
+  {
+    "id": 158,
+    "kind": "informal",
+    "q": "hey whats avg temprature Arabian Sea 2024 at 280m pls",
+    "sea": "Arabian Sea",
+    "v": "temperature",
+    "year": 2024,
+    "stat": "mean",
+    "level": 280,
+    "u": "m"
+  },
+  {
+    "id": 159,
+    "kind": "informal",
+    "q": "hey whats avg salinty Bay of Bengal 2025 at 300m pls",
+    "sea": "Bay of Bengal",
+    "v": "salinity",
+    "year": 2025,
+    "stat": "mean",
+    "level": 300,
+    "u": "m"
+  },
+  {
+    "id": 160,
+    "kind": "informal",
+    "q": "hey whats avg disolved oxygen Arabian Sea 2019 at 320m pls",
+    "sea": "Arabian Sea",
+    "v": "doxy",
+    "year": 2019,
+    "stat": "mean",
+    "level": 320,
+    "u": "m"
+  },
+  {
+    "id": 161,
+    "kind": "ambiguous",
+    "q": "What about there?"
+  },
+  {
+    "id": 162,
+    "kind": "ambiguous",
+    "q": "And the other one?"
+  },
+  {
+    "id": 163,
+    "kind": "ambiguous",
+    "q": "Compare them again."
+  },
+  {
+    "id": 164,
+    "kind": "ambiguous",
+    "q": "At what depth?"
+  },
+  {
+    "id": 165,
+    "kind": "ambiguous",
+    "q": "Was it higher then?"
+  },
+  {
+    "id": 166,
+    "kind": "ambiguous",
+    "q": "Show the same graph"
+  },
+  {
+    "id": 167,
+    "kind": "ambiguous",
+    "q": "What is the mean?"
+  },
+  {
+    "id": 168,
+    "kind": "ambiguous",
+    "q": "At 85 dbar in 2020?"
+  },
+  {
+    "id": 169,
+    "kind": "ambiguous",
+    "q": "How many of those were missing?"
+  },
+  {
+    "id": 170,
+    "kind": "ambiguous",
+    "q": "Which side is better?"
+  },
+  {
+    "id": 171,
+    "kind": "ambiguous",
+    "q": "Use the previous variable."
+  },
+  {
+    "id": 172,
+    "kind": "ambiguous",
+    "q": "Do that for the other year"
+  },
+  {
+    "id": 173,
+    "kind": "ambiguous",
+    "q": "What was it in May?"
+  },
+  {
+    "id": 174,
+    "kind": "ambiguous",
+    "q": "What changed between those two?"
+  },
+  {
+    "id": 175,
+    "kind": "ambiguous",
+    "q": "What is the percentage?"
+  },
+  {
+    "id": 176,
+    "kind": "unsupported",
+    "q": "Temperature in 2017 in the Arabian Sea"
+  },
+  {
+    "id": 177,
+    "kind": "unsupported",
+    "q": "Mean salinity in the Atlantic in 2021"
+  },
+  {
+    "id": 178,
+    "kind": "unsupported",
+    "q": "Give me wind speed over the Bay in June 2023"
+  },
+  {
+    "id": 179,
+    "kind": "unsupported",
+    "q": "Oxygen at 2800 dbar in 2021"
+  },
+  {
+    "id": 180,
+    "kind": "unsupported",
+    "q": "Dissolved oxygen next year in Mumbai"
+  },
+  {
+    "id": 181,
+    "kind": "unsupported",
+    "q": "Compare sea surface height in both seas"
+  },
+  {
+    "id": 182,
+    "kind": "unsupported",
+    "q": "How much rainfall was measured by these floats in 2025?"
+  },
+  {
+    "id": 183,
+    "kind": "unsupported",
+    "q": "Find the wave height at noon yesterday"
+  },
+  {
+    "id": 184,
+    "kind": "unsupported",
+    "q": "Estimate tuna catch in 2023 in the Arabian Sea"
+  },
+  {
+    "id": 185,
+    "kind": "unsupported",
+    "q": "Sea level in the Mediterranean in 2020"
+  },
+  {
+    "id": 186,
+    "kind": "unsupported",
+    "q": "What is the mean salinity at -50 dbar?"
+  },
+  {
+    "id": 187,
+    "kind": "unsupported",
+    "q": "Give me air pressure in Chennai in 2024"
+  },
+  {
+    "id": 188,
+    "kind": "unsupported",
+    "q": "Average phosphate concentration in the Bay in 2024"
+  },
+  {
+    "id": 189,
+    "kind": "unsupported",
+    "q": "Give a guaranteed temperature forecast for 2030"
+  },
+  {
+    "id": 190,
+    "kind": "unsupported",
+    "q": "Can I get ocean currents in the Pacific in 2022?"
+  },
+  {
+    "id": 191,
+    "kind": "heldout",
+    "q": "During the warmest year by mean temperature at 80 dbar in the Arabian Sea, what was mean dissolved oxygen at that pressure?"
+  },
+  {
+    "id": 192,
+    "kind": "heldout",
+    "q": "Find the three coldest years by average Bay of Bengal temperature at 250 metres."
+  },
+  {
+    "id": 193,
+    "kind": "heldout",
+    "q": "Where was oxygen highest between 350 and 600 dbar in the Arabian Sea in 2020?"
+  },
+  {
+    "id": 194,
+    "kind": "heldout",
+    "q": "At what depth was temperature 17 plus or minus 0.2 degrees Celsius in the Bay of Bengal in 2021?"
+  },
+  {
+    "id": 195,
+    "kind": "heldout",
+    "q": "Compare surface salinity in the upper 12 m in both seas in July 2023."
+  },
+  {
+    "id": 196,
+    "kind": "heldout",
+    "q": "How many floats measured pH in the Bay of Bengal in 2020?"
+  },
+  {
+    "id": 197,
+    "kind": "heldout",
+    "q": "Was nitrate correlated with dissolved oxygen deeper than 300 metres in the Arabian Sea in 2024?"
+  },
+  {
+    "id": 198,
+    "kind": "heldout",
+    "q": "Give me seasonal median temperature at 75 dbar in the Bay in 2023."
+  },
+  {
+    "id": 199,
+    "kind": "heldout",
+    "q": "In 2022 how many temperatures exceeded 29 degrees Celsius in the top 10 metres of the Arabian Sea?"
+  },
+  {
+    "id": 200,
+    "kind": "heldout",
+    "q": "Which had the higher median nitrate at 100 dbar in 2025, the Bay or the Arabian Sea?"
+  }
+]

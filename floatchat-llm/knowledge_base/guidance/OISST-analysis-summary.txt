@@ -1,0 +1,1 @@
+NOAA daily optimum interpolation sea surface temperature (OISST) combines satellite and in situ measurements on a quarter-degree grid. The analysis fills gaps by interpolation. A daily grid estimate is not necessarily a direct measurement at the grid point. Sea surface temperature does not describe a vertical profile.

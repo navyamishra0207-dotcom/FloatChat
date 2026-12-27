@@ -1,0 +1,1 @@
+Biogeochemical Argo measurements from the same profile can be adjusted at different times. A single profile-level DATA_MODE flag cannot describe all the sensors. Check PARAMETER_DATA_MODE for each parameter in each profile to see whether adjusted values are available. A value of R means that no adjusted value is available for that parameter in that profile.

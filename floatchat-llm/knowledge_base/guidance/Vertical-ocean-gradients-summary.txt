@@ -1,0 +1,1 @@
+A thermocline is a layer where temperature changes rapidly with depth, typically decreasing downward. In a halocline it is salinity that changes sharply with depth. The two layers can overlap. A pycnocline marks a rapid change in density with depth.

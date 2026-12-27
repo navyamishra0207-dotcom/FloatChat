@@ -1,0 +1,25 @@
+Why can measuring chlorophyll from fluorescence be misleading under strong sunlight?
+How do Argo floats change buoyancy to rise and sink?
+What is a thermocline and how does temperature vary through it?
+Why does rainfall help form a stable layer in the Bay of Bengal?
+How does microbial respiration affect Arabian Sea oxygen?
+What does the Argo DATA_MODE field represent?
+Why are delayed mode salinity measurements useful for detecting sensor drift?
+How do Argo floats transmit their profiles to shore?
+How does a barrier layer affect vertical heat exchange in the Bay of Bengal?
+Why does river discharge influence salinity in the northern Bay of Bengal?
+What is a BGC-Argo float and which chemical properties can it observe?
+Why do oxygen sensors on Argo floats need calibration?
+How does ventilation influence the Arabian Sea oxygen minimum zone?
+Why can strong stratification reduce the nutrient supply near the surface?
+What does an Argo quality control flag indicate?
+How does wind affect monsoon mixing in the Bay of Bengal?
+Why does a float have a parking depth?
+How does phytoplankton nutrient stress affect chlorophyll fluorescence?
+What does an Argo synthetic profile file contain?
+How do salinity and temperature affect upper ocean stratification?
+Why can tropical cyclones cool the sea surface in the Bay of Bengal?
+What does the Argo parameter data mode tell a BGC user?
+How does photosynthesis influence dissolved oxygen?
+Why does seawater warming affect oxygen solubility?
+What is a marine heatwave and how is it defined in studies?

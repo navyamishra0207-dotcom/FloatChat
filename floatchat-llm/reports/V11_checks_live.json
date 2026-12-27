@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "40.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 25.91847710000002,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "50.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.416235000000597,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "60.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.08056459999897925,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "70.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 3,
+    "seconds": 14.206293100000039,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "80.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 7.840069699999731,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "90.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 1,
+    "seconds": 5.742444499999692,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "0.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03758379999999306,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "10.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04823899999973946,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "20.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 2,
+    "seconds": 12.473828500000309,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "30.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.047601700000086566,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "310.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03509040000062669,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "320.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 3,
+    "seconds": 16.105817400000888,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "41.0",
+    "category": "science",
+    "issues": [],
+    "calls": 4,
+    "seconds": 26.223802300000898,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "51.0",
+    "category": "science",
+    "issues": [],
+    "calls": 6,
+    "seconds": 30.535428999999567,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "61.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.037237200000163284,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "71.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 1,
+    "seconds": 10.168574799999988,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "81.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.25980189999973,
+    "sources": 3,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "91.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 18.715001200000188,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "161.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.929404300000897,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "cfd609b940d0973c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "181.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.215272299999924,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [
+      "31dea8fe6c59c218"
+    ],
+    "reused": false
+  },
+  {
+    "id": "201.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 7.634238300001016,
+    "sources": 4,
+    "publications": 3,
+    "summaries": 2,
+    "result_ids": [
+      "af556187efeb6371"
+    ],
+    "reused": false
+  },
+  {
+    "id": "221.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.168589700000666,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "42c23911c3fa004e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "241.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.795484500000384,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "8e71157baa7f8525"
+    ],
+    "reused": false
+  },
+  {
+    "id": "261.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 10.029426400000375,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "dd67ee187dbb8ad9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "271.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.7176782000005915,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "60f8b45e75e5a4a7"
+    ],
+    "reused": false
+  },
+  {
+    "id": "1.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03980090000004566,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "11.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03912560000026133,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "21.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 3,
+    "seconds": 16.292816700000913,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "31.0",
+    "category": "concept",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 3,
+    "seconds": 15.090893599999617,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "311.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.950871600000028,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "321.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.24016550000124,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "42.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.044388700000126846,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "52.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 3,
+    "seconds": 14.927305199998955,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "62.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05498289999923145,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "72.0",
+    "category": "science",
+    "issues": [],
+    "calls": 4,
+    "seconds": 22.61330479999924,
+    "sources": 4,
+    "publications": 3,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "82.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.634654699999373,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "92.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 11.00092659999973,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "2.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03684540000176639,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "12.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03656769999906828,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "22.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.047427900000911904,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "32.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03627079999932903,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "312.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.334831299998768,
+    "sources": 4,
+    "publications": 2,
+    "summaries": 3,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "322.0",
+    "category": "premise",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 12.592543700000533,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "43.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 7.506860899999083,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "53.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.433755400001246,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "63.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.812936500000433,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "73.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 9.893245000001116,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "83.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.803592800000843,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "93.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 1,
+    "seconds": 5.104596900000615,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "153.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.735203800000818,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "7acea1881103409b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "173.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.319101900000533,
+    "sources": 4,
+    "publications": 3,
+    "summaries": 2,
+    "result_ids": [
+      "86b5bdde76f58e4b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "193.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.274110100001053,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "1fc31759d40e3b47"
+    ],
+    "reused": false
+  },
+  {
+    "id": "213.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.830914799998936,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "51e83ae4eb21e088"
+    ],
+    "reused": false
+  },
+  {
+    "id": "233.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 9.166197500000635,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "428a3a6e280e0091"
+    ],
+    "reused": false
+  },
+  {
+    "id": "253.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.735392300000967,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "2251b051d64eaeaa"
+    ],
+    "reused": false
+  },
+  {
+    "id": "3.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.07965800000056333,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "13.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.10611390000121901,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "23.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.121418099999573,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "33.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.360588900000948,
+    "sources": 2,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "313.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.110720399999991,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "323.0",
+    "category": "premise",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 1,
+    "seconds": 5.1429342000010365,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "44.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.836984699999448,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "54.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 14.881996699999945,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "64.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.145383799999763,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "74.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 12.71380549999958,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "355.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.971141899999566,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97f7cfcf78781c78"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.1",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.034861199999795645,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97f7cfcf78781c78"
+    ],
+    "reused": true
+  },
+  {
+    "id": "355.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.324217999999746,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "1eb2dd6837a134b0"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.3",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.254892999999356,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "24933845ce5f2118"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.4",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.9625851999990118,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "3eef2cf6289d33f9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.5",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.028334900000118,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c9323c0308fc75e1"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.6",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05770620000112103,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c9323c0308fc75e1"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.7",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.2403473000013037,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "d9ba38a9c21eac62"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.8",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05590419999862206,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97f7cfcf78781c78"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.9",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.2694654000006267,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "b573897a3302f817"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.10",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.039751000000251224,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97f7cfcf78781c78"
+    ],
+    "reused": false
+  },
+  {
+    "id": "355.11",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05097359999854234,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "97f7cfcf78781c78"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.6531572000003507,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c894fb3d7bfa639c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.1",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03717779999897175,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c894fb3d7bfa639c"
+    ],
+    "reused": true
+  },
+  {
+    "id": "356.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.812950699999419,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "7c6f17f434ce2b82"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.3",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.597877399999561,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "cb0eeafb33e7d88f"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.4",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.2266763999996328,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "0a119ede98741711"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.5",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.1704348000002938,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "9c28e4339047eabe"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.6",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.06192439999904309,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "9c28e4339047eabe"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.7",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 1.5073811999991449,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "899fd873d82d130e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.8",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05137449999892851,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c894fb3d7bfa639c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.9",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05364519999966433,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "c894fb3d7bfa639c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.10",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.045366299998931936,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "899fd873d82d130e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "356.11",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04455000000052678,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "899fd873d82d130e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.0",
+    "category": "comparison",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.8485426000006555,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "8fc7b0df0df604ea"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.1",
+    "category": "graph",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03456889999870327,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "8fc7b0df0df604ea"
+    ],
+    "reused": true
+  },
+  {
+    "id": "357.2",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7874304999986634,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "371cd3c348fe9746"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.3",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.7275233000000298,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "e193a06cced0b1f6"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.4",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.4179469999999128,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "a21ae35917957f60"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.5",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.4610651999992115,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "710f01621988f997"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.6",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04804409999997006,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "710f01621988f997"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.7",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.3961401999986265,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "2b1e4ebf54636f9a"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.8",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03666660000089905,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "8fc7b0df0df604ea"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.9",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 2.2044175999999425,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "917ca1f0dff3cef3"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.10",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03575810000074853,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "8fc7b0df0df604ea"
+    ],
+    "reused": false
+  },
+  {
+    "id": "357.11",
+    "category": "followup",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03329240000130085,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [
+      "8fc7b0df0df604ea"
+    ],
+    "reused": false
+  },
+  {
+    "id": "84.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.973708600000464,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "94.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.426312699999471,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "274.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.183453600000576,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "72e13f8951f3c482"
+    ],
+    "reused": false
+  },
+  {
+    "id": "4.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04303580000123475,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "14.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.136961399999564,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "24.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05296410000119067,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "34.0",
+    "category": "concept",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 10.268136000000595,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "314.0",
+    "category": "premise",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 10.31922990000021,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "324.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 20.135893399999986,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "35.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.483644199999617,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "45.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.401481000000786,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "55.0",
+    "category": "science",
+    "issues": [],
+    "calls": 5,
+    "seconds": 26.493022399999973,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "65.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03695340000012948,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "75.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.211237499999697,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "85.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.406694599998445,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "145.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.42817549999927,
+    "sources": 4,
+    "publications": 3,
+    "summaries": 2,
+    "result_ids": [
+      "c908bff01ba164fe"
+    ],
+    "reused": false
+  },
+  {
+    "id": "165.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.614265700000033,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "cf08e8842cb2f51b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "185.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.578972199999043,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "24ff7ee8955c5201"
+    ],
+    "reused": false
+  },
+  {
+    "id": "205.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.093199199998708,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "51ec6508a73e2d0f"
+    ],
+    "reused": false
+  },
+  {
+    "id": "225.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.115950699999303,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "5bde0945c21084f0"
+    ],
+    "reused": false
+  },
+  {
+    "id": "245.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.026386800000182,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "336ff620dcd76fe1"
+    ],
+    "reused": false
+  },
+  {
+    "id": "265.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.135226799999145,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "060fe618fb6f2213"
+    ],
+    "reused": false
+  },
+  {
+    "id": "5.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.07441109999854234,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "15.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.0382207999991806,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "25.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.030213699999876553,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "305.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 21.405945399999837,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "315.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 7.728843400000187,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "325.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.997975700000097,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "36.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.336144900000363,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "46.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.482315899998866,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "56.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.042400099999213126,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "66.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.130817799999932,
+    "sources": 3,
+    "publications": 3,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "76.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.163104299999759,
+    "sources": 3,
+    "publications": 3,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "86.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 12.052241600000343,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "6.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05155920000106562,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "16.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04464689999986149,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "26.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05777959999977611,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "306.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 18.77846529999988,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "316.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.24397399999907,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "326.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 18.29140980000011,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "37.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.494245200001387,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "47.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.715646700000434,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "57.0",
+    "category": "science",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05815520000032848,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "67.0",
+    "category": "science",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.700235300000713,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "77.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.853359500000806,
+    "sources": 2,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "87.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.307003599999007,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "157.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 7.608353499999794,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "99718b5062f68fae"
+    ],
+    "reused": false
+  },
+  {
+    "id": "177.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.429147000000739,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "d8df9363692532af"
+    ],
+    "reused": false
+  },
+  {
+    "id": "197.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.544702600000164,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "dce2d0e8d8124661"
+    ],
+    "reused": false
+  },
+  {
+    "id": "217.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.171888200000467,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "078c38687e863ed1"
+    ],
+    "reused": false
+  },
+  {
+    "id": "237.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.612305900000138,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "118a5f64d04216c6"
+    ],
+    "reused": false
+  },
+  {
+    "id": "257.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.8509178000003885,
+    "sources": 4,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [
+      "25fd5d35e3c6917c"
+    ],
+    "reused": false
+  },
+  {
+    "id": "277.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.345340300000316,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "22dcb370418d1a4f"
+    ],
+    "reused": false
+  },
+  {
+    "id": "7.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.021544400000493624,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "17.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.018500700000004144,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "27.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.655877399998644,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "307.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.435612400000537,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "317.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.179585300000326,
+    "sources": 3,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "327.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 12.691674699999567,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "38.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.837758899999244,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "48.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.50724690000061,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "58.0",
+    "category": "science",
+    "issues": [],
+    "calls": 3,
+    "seconds": 16.56275909999931,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "68.0",
+    "category": "science",
+    "issues": [],
+    "calls": 4,
+    "seconds": 26.783844800000224,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "78.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 9.690819599998576,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "88.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 12.327004200000374,
+    "sources": 3,
+    "publications": 2,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "268.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.33129419999932,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "c7e09b489e676f3b"
+    ],
+    "reused": false
+  },
+  {
+    "id": "8.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.043513200000234065,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "18.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04948879999938072,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "28.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04874979999840434,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "308.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04504660000020522,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "318.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.677692400000524,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "328.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.118882799999483,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "39.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.68969499999912,
+    "sources": 3,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "49.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.304469099999551,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "59.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.343982700000197,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "69.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 9.170262900001035,
+    "sources": 2,
+    "publications": 2,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "79.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 2,
+    "seconds": 12.014632200000051,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "89.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.297604699999283,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "149.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 11.760584300000119,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "45166d6b2913443e"
+    ],
+    "reused": false
+  },
+  {
+    "id": "169.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.574268299998948,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "ac9598e5e8d1c56d"
+    ],
+    "reused": false
+  },
+  {
+    "id": "189.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 3.6208040000001347,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "b6822f680d3bc615"
+    ],
+    "reused": false
+  },
+  {
+    "id": "209.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.236874099999113,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "52f8e9298bd6f358"
+    ],
+    "reused": false
+  },
+  {
+    "id": "229.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 5.462361800000508,
+    "sources": 4,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [
+      "1ad496aa2cf078f9"
+    ],
+    "reused": false
+  },
+  {
+    "id": "249.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 4.023457200000848,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [
+      "647064181cccfb4d"
+    ],
+    "reused": false
+  },
+  {
+    "id": "9.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.05106519999935699,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "19.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.057684299999891664,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "29.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.04608139999982086,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "309.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.10095329999967362,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "319.0",
+    "category": "premise",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 5,
+    "seconds": 24.575511400000323,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "329.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 21.065491499999553,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "40.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 19.94465510000009,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "50.0",
+    "category": "science",
+    "issues": [
+      "missing scientific evidence"
+    ],
+    "calls": 3,
+    "seconds": 14.794436600001063,
+    "sources": 0,
+    "publications": 0,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "0.0",
+    "category": "concept",
+    "issues": [],
+    "calls": 0,
+    "seconds": 0.03221809999922698,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "43.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 8.628346299999976,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "73.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 10.245758099999875,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "323.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 3,
+    "seconds": 16.763856400000805,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "314.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 3,
+    "seconds": 15.466250699999364,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "145.0",
+    "category": "mixed",
+    "issues": [],
+    "calls": 1,
+    "seconds": 6.681284599999344,
+    "sources": 4,
+    "publications": 2,
+    "summaries": 2,
+    "result_ids": [
+      "1f9d52d8c970f486"
+    ],
+    "reused": false
+  },
+  {
+    "id": "325.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 2,
+    "seconds": 7.8680332000003546,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "306.0",
+    "category": "premise",
+    "issues": [],
+    "calls": 4,
+    "seconds": 22.666425700001128,
+    "sources": 1,
+    "publications": 1,
+    "summaries": 1,
+    "result_ids": [],
+    "reused": false
+  },
+  {
+    "id": "49.0",
+    "category": "science",
+    "issues": [],
+    "calls": 2,
+    "seconds": 7.939837300000363,
+    "sources": 2,
+    "publications": 1,
+    "summaries": 0,
+    "result_ids": [],
+    "reused": false
+  }
+]

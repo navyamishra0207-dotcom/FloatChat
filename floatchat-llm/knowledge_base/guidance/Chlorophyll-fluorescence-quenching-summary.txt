@@ -1,0 +1,1 @@
+Near midday, non-photochemical quenching can reduce chlorophyll fluorescence near the surface without a proportional decrease in chlorophyll concentration. A fluorescence sensor can therefore underestimate chlorophyll if the daytime reduction in fluorescence is left uncorrected.

@@ -1,0 +1,1 @@
+The GPCP monthly precipitation analysis combines satellite estimates and gauge information. Its monthly mean precipitation rate is expressed in millimeters per day. A monthly accumulated rainfall depth in millimeters is the daily rate multiplied by the number of days in the month. A mean daily rate is not a monthly total.

@@ -1,0 +1,51 @@
+{
+  "guidance/Instrumental-drift-definition-summary.txt": {
+    "url": "https://jcgm.bipm.org/vim/en/4.21.html",
+    "citation": "https://jcgm.bipm.org/vim/en/4.21.html",
+    "terms": "Local explanatory paraphrase. Underlying source retains original rights.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:05:50.228123+00:00"
+  },
+  "guidance/Argo-sensor-reference-checks-summary.txt": {
+    "url": "https://argo.ucsd.edu/data/data-faq/",
+    "citation": "https://argo.ucsd.edu/data/data-faq/",
+    "terms": "Local explanatory paraphrase. Underlying source retains original rights.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:05:50.229904+00:00"
+  },
+  "guidance/Bay-of-Bengal-barrier-layer-thickness-summary.txt": {
+    "url": "https://doi.org/10.1175/JPO-D-18-0204.1",
+    "citation": "https://doi.org/10.1175/JPO-D-18-0204.1",
+    "terms": "Local explanatory paraphrase. Underlying source retains original rights.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:05:50.231333+00:00"
+  },
+  "guidance/Freshwater-and-ocean-salinity-summary.txt": {
+    "url": "https://salinity.oceansciences.org/docs/aq_sacd_litho_final.pdf#page=2",
+    "citation": "https://salinity.oceansciences.org/docs/aq_sacd_litho_final.pdf#page=2",
+    "terms": "Local explanatory paraphrase. Underlying source retains original rights.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:05:50.232530+00:00"
+  },
+  "guidance/Wind-vector-and-scalar-averaging-summary.txt": {
+    "url": "https://www.ndbc.noaa.gov/faq/wndav.shtml",
+    "citation": "https://www.ndbc.noaa.gov/faq/wndav.shtml",
+    "terms": "Local explanatory paraphrase. Check NOAA source credits.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:11:13.115291+00:00"
+  },
+  "guidance/GPCP-precipitation-rate-summary.txt": {
+    "url": "https://psl.noaa.gov/data/gridded/data.gpcp.html",
+    "citation": "https://psl.noaa.gov/data/gridded/data.gpcp.html",
+    "terms": "Local explanatory paraphrase. Check NOAA source credits.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:11:13.117655+00:00"
+  },
+  "guidance/OISST-analysis-summary.txt": {
+    "url": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+    "citation": "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+    "terms": "Local explanatory paraphrase. Check NOAA source credits.",
+    "version": "v6",
+    "accessed": "2026-12-22T23:11:13.119158+00:00"
+  }
+}

@@ -1,0 +1,1 @@
+Sensor drift can introduce errors into real-time Argo measurements of temperature, pressure and salinity. In delayed mode, experts check for drift and correct affected measurements. For high-accuracy work, use the adjusted values and inspect their quality flags and error estimates.

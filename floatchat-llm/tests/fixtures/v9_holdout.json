@@ -1,0 +1,234 @@
+[
+  {
+    "sea": "Arabian Sea",
+    "year": 2021,
+    "z": 24,
+    "m": "March",
+    "core": "temperature",
+    "questions": [
+      "Mean temperature in Arabian Sea at 24 m in March 2021",
+      "Now at 41 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2020,
+    "z": 195,
+    "m": "March",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 195 m in March 2020",
+      "Now at 212 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Bay of Bengal",
+    "year": 2023,
+    "z": 194,
+    "m": "April",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Bay of Bengal at 194 m in April 2023",
+      "Now at 211 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2021,
+    "z": 186,
+    "m": "August",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 186 m in August 2021",
+      "Now at 203 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2023,
+    "z": 95,
+    "m": "August",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 95 m in August 2023",
+      "Now at 112 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2021,
+    "z": 131,
+    "m": "April",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 131 m in April 2021",
+      "Now at 148 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Bay of Bengal",
+    "year": 2022,
+    "z": 179,
+    "m": "August",
+    "core": "temperature",
+    "questions": [
+      "Mean temperature in Bay of Bengal at 179 m in August 2022",
+      "Now at 196 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Bay of Bengal",
+    "year": 2019,
+    "z": 32,
+    "m": "November",
+    "core": "temperature",
+    "questions": [
+      "Mean temperature in Bay of Bengal at 32 m in November 2019",
+      "Now at 49 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2025,
+    "z": 284,
+    "m": "August",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 284 m in August 2025",
+      "Now at 301 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Bay of Bengal",
+    "year": 2022,
+    "z": 142,
+    "m": "August",
+    "core": "temperature",
+    "questions": [
+      "Mean temperature in Bay of Bengal at 142 m in August 2022",
+      "Now at 159 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Arabian Sea",
+    "year": 2021,
+    "z": 301,
+    "m": "March",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Arabian Sea at 301 m in March 2021",
+      "Now at 318 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "sea": "Bay of Bengal",
+    "year": 2019,
+    "z": 249,
+    "m": "March",
+    "core": "salinity",
+    "questions": [
+      "Mean salinity in Bay of Bengal at 249 m in March 2019",
+      "Now at 266 m",
+      "Give me the graph for that"
+    ]
+  },
+  {
+    "year": 2020,
+    "sea": "Bay of Bengal",
+    "m": "September",
+    "target": 17,
+    "questions": [
+      "What is the mean depth of the 17 degree isotherm in the Bay of Bengal in September 2020?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2021,
+    "sea": "Arabian Sea",
+    "m": "May",
+    "target": 21,
+    "questions": [
+      "What is the mean depth of the 21 degree isotherm in the Arabian Sea in May 2021?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2022,
+    "sea": "Arabian Sea",
+    "m": "May",
+    "target": 15,
+    "questions": [
+      "What is the mean depth of the 15 degree isotherm in the Arabian Sea in May 2022?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2024,
+    "sea": "Arabian Sea",
+    "m": "May",
+    "target": 18,
+    "questions": [
+      "What is the mean depth of the 18 degree isotherm in the Arabian Sea in May 2024?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2020,
+    "sea": "Bay of Bengal",
+    "m": "May",
+    "target": 15,
+    "questions": [
+      "What is the mean depth of the 15 degree isotherm in the Bay of Bengal in May 2020?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2020,
+    "sea": "Arabian Sea",
+    "m": "May",
+    "target": 16,
+    "questions": [
+      "What is the mean depth of the 16 degree isotherm in the Arabian Sea in May 2020?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2020,
+    "sea": "Bay of Bengal",
+    "m": "September",
+    "target": 16,
+    "questions": [
+      "What is the mean depth of the 16 degree isotherm in the Bay of Bengal in September 2020?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  },
+  {
+    "year": 2025,
+    "sea": "Bay of Bengal",
+    "m": "September",
+    "target": 20,
+    "questions": [
+      "What is the mean depth of the 20 degree isotherm in the Bay of Bengal in September 2025?",
+      "Use the deepest crossing instead",
+      "And in October?"
+    ]
+  }
+]

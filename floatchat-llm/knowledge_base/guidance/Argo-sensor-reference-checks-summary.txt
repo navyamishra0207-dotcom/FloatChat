@@ -1,0 +1,1 @@
+Argo temperature and pressure sensors are accurate but can still have errors. Scientists have assessed Argo sensor accuracy using high-quality ship measurements for comparison. Argo can flag salinity sensor drift in real time and adjust affected salinity values in delayed mode. Thermal lag during ascent through steep temperature gradients is a different source of error.

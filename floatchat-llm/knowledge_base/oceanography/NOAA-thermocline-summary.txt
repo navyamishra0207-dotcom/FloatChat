@@ -1,0 +1,1 @@
+Thermocline definition. A thermocline is a layer where water temperature falls steeply as depth increases. It separates the relatively warm, well-mixed upper ocean from the much cooler water at greater depths. Source summary based on NOAA National Ocean Service, What is a thermocline?

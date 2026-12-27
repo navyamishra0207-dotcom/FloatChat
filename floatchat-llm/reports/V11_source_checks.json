@@ -1,0 +1,22 @@
+{
+  "checked": {
+    "pressure": 150,
+    "salinity": 135,
+    "temperature": 145,
+    "prof_files": 15,
+    "doxy": 75,
+    "ph": 30,
+    "nitrate": 35,
+    "bbp700": 35,
+    "chlorophyll": 15,
+    "Sprof_files": 15,
+    "derived_levels": 11471
+  },
+  "mismatches": [],
+  "max_abs": {
+    "ct": 0,
+    "sigma0": 0,
+    "aou": 0,
+    "oxygen_sat": 5.197092534103831e-06
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "sources": {
+    "ocean": [
+      "Indian Ocean circulation and air–sea exchange",
+      "https://os.copernicus.org/articles/17/1677/2021/"
+    ],
+    "heat": [
+      "Near-surface heat budgets of the Arabian Sea and Bay of Bengal",
+      "https://doi.org/10.1029/2000JC000679"
+    ],
+    "layers": [
+      "Mixed-layer dynamics in the two basins",
+      "https://doi.org/10.1029/2003JC002000"
+    ],
+    "nutrients": [
+      "Summer monsoon productivity in the two basins",
+      "https://doi.org/10.1029/2002GL016013"
+    ],
+    "oxygen": [
+      "Arabian Sea oxygen minimum zone processes",
+      "https://doi.org/10.3389/fmars.2023.1122043"
+    ],
+    "export": [
+      "Contrasting oxygen minima and remineralization depth",
+      "https://doi.org/10.1002/2017GL075157"
+    ],
+    "ph": [
+      "Contrasting pH variability in both seas",
+      "https://pubmed.ncbi.nlm.nih.gov/38289549/"
+    ],
+    "acid": [
+      "Seawater carbonate chemistry",
+      "https://oceanacidification.noaa.gov/What-is-Ocean-Acidification/"
+    ],
+    "density": [
+      "TEOS-10 potential density anomaly",
+      "https://www.teos-10.org/pubs/gsw/html/gsw_sigma0.html"
+    ],
+    "ct": [
+      "TEOS-10 manual on potential enthalpy",
+      "https://teos-10.org/pubs/gsw/v3_04/pdf/TEOS-10_Manual.pdf#page=37"
+    ],
+    "sol": [
+      "TEOS-10 oxygen solubility",
+      "https://www.teos-10.org/pubs/gsw/html/gsw_O2sol_SP_pt.html"
+    ],
+    "aou": [
+      "World Ocean Atlas oxygen quantities",
+      "https://www.ncei.noaa.gov/sites/default/files/2020-04/woa09_vol3_text.pdf"
+    ],
+    "pigment": [
+      "BGC-Argo chlorophyll fluorescence",
+      "https://biogeochemical-argo.org/measured-variables-chlorophyll-a.php"
+    ],
+    "particle": [
+      "BGC-Argo suspended particles",
+      "https://biogeochemical-argo.org/measured-variables-suspended-particles.php"
+    ],
+    "float": [
+      "Argo profiling cycle",
+      "https://argo.ucsd.edu/how-do-floats-work/"
+    ],
+    "levels": [
+      "Argo sampling and CTD instruments",
+      "https://argo.ucsd.edu/data/data-faq/"
+    ],
+    "z": [
+      "TEOS-10 pressure to height conversion",
+      "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_z_from_p.html"
+    ],
+    "gradient": [
+      "Rutgers Ocean Data Labs on density and stratification",
+      "https://datalab.marine.rutgers.edu/ooi-lab-exercises/lab-5-investigating-density-and-stratification-in-the-ocean/lab-5-instructor-guide/"
+    ],
+    "flux": [
+      "WHOI OAFlux turbulent flux equations",
+      "https://oaflux.whoi.edu/overview/what-are-the-differences/"
+    ],
+    "jet": [
+      "African topography and the South Asian monsoon",
+      "https://doi.org/10.1175/JAS-D-15-0182.1"
+    ],
+    "rain": [
+      "Bay of Bengal temperature gradients and monsoon rainfall",
+      "https://doi.org/10.1175/JCLI-D-22-0288.1"
+    ],
+    "sampling": [
+      "Argo sampling design",
+      "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/05/argo-design.pdf"
+    ],
+    "storage": [
+      "NOAA ocean heat content algorithm",
+      "https://www.ncei.noaa.gov/pub/data/sds/cdr/CDRs/Ocean_Heat_Content/AlgorithmDescription_01B-41.pdf"
+    ],
+    "advection": [
+      "Seasonal circulation and Arabian Sea oxygen",
+      "https://os.copernicus.org/articles/16/1459/2020/"
+    ],
+    "nitrate": [
+      "BGC-Argo nitrate dynamics",
+      "https://biogeochemical-argo.org/measured-variables-nitrate.php"
+    ],
+    "gpcp": [
+      "NOAA GPCP monthly precipitation",
+      "https://psl.noaa.gov/data/gridded/data.gpcp.html"
+    ],
+    "oisst": [
+      "NOAA daily OISST",
+      "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+    ],
+    "ersst": [
+      "NOAA monthly ERSSTv5",
+      "https://psl.noaa.gov/data/gridded/data.noaa.ersst.v5.html"
+    ],
+    "reanalysis": [
+      "NOAA NCEP/NCAR Reanalysis",
+      "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html"
+    ],
+    "gulf": [
+      "Float observations of northwestern Indian Ocean water masses",
+      "https://os.copernicus.org/articles/8/227/2012/"
+    ],
+    "transport": [
+      "Subsurface salinity anomalies in the Bay of Bengal",
+      "https://os.copernicus.org/articles/17/393/2021/"
+    ],
+    "oxycycle": [
+      "BGC-Argo oxygen and biological production",
+      "https://biogeochemical-argo.org/measured-variables-oxygen.php"
+    ],
+    "upwell": [
+      "NOAA Fisheries upwelling indicators",
+      "https://www.fisheries.noaa.gov/west-coast/science-data/local-physical-indicators"
+    ]
+  },
+  "facts": {
+    "fresh": [
+      "ocean",
+      "Rainfall and river discharge dilute the Bay of Bengal’s surface waters. In the Arabian Sea, evaporation removes water while leaving dissolved salts behind, so surface salinity is generally higher there.",
+      "Rivers and rain freshen the Bay of Bengal. Evaporation concentrates salt in the Arabian Sea."
+    ],
+    "cap": [
+      "heat",
+      "A fresher, lighter layer near the surface of the Bay of Bengal resists vertical mixing. That can reduce how much colder water reaches the surface from below.",
+      "Light, fresh water sits on top in the Bay and makes it harder for wind to mix cooler water upward."
+    ],
+    "cool": [
+      "ocean",
+      "During the southwest monsoon, winds drive surface water away from the Somali coast. Cooler water rises to replace it through upwelling, lowering sea surface temperature in parts of the Arabian Sea.",
+      "Summer monsoon winds bring cooler water to the surface off Somalia in the Arabian Sea."
+    ],
+    "mix": [
+      "layers",
+      "A mixed-layer model found that summer winds stirred the Arabian Sea more deeply than the Bay of Bengal. In winter, the stronger deepening in the Arabian Sea was linked instead to surface buoyancy loss.",
+      "In a model, stronger wind mixing in summer and denser surface water in winter deepened the mixed layer more in the Arabian Sea."
+    ],
+    "barrier": [
+      "ocean",
+      "In the Bay of Bengal, salinity can change sharply above the main temperature drop. This separates the density mixed layer from the deeper warm layer, creating a barrier to mixing.",
+      "In the Bay, the salty water below the fresh surface can still be warm. The biggest changes in salt and temperature need not occur at the same depth."
+    ],
+    "food": [
+      "nutrients",
+      "In summer, freshwater stratification in the Bay of Bengal can restrict nitrate supply from deeper water. In the Arabian Sea, currents and upwelling can deliver nutrient-rich water to the sunlit layer, supporting phytoplankton growth.",
+      "Summer mixing can bring nutrients into sunlight in the Arabian Sea. The Bay’s fresh surface layer can slow that supply."
+    ],
+    "shelf": [
+      "ocean",
+      "There are local exceptions. On the northern Bay of Bengal shelf, river nutrients and winter mixing can support higher production even when offshore waters are nutrient-poor.",
+      "Near the coast, rivers can also supply nutrients to the Bay."
+    ],
+    "resp": [
+      "oxygen",
+      "Below the sunlit layer, microbes consume dissolved oxygen as they break down sinking organic matter. Oxygen can remain low where circulation replaces it slowly. Both processes help maintain the Arabian Sea’s oxygen minimum zone.",
+      "Microbes use up oxygen as they break down sinking material. In parts of the Arabian Sea, currents replace that oxygen slowly."
+    ],
+    "sink": [
+      "export",
+      "The depth at which particles break down also matters. A model comparing the two basins found that deeper breakdown in the Bay of Bengal can shift oxygen demand away from intermediate waters. This is one proposed explanation for the contrasting oxygen minima.",
+      "A model suggests that sinking material may break down deeper in the Bay of Bengal, shifting where oxygen is used up."
+    ],
+    "carbonate": [
+      "acid",
+      "When dissolved carbon dioxide increases, it shifts the carbonate balance and can raise hydrogen ion concentration, lowering seawater pH.",
+      "More dissolved carbon dioxide can make seawater more acidic and lower its pH."
+    ],
+    "phstudy": [
+      "ph",
+      "During the southwest monsoon, a cruise study found lower pH in the Bay of Bengal than in the Arabian Sea at 30–100 m. The authors identified freshwater input, mixing and eddies as possible contributors, without isolating a single cause.",
+      "A summer cruise study found lower pH at some depths in the Bay. River water, mixing and swirling currents could all contribute."
+    ],
+    "sigma": [
+      "density",
+      "Potential density anomaly (σ₀) compares seawater at a common reference pressure. Salinity and Conservative Temperature both matter, so temperature differences can reinforce or offset the effect of salinity on density.",
+      "Salt and temperature both affect density. Their effects can add up or partly cancel."
+    ],
+    "conservative": [
+      "ct",
+      "Conservative Temperature tracks the heat carried by seawater using potential enthalpy. Water masses can therefore differ in Conservative Temperature after different histories of heating, cooling and mixing.",
+      "Conservative Temperature tracks heat carried by the water. Heating, cooling and mixing can change it."
+    ],
+    "store": [
+      "storage",
+      "Heat content depends on the temperature throughout the chosen layer. Two places with similar surface temperatures can store different amounts of heat if warm water extends deeper in one of them.",
+      "A thick warm layer stores more heat than a thin one at the same surface temperature, other things being equal."
+    ],
+    "solubility": [
+      "sol",
+      "Temperature and salinity set the oxygen concentration expected at equilibrium with air. Warmer or saltier water generally holds less dissolved oxygen at equilibrium.",
+      "Warm or salty water generally holds less oxygen when it is in balance with the air."
+    ],
+    "utilization": [
+      "aou",
+      "Apparent oxygen utilization (AOU) is the equilibrium oxygen concentration minus the measured concentration. A larger deficit can reflect more oxygen consumption, but AOU alone does not give a respiration rate.",
+      "AOU measures how far oxygen falls below its equilibrium value. It does not tell us how fast oxygen was used."
+    ],
+    "saturation": [
+      "aou",
+      "Percent oxygen saturation divides measured oxygen by its equilibrium value and multiplies by 100. The same oxygen concentration can therefore correspond to different saturation percentages.",
+      "Oxygen saturation compares the oxygen present with how much water could hold in balance with air."
+    ],
+    "colour": [
+      "pigment",
+      "Chlorophyll-a is a pigment. Floats estimate it from fluorescence, which can weaken in bright daylight. A difference in chlorophyll does not directly measure the rate of photosynthesis.",
+      "Floats use light from a pigment to estimate chlorophyll. Bright sunlight can weaken that signal."
+    ],
+    "particles": [
+      "particle",
+      "Particle backscatter at 700 nm responds to suspended particles that redirect light toward the sensor. A change in particle abundance or composition can change the signal, so it cannot identify a phytoplankton bloom by itself.",
+      "Particles scatter light back to the float. Some particles are living cells and others are not."
+    ],
+    "profile": [
+      "float",
+      "Argo floats drift between profiles and record measurements during ascent. An average of sampling depths describes where the instruments took readings, not how deep the seabed is.",
+      "A float measures water at many levels. Its average measurement depth is not the depth of the sea."
+    ],
+    "sampling": [
+      "levels",
+      "Different float instruments can sample individual levels or average over depth intervals. A profile with more reported levels contributes more to a mean calculated per reading.",
+      "A float reporting more levels gets more weight if every reading counts equally."
+    ],
+    "pressure": [
+      "z",
+      "Sea pressure increases with the water column above the sensor. Converting pressure in dbar to depth in metres also depends on latitude, so the two coordinates are not exactly interchangeable. A higher mean pressure can simply indicate more deep samples.",
+      "Deeper water has more water above it and greater pressure. Metres and decibars are different units."
+    ],
+    "gradient": [
+      "gradient",
+      "A thermocline is a layer of rapid temperature change. A halocline marks rapid salinity change and a pycnocline marks rapid density change. These layers need not coincide because density responds to both temperature and salinity.",
+      "Temperature, salt and density can each change most sharply at a different depth."
+    ],
+    "monsoon": [
+      "ocean",
+      "Monsoon winds reverse seasonally over the northern Indian Ocean. A regional average can therefore change with the months included and with how much of each basin lies in the main wind path.",
+      "Monsoon winds change direction with the seasons. The months and places sampled matter."
+    ],
+    "jet": [
+      "jet",
+      "The summer monsoon concentrates strong cross-equatorial airflow near Somalia, along the western Arabian Sea. The Bay of Bengal lies farther east, outside the core of this low-level jet. This helps explain why summer winds can be stronger over parts of the Arabian Sea.",
+      "A strong summer air current runs near Somalia, much closer to the Arabian Sea than to the Bay of Bengal."
+    ],
+    "vector": [
+      "flux",
+      "Eastward and northward wind are signed components. A change in direction can change either component even at constant speed. Opposing winds can cancel in a time average.",
+      "Wind direction matters. Winds blowing opposite ways can cancel in an average even when both are strong."
+    ],
+    "latent": [
+      "flux",
+      "Latent heat flux tracks energy exchanged through evaporation. Stronger wind or a larger humidity difference between the surface and the air can increase evaporative heat loss. Humid air can limit it even in strong winds.",
+      "Evaporation takes heat from the sea. Wind and dry air usually increase that loss."
+    ],
+    "sensible": [
+      "flux",
+      "Sensible heat flux depends on wind and the temperature difference between water and air. Strong winds enhance direct heat exchange, but the temperature difference determines which way the heat moves.",
+      "The warmer side heats the cooler side. Wind helps move heat between the sea and the air."
+    ],
+    "convection": [
+      "rain",
+      "During the southwest monsoon, the pattern of warm and cool surface waters in the Bay of Bengal helps organize rising moist air and rainfall. The location of the warm water matters as well as the basin average.",
+      "Warm patches of ocean help moist air rise and form rain. Where those patches occur matters."
+    ],
+    "coverage": [
+      "sampling",
+      "Floats sample different places and times as they drift. If one region has proportionally more observations in a particular season, depth range or water mass, that imbalance can shift the comparison.",
+      "The two seas may have been sampled in different places, seasons or depths. That can change an average."
+    ],
+    "nitrogen": [
+      "nitrate",
+      "Nitrate reflects both supply and uptake. Phytoplankton draw it down in the sunlit layer, while breakdown of sinking material returns nutrients at depth. High productivity can leave little surface nitrate after a bloom.",
+      "Tiny algae use nitrate to grow. When sinking material breaks down, nutrients return to deeper water."
+    ],
+    "vent": [
+      "advection",
+      "As monsoon currents change, different water masses enter the Arabian Sea at intermediate depths. Their oxygen content can shift the local oxygen minimum even without a change in local respiration.",
+      "Seasonal currents carry water with different amounts of oxygen into the Arabian Sea."
+    ],
+    "ballast": [
+      "export",
+      "One hypothesis for the Bay of Bengal is that river-borne minerals combine with organic particles, making them sink faster. Testing this mechanism needs particle composition and sinking rates.",
+      "River minerals may help organic particles sink faster in the Bay of Bengal."
+    ],
+    "rain": [
+      "heat",
+      "The northern Bay of Bengal receives heavy monsoon rain. Warm surface waters can help sustain convection there, while wind-driven cooling in the western Arabian Sea can limit that feedback.",
+      "Warm water in the Bay can help rain clouds develop. Winds cool parts of the Arabian Sea."
+    ],
+    "motion": [
+      "ocean",
+      "Currents transport water with different temperatures and salinities between parts of the northern Indian Ocean. At depth, compare the water masses reaching each basin before attributing a difference to local surface weather.",
+      "Currents bring water from different places. Deep water need not reflect today’s weather at the surface."
+    ],
+    "thermo": [
+      "ocean",
+      "Upwelling off the western Arabian Sea lifts colder subsurface water toward the surface during the southwest monsoon. This can move the thermocline, where temperature changes sharply, upward locally.",
+      "In summer, winds can lift the colder water off the western Arabian Sea closer to the surface."
+    ],
+    "heatwind": [
+      "heat",
+      "In summer, stronger winds over the Arabian Sea can stir and cool the upper ocean more than the weaker winds over the Bay of Bengal. Wind speed alone cannot determine the regional heat budget.",
+      "Summer winds often stir the Arabian Sea more strongly than the Bay of Bengal."
+    ],
+    "gpcp": [
+      "gpcp",
+      "GPCP combines precipitation observations into monthly grid estimates. A basin mean can hide short rain events and narrow coastal rain bands.",
+      "A monthly rainfall map smooths out individual storms."
+    ],
+    "oisst": [
+      "oisst",
+      "Daily OISST blends observations from multiple platforms onto a grid. Interpolation fills gaps, so neighbouring grid cells are not independent direct measurements.",
+      "Daily temperature maps fill gaps between observations. Not every pixel was measured directly."
+    ],
+    "ersst": [
+      "ersst",
+      "ERSST is a monthly reconstruction of surface temperature. It can smooth short events and narrow fronts that affect individual profiles.",
+      "A monthly sea temperature map can hide a short event or a narrow front."
+    ],
+    "reanalysis": [
+      "reanalysis",
+      "The wind and heat flux fields are gridded reanalysis estimates. Averaging across cells or months can hide coastal gradients and short wind events.",
+      "These maps combine observations with a model. Monthly averages can hide short events."
+    ],
+    "saltseason": [
+      "ocean",
+      "Summer currents carry salty Arabian Sea water toward the Bay of Bengal. In winter, the current reverses and carries fresher water toward the Arabian Sea, redistributing the salinity contrast.",
+      "Summer currents move salty water into the Bay. In winter, they carry fresher water in the other direction."
+    ],
+    "windcycle": [
+      "ocean",
+      "With the monsoon reversal, surface currents also change direction. A comparison of summer and winter can reveal differences that an annual mean hides.",
+      "Monsoon winds and surface currents reverse direction during the year."
+    ],
+    "water": [
+      "gulf",
+      "Profiles in the Arabian Sea have detected salty water that originated in the Persian Gulf. Such intrusions can change local temperature and salinity below the surface. Identifying one requires the shape of the temperature and salinity profiles.",
+      "Some salty water in the Arabian Sea comes from the Persian Gulf. To identify it, check how salt and temperature change with depth."
+    ],
+    "transport": [
+      "transport",
+      "During the summer monsoon, currents carry salty Arabian Sea water into the Bay of Bengal. Below the fresh surface layer, water arriving from elsewhere can weaken the contrast seen at the surface.",
+      "Currents can bring salty water from the Arabian Sea into the Bay under the fresher surface layer."
+    ],
+    "photosynthesis": [
+      "oxycycle",
+      "Near the surface, phytoplankton produce oxygen through photosynthesis while organisms consume it through respiration. The balance can differ even when water temperatures are similar.",
+      "Tiny algae release oxygen in sunlight. Living things also use oxygen as they breathe."
+    ],
+    "upoxygen": [
+      "upwell",
+      "Upwelling can carry oxygen-poor water toward the surface. The nutrients it brings can fuel a bloom, and the later breakdown of that material can consume more oxygen. This is a possible pathway, not a measurement of local upwelling.",
+      "Rising water can bring little oxygen but many nutrients. When a bloom dies, its decay uses up oxygen."
+    ],
+    "isolation": [
+      "oxygen",
+      "Vertical stratification makes it harder for oxygen-rich surface water to mix downward. Where this supply weakens, respiration can lower subsurface oxygen even if production at the surface is unchanged.",
+      "Strong layers slow the mixing that carries oxygen down from the surface."
+    ],
+    "reeval": [
+      "sampling",
+      "A reading-weighted mean gives a float more influence when it reports more observations. A float-weighted mean gives every contributing float the same influence. The ranking can reverse if heavily sampled floats encountered unusual conditions.",
+      "A float with many readings can dominate an average. Counting each float equally can change which sea comes out higher."
+    ]
+  },
+  "fields": {
+    "temperature": [
+      "cool",
+      "cap",
+      "mix",
+      "motion"
+    ],
+    "salinity": [
+      "fresh",
+      "transport",
+      "barrier"
+    ],
+    "doxy": [
+      "resp",
+      "sink",
+      "vent",
+      "solubility"
+    ],
+    "oxygen_sat": [
+      "saturation",
+      "solubility",
+      "sink",
+      "resp"
+    ],
+    "aou": [
+      "utilization",
+      "resp",
+      "sink",
+      "vent",
+      "solubility"
+    ],
+    "chlorophyll": [
+      "food",
+      "colour",
+      "shelf"
+    ],
+    "nitrate": [
+      "food",
+      "nitrogen",
+      "shelf"
+    ],
+    "ph": [
+      "phstudy",
+      "carbonate"
+    ],
+    "bbp700": [
+      "particles",
+      "ballast",
+      "food"
+    ],
+    "depth_m": [
+      "profile",
+      "sampling",
+      "pressure"
+    ],
+    "pressure": [
+      "pressure",
+      "profile",
+      "sampling"
+    ],
+    "ct": [
+      "conservative",
+      "cool",
+      "cap",
+      "motion"
+    ],
+    "sigma0": [
+      "sigma",
+      "fresh",
+      "cap",
+      "motion"
+    ],
+    "mld": [
+      "mix",
+      "cap",
+      "barrier"
+    ],
+    "thermocline": [
+      "thermo",
+      "barrier",
+      "mix"
+    ],
+    "halocline": [
+      "gradient",
+      "fresh",
+      "transport",
+      "barrier"
+    ],
+    "pycnocline": [
+      "gradient",
+      "sigma",
+      "barrier",
+      "mix"
+    ],
+    "heat100": [
+      "store",
+      "cool",
+      "cap",
+      "conservative"
+    ],
+    "sst": [
+      "cool",
+      "cap",
+      "mix"
+    ],
+    "oisst": [
+      "cool",
+      "cap",
+      "mix"
+    ],
+    "wind": [
+      "jet",
+      "monsoon",
+      "heatwind"
+    ],
+    "wind_u": [
+      "vector",
+      "monsoon",
+      "jet"
+    ],
+    "wind_v": [
+      "vector",
+      "monsoon",
+      "jet"
+    ],
+    "latent": [
+      "latent",
+      "heatwind",
+      "monsoon"
+    ],
+    "sensible": [
+      "sensible",
+      "cool",
+      "heatwind"
+    ],
+    "rain": [
+      "rain",
+      "convection",
+      "jet"
+    ]
+  },
+  "passages": {
+    "fresh": [
+      19,
+      "aad499cc3752d8957e590386f4636f0711d6c2e2c314a8b1b3991fabd0bf98c1",
+      "Strong evaporation over the Arabian Sea"
+    ],
+    "barrier": [
+      42,
+      "27ccac1175419674b7b2074469879df067653b0f8dc8698be7f184db76c9df5e",
+      "The freshwater input creates"
+    ],
+    "cool": [
+      42,
+      "27ccac1175419674b7b2074469879df067653b0f8dc8698be7f184db76c9df5e",
+      "While the southwesterlies"
+    ],
+    "monsoon": [
+      21,
+      "84dd854e50933f47ea1b6d6574d0e79fec2b376d0fe1077bc1770cbcebd5d128",
+      "the winds over the Indian Ocean"
+    ],
+    "windcycle": [
+      21,
+      "84dd854e50933f47ea1b6d6574d0e79fec2b376d0fe1077bc1770cbcebd5d128",
+      "the winds over the Indian Ocean"
+    ],
+    "shelf": [
+      119,
+      "4cd700fc63948727bcb793276df2a44344b853d1c67a0d0202772246384e5e06",
+      "primary production over the shelf"
+    ],
+    "saltseason": [
+      102,
+      "cf7f6ffee16b9f9bef51bd42db7bded5d5689b5344de4c0767aa5e56fb19dfda",
+      "During the winter monsoon"
+    ]
+  }
+}

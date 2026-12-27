@@ -1,0 +1,1 @@
+A scalar average of wind speed averages the individual speeds. A vector average combines wind components before taking the magnitude. When wind direction reverses, opposing components can cancel. The magnitude of the mean wind vector can therefore be smaller than the mean of the wind speeds, even when the wind is strong. The same distinction applies to a monthly average.

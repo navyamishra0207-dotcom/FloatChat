@@ -1,0 +1,822 @@
+[
+ [
+  {
+   "category": "numeric",
+   "q": "Find the median temperature at 54 m for the Arabian Sea",
+   "expect": {
+    "v": "temperature",
+    "z": 54,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Find the median salinity at 1091 dbar for the Bay of Bengal",
+   "expect": {
+    "v": "salinity",
+    "z": 1091,
+    "unit": "dbar",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 1291 m, what is the median dissolved oxygen in the Bay of Bengal?",
+   "expect": {
+    "v": "doxy",
+    "z": 1291,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 1800 m, what is the mean nitrate in the Arabian Sea?",
+   "expect": {
+    "v": "nitrate",
+    "z": 1800,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 1598 m, what is the mean chlorophyll in the Arabian Sea?",
+   "expect": {
+    "v": "chlorophyll",
+    "z": 1598,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean pH in the Bay of Bengal at 1521 m",
+   "expect": {
+    "v": "ph",
+    "z": 1521,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean backscatter in the Arabian Sea at 305 dbar",
+   "expect": {
+    "v": "bbp700",
+    "z": 305,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "median temperature in the Arabian Sea at 125 m",
+   "expect": {
+    "v": "temperature",
+    "z": 125,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 933 dbar, what is the median salinity in the Bay of Bengal?",
+   "expect": {
+    "v": "salinity",
+    "z": 933,
+    "unit": "dbar",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "median dissolved oxygen in the Bay of Bengal at 754 m",
+   "expect": {
+    "v": "doxy",
+    "z": 754,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Bay of Bengal, 1777 m \u2014 median nitrate?",
+   "expect": {
+    "v": "nitrate",
+    "z": 1777,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Find the median chlorophyll at 1890 m for the Arabian Sea",
+   "expect": {
+    "v": "chlorophyll",
+    "z": 1890,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Arabian Sea, 34 dbar \u2014 mean pH?",
+   "expect": {
+    "v": "ph",
+    "z": 34,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Bay of Bengal, 385 m \u2014 median backscatter?",
+   "expect": {
+    "v": "bbp700",
+    "z": 385,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Find the median temperature at 1938 m for the Arabian Sea",
+   "expect": {
+    "v": "temperature",
+    "z": 1938,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 697 m, what is the median salinity in the Bay of Bengal?",
+   "expect": {
+    "v": "salinity",
+    "z": 697,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 448 dbar, what is the mean dissolved oxygen in the Arabian Sea?",
+   "expect": {
+    "v": "doxy",
+    "z": 448,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Find the mean nitrate at 22 m for the Arabian Sea",
+   "expect": {
+    "v": "nitrate",
+    "z": 22,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean chlorophyll in the Arabian Sea at 769 m",
+   "expect": {
+    "v": "chlorophyll",
+    "z": 769,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 1675 m, what is the median pH in the Arabian Sea?",
+   "expect": {
+    "v": "ph",
+    "z": 1675,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 691 dbar, what is the median backscatter in the Arabian Sea?",
+   "expect": {
+    "v": "bbp700",
+    "z": 691,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Find the median temperature at 1306 m for the Arabian Sea",
+   "expect": {
+    "v": "temperature",
+    "z": 1306,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean salinity in the Arabian Sea at 214 m",
+   "expect": {
+    "v": "salinity",
+    "z": 214,
+    "unit": "m",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Bay of Bengal, 1477 dbar \u2014 mean dissolved oxygen?",
+   "expect": {
+    "v": "doxy",
+    "z": 1477,
+    "unit": "dbar",
+    "region": "Bay of Bengal",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean nitrate in the Bay of Bengal at 566 m",
+   "expect": {
+    "v": "nitrate",
+    "z": 566,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 580 dbar, what is the mean chlorophyll in the Arabian Sea?",
+   "expect": {
+    "v": "chlorophyll",
+    "z": 580,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "Arabian Sea, 507 dbar \u2014 mean pH?",
+   "expect": {
+    "v": "ph",
+    "z": 507,
+    "unit": "dbar",
+    "region": "Arabian Sea",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "At 849 m, what is the median backscatter in the Bay of Bengal?",
+   "expect": {
+    "v": "bbp700",
+    "z": 849,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "median temperature in the Bay of Bengal at 1872 m",
+   "expect": {
+    "v": "temperature",
+    "z": 1872,
+    "unit": "m",
+    "region": "Bay of Bengal",
+    "stat": "median"
+   }
+  }
+ ],
+ [
+  {
+   "category": "numeric",
+   "q": "mean salinity in the Bay of Bengal at 66 dbar",
+   "expect": {
+    "v": "salinity",
+    "z": 66,
+    "unit": "dbar",
+    "region": "Bay of Bengal",
+    "stat": "mean"
+   }
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links wind curl and Ekman pumping? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links fresh lenses and salinity fronts? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links particle sinking and remineralization depth? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links alkalinity and buffering? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links baroclinic waves and thermocline displacement? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links sensor drift and interannual trends? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links nutrient entrainment and sunlight? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links air sea exchange and gas saturation? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links typhoon wakes and heat storage? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links oxygen demand and sinking speed? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links nitrate depletion and new production? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links subduction and ventilation? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links acidity and carbonate saturation? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links remote forcing and coastal sea level? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links winter cooling and convection? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links surface flux and sea breezes? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links tidal mixing and internal waves? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links aerosols and ocean colour? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links monsoon reversals and eddies? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "science",
+   "q": "What links profile spacing and aliased variability? Give one reason the relationship might break down.",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast temperature between the two seas at 110 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 91 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2010",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast salinity between the two seas at 143 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 123 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2011",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast dissolved oxygen between the two seas at 176 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 155 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2012",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast nitrate between the two seas at 209 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 187 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2013",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast chlorophyll between the two seas at 242 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 219 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2014",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast pH between the two seas at 275 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 251 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2015",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast backscatter between the two seas at 308 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 283 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2016",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast temperature between the two seas at 341 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 315 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2017",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast salinity between the two seas at 374 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 347 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2018",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "comparison",
+   "q": "Contrast dissolved oxygen between the two seas at 407 metres",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Repeat at 379 dbar",
+   "expect": {}
+  },
+  {
+   "category": "followup",
+   "q": "Restrict this to 2019",
+   "expect": {}
+  },
+  {
+   "category": "graph",
+   "q": "Graph this comparison please",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Does sunlight alone control phytoplankton?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Can a single float represent an entire basin?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "How would an optode bias change apparent oxygen utilization?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Can you forecast salinity in 2063?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Mean temperature in the Bering Sea at 55 m",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Is an isothermal layer necessarily well mixed?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Show phosphate in both basins at 63 m",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Is zero nitrate guaranteed by a missing record?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "How might a changing float network mimic a trend?",
+   "expect": {}
+  }
+ ],
+ [
+  {
+   "category": "challenge",
+   "q": "Why is equal spacing in pressure different from spacing in depth?",
+   "expect": {}
+  }
+ ]
+]

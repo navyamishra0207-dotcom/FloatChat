@@ -1,0 +1,1 @@
+Argo DATA_MODE describes processing for a core profile. R denotes real-time measurements without adjusted values. A identifies real-time adjusted data. D identifies delayed-mode adjusted data. For biogeochemical measurements, check PARAMETER_DATA_MODE separately for each parameter. Raw measurements and adjusted measurements have separate quality flags.

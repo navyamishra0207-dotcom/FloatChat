@@ -1,0 +1,1156 @@
+[
+  {
+    "q": "How is heat redistributed by the monsoon in the upper ocean?",
+    "key": "monsoon-upper-ocean-heat-budget",
+    "before": {
+      "rank": 4,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/29-2_warner.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.1029/2000jc000679",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "10.5194/essd-18-6945-2026",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_warner.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_weller.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf"
+      ]
+    },
+    "after": {
+      "rank": 5,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.5194/os-17-1677-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_warner.pdf",
+        "10.1029/2000jc000679",
+        "10.5194/essd-18-6945-2026",
+        "10.5194/bg-18-5967-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_weller.pdf"
+      ]
+    },
+    "legacy_s": 2.0619553999986238,
+    "full_s": 2.4072719999985566
+  },
+  {
+    "q": "Why are floats recalibrated with other instruments?",
+    "key": "argo-sensor-reference-checks",
+    "before": {
+      "rank": null,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://argo.ucsd.edu/how-do-floats-work",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://argo.ucsd.edu/expansion/biogeochemical-argo-mission",
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf"
+      ]
+    },
+    "after": {
+      "rank": null,
+      "distinct": 6,
+      "count": 9,
+      "duplicate_fraction": 0.33333333333333337,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://argo.ucsd.edu/expansion/biogeochemical-argo-mission",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://argo.ucsd.edu/how-do-floats-work",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf"
+      ]
+    },
+    "legacy_s": 0.41927660000146716,
+    "full_s": 0.4426541000011639
+  },
+  {
+    "q": "What prevents turbulence from reaching colder layers in the Bay?",
+    "key": "bay-of-bengal-stratification",
+    "before": {
+      "rank": null,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "10.5194/os-17-1677-2021",
+        "10.5194/os-17-1677-2021",
+        "10.5194/os-17-1677-2021",
+        "10.5194/os-17-1677-2021",
+        "https://science.nasa.gov/earth/earth-observatory/what-was-behind-idalias-rapid-intensification-154018",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.1175/jpo-d-18-0204.1",
+        "10.5194/os-20-1441-2024",
+        "10.5194/bg-11-3819-2014",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf"
+      ]
+    },
+    "after": {
+      "rank": null,
+      "distinct": 6,
+      "count": 8,
+      "duplicate_fraction": 0.25,
+      "sources": [
+        "10.5194/os-17-1677-2021",
+        "10.5194/os-20-1441-2024",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.5194/bg-11-3819-2014",
+        "https://science.nasa.gov/earth/earth-observatory/what-was-behind-idalias-rapid-intensification-154018",
+        "10.5194/os-17-1677-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.1175/jpo-d-18-0204.1"
+      ]
+    },
+    "legacy_s": 0.31581199999891396,
+    "full_s": 0.339434399998936
+  },
+  {
+    "q": "Why is a vector average affected by changing direction?",
+    "key": "wind-vector-and-scalar",
+    "before": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://www.ndbc.noaa.gov/faq/wndav.shtml",
+        "https://www.nature.com/articles/s41598-022-11231-7.pdf",
+        "https://www.frontiersin.org/articles/10.3389/feart.2021.738066/pdf",
+        "https://www.nature.com/articles/s43247-024-01525-1.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "10.5194/os-21-3541-2025",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "10.5194/bg-16-1447-2019",
+        "https://www.nature.com/articles/s41612-019-0082-8.pdf"
+      ]
+    },
+    "after": {
+      "rank": 4,
+      "distinct": 8,
+      "count": 9,
+      "duplicate_fraction": 0.11111111111111116,
+      "sources": [
+        "10.5194/os-21-3541-2025",
+        "https://www.nature.com/articles/s41598-022-11231-7.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "https://www.ndbc.noaa.gov/faq/wndav.shtml",
+        "https://www.nature.com/articles/s43247-024-01525-1.pdf",
+        "https://www.frontiersin.org/articles/10.3389/feart.2021.738066/pdf",
+        "10.5194/bg-16-1447-2019",
+        "https://www.nature.com/articles/s41612-019-0082-8.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf"
+      ]
+    },
+    "legacy_s": 0.378837599999315,
+    "full_s": 0.430604700000913
+  },
+  {
+    "q": "How does water enter the Bay of Bengal oxygen minimum zone?",
+    "key": "ventilation-of-the-bay",
+    "before": {
+      "rank": 1,
+      "distinct": 3,
+      "count": 10,
+      "duplicate_fraction": 0.7,
+      "sources": [
+        "10.5194/os-21-1575-2025",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/os-21-1575-2025",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/bg-23-5759-2026",
+        "https://tos.org/oceanography/assets/docs/29-2_sarma.pdf",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/os-21-1575-2025",
+        "10.5194/os-21-1575-2025"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 5,
+      "count": 9,
+      "duplicate_fraction": 0.4444444444444444,
+      "sources": [
+        "10.5194/os-21-1575-2025",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-23-5759-2026",
+        "https://tos.org/oceanography/assets/docs/29-2_sarma.pdf",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-21-1575-2025",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-18-5967-2021"
+      ]
+    },
+    "legacy_s": 0.36884379999901284,
+    "full_s": 0.41069429999879503
+  },
+  {
+    "q": "What is the influence of eddy transport on Arabian Sea oxygen sinks?",
+    "key": "controlling-factors-of-the-oxygen",
+    "before": {
+      "rank": 1,
+      "distinct": 2,
+      "count": 10,
+      "duplicate_fraction": 0.8,
+      "sources": [
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/bg-9-5095-2012",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 4,
+      "count": 8,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "10.5194/bg-9-5095-2012",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf",
+        "10.5194/bg-9-5095-2012",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf",
+        "10.5194/bg-18-5967-2021"
+      ]
+    },
+    "legacy_s": 0.5353584000004048,
+    "full_s": 0.6150471000000834
+  },
+  {
+    "q": "How does stratification drive Arabian Sea deoxygenation?",
+    "key": "arabian-sea-stratification-and-deoxygenation",
+    "before": {
+      "rank": 1,
+      "distinct": 5,
+      "count": 10,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "https://www.nature.com/articles/s43247-026-03714-6_reference.pdf",
+        "10.5194/bg-20-4711-2023",
+        "10.5194/bg-20-4711-2023",
+        "https://www.nature.com/articles/s43247-026-03714-6_reference.pdf",
+        "https://www.nature.com/articles/s43247-026-03714-6_reference.pdf",
+        "10.5194/bg-20-4711-2023",
+        "https://www.nature.com/articles/s43247-025-03112-4.pdf",
+        "10.5194/bg-18-5831-2021",
+        "https://www.nature.com/articles/s43247-025-03112-4.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf"
+      ]
+    },
+    "after": {
+      "rank": 2,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "10.5194/bg-20-4711-2023",
+        "https://www.nature.com/articles/s43247-026-03714-6_reference.pdf",
+        "10.5194/bg-18-5831-2021",
+        "https://www.nature.com/articles/s43247-025-03112-4.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1122043/pdf",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-20-4711-2023",
+        "https://www.nature.com/articles/s43247-026-03714-6_reference.pdf",
+        "https://www.nature.com/articles/s43247-025-03112-4.pdf"
+      ]
+    },
+    "legacy_s": 0.4134057999999641,
+    "full_s": 0.46088889999919047
+  },
+  {
+    "q": "Which corrections are used for oxygen nitrate and pH in delayed mode?",
+    "key": "delayed-mode-quality-control-of-oxygen",
+    "before": {
+      "rank": 1,
+      "distinct": 2,
+      "count": 10,
+      "duplicate_fraction": 0.8,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 4,
+      "count": 7,
+      "duplicate_fraction": 0.4285714285714286,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.go-bgc.org/data/data-faq",
+        "10.5194/essd-18-9429-2026",
+        "https://www.go-bgc.org/data/data-faq",
+        "https://argo.ucsd.edu/data/how-to-use-argo-files"
+      ]
+    },
+    "legacy_s": 0.481482799999867,
+    "full_s": 0.528483199999755
+  },
+  {
+    "q": "What is the extent of the Argo dataset between 1999 and 2019?",
+    "key": "argo-data-1999-2019",
+    "before": {
+      "rank": 1,
+      "distinct": 5,
+      "count": 10,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "10.5194/essd-13-43-2021",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "10.5194/essd-18-6945-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 6,
+      "count": 7,
+      "duplicate_fraction": 0.1428571428571429,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "10.5194/essd-18-6945-2026",
+        "10.5194/essd-13-43-2021",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.go-bgc.org/data/data-faq",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf"
+      ]
+    },
+    "legacy_s": 0.45504609999989043,
+    "full_s": 0.4944357999993372
+  },
+  {
+    "q": "What is the effect of different seasons on barrier layers?",
+    "key": "seasonal-and-interannual-variabilities-of-the-barrie",
+    "before": {
+      "rank": 2,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060985&type=printable",
+        "10.5194/os-16-1285-2020",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "10.5194/os-20-1441-2024",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.5194/os-20-1441-2024",
+        "10.5194/os-20-1441-2024",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060985&type=printable",
+        "10.5194/os-20-1441-2024",
+        "10.5194/bg-11-3819-2014"
+      ]
+    },
+    "after": {
+      "rank": 3,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "10.5194/bg-11-3819-2014",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060985&type=printable",
+        "10.5194/os-16-1285-2020",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "10.5194/os-20-1441-2024",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060985&type=printable",
+        "10.5194/os-17-1677-2021"
+      ]
+    },
+    "legacy_s": 0.4014384999991307,
+    "full_s": 0.43620609999925364
+  },
+  {
+    "q": "How do salinity gradients affect biological productivity?",
+    "key": "salinity-stratification-controlled",
+    "before": {
+      "rank": null,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "https://link.springer.com/content/pdf/10.1186/s40562-025-00454-x.pdf",
+        "10.5194/acp-22-6625-2022",
+        "https://salinity.oceansciences.org/docs/aq_sacd_litho_final.pdf",
+        "https://www.nature.com/articles/s41598-023-47658-9.pdf",
+        "10.5194/os-20-1441-2024",
+        "10.5194/os-20-1441-2024",
+        "10.5194/bg-11-3965-2014",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1291232/pdf"
+      ]
+    },
+    "after": {
+      "rank": null,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/os-20-1441-2024",
+        "10.5194/bg-18-5967-2021",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "https://link.springer.com/content/pdf/10.1186/s40562-025-00454-x.pdf",
+        "10.5194/bg-11-3965-2014",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1291232/pdf",
+        "10.5194/os-17-1677-2021",
+        "https://www.nature.com/articles/s41598-023-47658-9.pdf"
+      ]
+    },
+    "legacy_s": 0.2729408999985026,
+    "full_s": 0.37025009999888425
+  },
+  {
+    "q": "Can reef forming organisms withstand ocean acidification?",
+    "key": "carbonate-shells",
+    "before": {
+      "rank": 7,
+      "distinct": 5,
+      "count": 10,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0096172&type=printable",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0096172&type=printable",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0096172&type=printable",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "10.5194/bg-8-433-2011",
+        "10.5194/bg-18-509-2021"
+      ]
+    },
+    "after": {
+      "rank": 7,
+      "distinct": 5,
+      "count": 7,
+      "duplicate_fraction": 0.2857142857142857,
+      "sources": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0096172&type=printable",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "10.5194/bg-8-433-2011",
+        "10.5194/bg-18-509-2021",
+        "https://www.nature.com/articles/s41598-017-08003-z.pdf",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0096172&type=printable",
+        "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"
+      ]
+    },
+    "legacy_s": 0.4219462000000931,
+    "full_s": 0.44376899999952
+  },
+  {
+    "q": "How does reduced atmospheric exchange affect coastal hypoxia?",
+    "key": "coastal-hypoxia",
+    "before": {
+      "rank": 2,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "https://oceanservice.noaa.gov/facts/deadzone.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "10.5194/bg-9-5095-2012",
+        "https://tos.org/oceanography/assets/docs/29-2_gordon.pdf",
+        "10.5194/os-16-1459-2020",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1123739/pdf"
+      ]
+    },
+    "after": {
+      "rank": 7,
+      "distinct": 6,
+      "count": 9,
+      "duplicate_fraction": 0.33333333333333337,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "10.5194/os-17-1677-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_gordon.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1123739/pdf",
+        "10.5194/bg-18-5967-2021",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.724913/pdf",
+        "https://oceanservice.noaa.gov/facts/deadzone.html",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021"
+      ]
+    },
+    "legacy_s": 0.4372677000010299,
+    "full_s": 0.48455310000099416
+  },
+  {
+    "q": "What is the seasonal climatology used in marine heatwaves?",
+    "key": "marine-heatwaves",
+    "before": {
+      "rank": 1,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "https://www.marineheatwaves.org/mhw-overview.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf",
+        "https://www.nature.com/articles/s41598-017-02688-y.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf",
+        "https://www.nature.com/articles/s41467-023-42219-0.pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf",
+        "https://www.nature.com/articles/s41467-023-38811-z.pdf",
+        "https://www.nature.com/articles/s41467-022-34934-x.pdf"
+      ]
+    },
+    "after": {
+      "rank": 4,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf",
+        "https://www.nature.com/articles/s41598-017-02688-y.pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf",
+        "https://www.nature.com/articles/s41467-023-42219-0.pdf",
+        "https://www.marineheatwaves.org/mhw-overview.html",
+        "https://www.nature.com/articles/s41467-023-38811-z.pdf",
+        "https://www.nature.com/articles/s41467-022-34934-x.pdf",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-18-5967-2021",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2017.00323/pdf"
+      ]
+    },
+    "legacy_s": 0.3905123000004096,
+    "full_s": 0.4497239000011177
+  },
+  {
+    "q": "Does temperature influence the solubility of atmospheric gases?",
+    "key": "noaa-gas-solubility",
+    "before": {
+      "rank": 3,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "10.5194/bg-20-1671-2023",
+        "10.5194/acp-22-6625-2022",
+        "https://dataintheclassroom.noaa.gov/s3/2022-06/waterquality_teacherguide_2022.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2019.00839/pdf",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/bg-20-1671-2023",
+        "https://www.nature.com/articles/s41467-022-32120-7.pdf",
+        "https://www.cmbe.engr.uga.edu/bche3520/other/ch%201%20gas%20solubility.pdf",
+        "10.5194/acp-22-6625-2022"
+      ]
+    },
+    "after": {
+      "rank": 7,
+      "distinct": 7,
+      "count": 9,
+      "duplicate_fraction": 0.2222222222222222,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2019.00839/pdf",
+        "10.5194/bg-20-1671-2023",
+        "https://www.nature.com/articles/s41467-022-32120-7.pdf",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-20-1671-2023",
+        "https://dataintheclassroom.noaa.gov/s3/2022-06/waterquality_teacherguide_2022.pdf",
+        "https://www.cmbe.engr.uga.edu/bche3520/other/ch%201%20gas%20solubility.pdf",
+        "10.5194/acp-22-6625-2022"
+      ]
+    },
+    "legacy_s": 0.36752870000054827,
+    "full_s": 0.3831972999996651
+  },
+  {
+    "q": "How does marine heat fuel a cyclone?",
+    "key": "tropical-cyclone-heat-transfer",
+    "before": {
+      "rank": 9,
+      "distinct": 3,
+      "count": 10,
+      "duplicate_fraction": 0.7,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "https://science.nasa.gov/earth/earth-observatory/cyclone-effects-run-deep-144221",
+        "https://science.nasa.gov/earth/earth-observatory/cyclone-effects-run-deep-144221"
+      ]
+    },
+    "after": {
+      "rank": 10,
+      "distinct": 5,
+      "count": 10,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "10.5194/bg-18-5967-2021",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "10.5194/os-17-1677-2021",
+        "https://www.frontiersin.org/articles/10.3389/fclim.2022.861477/pdf",
+        "https://science.nasa.gov/earth/earth-observatory/cyclone-effects-run-deep-144221",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021",
+        "https://science.nasa.gov/earth/earth-observatory/cyclone-effects-run-deep-144221"
+      ]
+    },
+    "legacy_s": 0.32840030000079423,
+    "full_s": 0.37398600000051374
+  },
+  {
+    "q": "Oceanographic measurements using millions of Argo profiles",
+    "key": "argo-data-1999-2019",
+    "before": {
+      "rank": 10,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf",
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf",
+        "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/07/user_manual_boa_argo-2020.pdf",
+        "10.5194/os-7-783-2011",
+        "https://www.nature.com/articles/s41467-023-42219-0.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.577408/pdf",
+        "https://tos.org/oceanography/assets/docs/13-2_roemmich.pdf",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf"
+      ]
+    },
+    "after": {
+      "rank": null,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf",
+        "10.5194/os-7-783-2011",
+        "https://www.nature.com/articles/s41467-023-42219-0.pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/07/user_manual_boa_argo-2020.pdf",
+        "https://argo.ucsd.edu/data/how-to-use-argo-files",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.577408/pdf",
+        "https://tos.org/oceanography/assets/docs/22-2_roemmich.pdf",
+        "https://tos.org/oceanography/assets/docs/30-2_jayne1.pdf",
+        "https://tos.org/oceanography/assets/docs/13-2_roemmich.pdf"
+      ]
+    },
+    "legacy_s": 0.36816189999990456,
+    "full_s": 0.39647169999989273
+  },
+  {
+    "q": "Argo floats estimating velocity from trajectories",
+    "key": "scripps-argo-trajectory",
+    "before": {
+      "rank": 2,
+      "distinct": 4,
+      "count": 10,
+      "duplicate_fraction": 0.6,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "10.5194/gmd-17-6415-2024",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://argo.ucsd.edu/data/data-faq",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf"
+      ]
+    },
+    "after": {
+      "rank": 2,
+      "distinct": 5,
+      "count": 7,
+      "duplicate_fraction": 0.2857142857142857,
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "10.5194/gmd-17-6415-2024",
+        "https://argo.ucsd.edu/data/data-faq",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://argo.ucsd.edu/data/how-to-use-argo-files",
+        "https://argo.ucsd.edu/data/how-to-use-argo-files"
+      ]
+    },
+    "legacy_s": 0.26844140000139305,
+    "full_s": 0.29658390000076906
+  },
+  {
+    "q": "What causes a chlorophyll fluorescence sensor to underestimate during daylight?",
+    "key": "chlorophyll-fluorescence-quenching",
+    "before": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/04/bdm1report.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://argo.ucsd.edu/data/data-faq",
+        "10.5194/bg-16-1447-2019",
+        "10.5194/essd-9-861-2017",
+        "https://argo.ucsd.edu/data/data-faq",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2026.1822929/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.959131/pdf"
+      ]
+    },
+    "after": {
+      "rank": 2,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/04/bdm1report.pdf",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-16-1447-2019",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2026.1822929/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.959131/pdf",
+        "10.5194/bg-18-5967-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://www.go-bgc.org/data/data-faq"
+      ]
+    },
+    "legacy_s": 0.33105719999912253,
+    "full_s": 0.36313239999981306
+  },
+  {
+    "q": "Where can I get daily sea surface temperature analysis?",
+    "key": "oisst-analysis",
+    "before": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+        "10.5194/cp-7-1337-2011",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "10.5194/bg-7-2091-2010",
+        "10.5194/bg-20-1405-2023",
+        "https://www.nature.com/articles/s41598-023-32840-w.pdf",
+        "10.5194/cp-7-1337-2011",
+        "https://www.nature.com/articles/s41467-023-38811-z.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2024.1425813/pdf",
+        "https://www.nature.com/articles/s41598-023-32840-w.pdf"
+      ]
+    },
+    "after": {
+      "rank": 4,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "10.5194/bg-20-1405-2023",
+        "https://www.nature.com/articles/s41598-023-32840-w.pdf",
+        "https://www.nature.com/articles/s41467-023-38811-z.pdf",
+        "https://www.ncei.noaa.gov/products/optimum-interpolation-sst",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2024.1425813/pdf",
+        "10.5194/bg-18-5967-2021",
+        "https://www.nature.com/articles/s41598-023-32840-w.pdf",
+        "10.5194/cp-7-1337-2011",
+        "10.5194/bg-7-2091-2010"
+      ]
+    },
+    "legacy_s": 0.4123377999985678,
+    "full_s": 0.4737759999989066
+  },
+  {
+    "q": "What are the inputs to Practical Salinity from conductivity using gsw_SP_from_C?",
+    "key": "gsw_sp_from_c",
+    "before": {
+      "rank": null,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "10.5194/os-9-183-2013",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/essd-13-43-2021",
+        "10.5194/bg-20-4711-2023",
+        "10.5194/essd-18-9429-2026",
+        "https://argo.ucsd.edu/how-do-floats-work",
+        "10.5194/essd-13-43-2021"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sp_from_c.html",
+        "https://argo.ucsd.edu/how-do-floats-work",
+        "10.5194/os-9-183-2013",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sa_from_sp.html",
+        "10.5194/essd-13-43-2021",
+        "10.5194/bg-20-4711-2023",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sp_from_c.html"
+      ]
+    },
+    "legacy_s": 0.36407369999869843,
+    "full_s": 0.4131552999988344
+  },
+  {
+    "q": "What geographical information does the Absolute Salinity conversion use?",
+    "key": "gsw_sa_from_sp",
+    "before": {
+      "rank": null,
+      "distinct": 6,
+      "count": 10,
+      "duplicate_fraction": 0.4,
+      "sources": [
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "10.5194/gmd-12-2091-2019",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "10.5194/essd-13-43-2021",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "https://argo.ucsd.edu/faq",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "10.5194/essd-13-43-2021"
+      ]
+    },
+    "after": {
+      "rank": 6,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "10.5194/gmd-12-2091-2019",
+        "10.5194/essd-13-43-2021",
+        "https://repository.library.noaa.gov/view/noaa/60521/noaa_60521_ds1.pdf",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_ct_from_t.html",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sa_from_sp.html",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_alpha.html",
+        "https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000749&type=printable",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "10.5194/essd-13-43-2021"
+      ]
+    },
+    "legacy_s": 0.4066753000006429,
+    "full_s": 0.4553579000003083
+  },
+  {
+    "q": "What is the reference pressure of sigma0 potential density anomaly?",
+    "key": "gsw_sigma0",
+    "before": {
+      "rank": null,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "10.5194/essd-13-43-2021",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/bg-23-5759-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/essd-18-9429-2026",
+        "https://sp.copernicus.org/articles/4-osr8/7/2024/sp-4-osr8-7-2024.pdf",
+        "https://tos.org/oceanography/assets/docs/13-2_roemmich.pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sigma0.html",
+        "10.5194/essd-13-43-2021",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/bg-23-5759-2026",
+        "https://sp.copernicus.org/articles/4-osr8/7/2024/sp-4-osr8-7-2024.pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sigma0.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://tos.org/oceanography/assets/docs/13-2_roemmich.pdf",
+        "https://www.nature.com/articles/s41598-020-75445-3.pdf"
+      ]
+    },
+    "legacy_s": 0.39808219999940775,
+    "full_s": 0.4236319999999978
+  },
+  {
+    "q": "What does the TEOS oxygen solubility function calculate?",
+    "key": "gsw_o2sol",
+    "before": {
+      "rank": 1,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_o2sol.html",
+        "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_o2sol.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1291232/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/bg-18-5831-2021",
+        "10.5194/bg-23-5759-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "10.5194/bg-23-5759-2026",
+        "https://link.springer.com/content/pdf/10.1007/s10872-025-00750-2.pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_o2sol.html",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_o2sol.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/bg-23-5759-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.729269/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1291232/pdf",
+        "https://link.springer.com/content/pdf/10.1007/s10872-025-00750-2.pdf",
+        "10.5194/bg-23-5759-2026",
+        "10.5194/bg-18-5831-2021",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf"
+      ]
+    },
+    "legacy_s": 0.21696820000033767,
+    "full_s": 0.23694480000085605
+  },
+  {
+    "q": "What is the buoyancy frequency squared for a seawater profile?",
+    "key": "gsw_nsquared",
+    "before": {
+      "rank": null,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "10.5194/os-19-811-2023",
+        "10.5194/essd-18-9429-2026",
+        "https://www.nature.com/articles/s41598-017-01530-9.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "10.5194/bg-11-4541-2014",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full"
+      ]
+    },
+    "after": {
+      "rank": 6,
+      "distinct": 9,
+      "count": 10,
+      "duplicate_fraction": 0.09999999999999998,
+      "sources": [
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf",
+        "https://www.nature.com/articles/s41598-017-01530-9.pdf",
+        "https://tos.org/oceanography/assets/docs/29-2_shroyer.pdf",
+        "10.5194/os-19-811-2023",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_nsquared.html",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00700/pdf",
+        "10.5194/essd-18-9429-2026",
+        "10.5194/os-17-1677-2021",
+        "https://tos.org/oceanography/assets/docs/29-2_lucas.pdf"
+      ]
+    },
+    "legacy_s": 0.522913000000699,
+    "full_s": 0.543937400001596
+  },
+  {
+    "q": "Why can nitrate estimates near zero be negative in BGC data?",
+    "key": "go-bgc.org/data/data-faq",
+    "before": {
+      "rank": null,
+      "distinct": 4,
+      "count": 10,
+      "duplicate_fraction": 0.6,
+      "sources": [
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.nature.com/articles/s41598-022-11231-7.pdf"
+      ]
+    },
+    "after": {
+      "rank": 1,
+      "distinct": 6,
+      "count": 9,
+      "duplicate_fraction": 0.33333333333333337,
+      "sources": [
+        "https://www.go-bgc.org/data/data-faq",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "https://www.nature.com/articles/s41598-022-11231-7.pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2019.00502/full",
+        "https://www.go-bgc.org/data/data-faq",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2021.683207/pdf",
+        "10.5194/essd-18-9429-2026",
+        "https://www.teos-10.org/pubs/gsw/html/gsw_sa_from_sp.html"
+      ]
+    },
+    "legacy_s": 0.5350906999992731,
+    "full_s": 0.5600131999999576
+  },
+  {
+    "q": "What produces seasonal upwelling in the western Indian Ocean?",
+    "key": "18/5967/2021",
+    "before": {
+      "rank": null,
+      "distinct": 7,
+      "count": 10,
+      "duplicate_fraction": 0.30000000000000004,
+      "sources": [
+        "10.5194/acp-22-6625-2022",
+        "10.5194/bg-12-2367-2015",
+        "10.5194/cp-18-1757-2022",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/bg-10-7035-2013",
+        "10.5194/bg-7-2091-2010",
+        "https://www.nature.com/articles/s41598-021-86594-4.pdf",
+        "10.5194/bg-10-7035-2013",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-7-2091-2010"
+      ]
+    },
+    "after": {
+      "rank": 7,
+      "distinct": 8,
+      "count": 10,
+      "duplicate_fraction": 0.19999999999999996,
+      "sources": [
+        "10.5194/acp-22-6625-2022",
+        "10.5194/cp-18-1757-2022",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-12-2367-2015",
+        "10.5194/bg-7-2091-2010",
+        "https://www.nature.com/articles/s41598-021-86594-4.pdf",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/bg-10-7035-2013",
+        "10.5194/acp-22-6625-2022",
+        "10.5194/bg-7-2091-2010"
+      ]
+    },
+    "legacy_s": 0.49674210000011954,
+    "full_s": 0.5862579000004189
+  },
+  {
+    "q": "What drives the eastward Wyrtki jets in the Indian Ocean?",
+    "key": "17/1677/2021",
+    "before": {
+      "rank": 2,
+      "distinct": 4,
+      "count": 10,
+      "duplicate_fraction": 0.6,
+      "sources": [
+        "10.5194/bg-10-7493-2013",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-10-7493-2013",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "10.5194/bg-12-2367-2015",
+        "10.5194/bg-12-2367-2015",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-12-2367-2015",
+        "10.5194/bg-12-2367-2015"
+      ]
+    },
+    "after": {
+      "rank": 2,
+      "distinct": 5,
+      "count": 10,
+      "duplicate_fraction": 0.5,
+      "sources": [
+        "10.5194/bg-12-2367-2015",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-10-7493-2013",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf",
+        "10.5194/bg-10-7493-2013",
+        "10.5194/bg-12-2367-2015",
+        "10.5194/bg-18-5967-2021",
+        "10.5194/os-17-1677-2021",
+        "10.5194/bg-18-5967-2021",
+        "https://www.nature.com/articles/s41598-024-58464-2.pdf"
+      ]
+    },
+    "legacy_s": 0.5155553999993572,
+    "full_s": 0.5754034999990836
+  }
+]

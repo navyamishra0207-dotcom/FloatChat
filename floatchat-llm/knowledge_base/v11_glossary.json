@@ -1,0 +1,192 @@
+[
+  [
+    "Nitracline",
+    "https://bg.copernicus.org/articles/12/3273/2015/",
+    "A nitracline is a layer where nitrate concentration changes sharply with depth. Its slope and distance from the sunlit surface influence the vertical supply of nutrients."
+  ],
+  [
+    "Ocean ventilation",
+    "https://nora.nerc.ac.uk/id/eprint/517617/1/20160324.full.pdf",
+    "Ocean ventilation carries surface water that has recently exchanged gases with the atmosphere into the ocean interior."
+  ],
+  [
+    "Mixed layer",
+    "https://www.ncei.noaa.gov/news/new-climatologies-added-world-ocean-atlas",
+    "The mixed layer is the upper part of the ocean where turbulence keeps properties such as density nearly uniform. Wind and surface heat exchange affect how deep this mixing reaches."
+  ],
+  [
+    "Oxygen solubility",
+    "https://www.teos-10.org/pubs/gsw/html/gsw_O2sol.html",
+    "Oxygen solubility describes the concentration of oxygen seawater would contain in equilibrium with air under specified conditions. The GSW calculation uses moist air at standard atmospheric pressure."
+  ],
+  [
+    "NetCDF missing values",
+    "https://docs.unidata.ucar.edu/netcdf-c/4.10.0/attribute_conventions.html",
+    "A missing value means there is no usable measurement. A fill value marks missing data and should be excluded from a mean. Replacing a missing reading with zero would introduce a measurement that was never made."
+  ],
+  [
+    "Repeated observations",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072386/",
+    "Repeated measurements on the same sampling unit can be correlated. Counting them as independent observations can understate uncertainty. For float data, check sensitivity to grouping by profile and by float."
+  ],
+  [
+    "Argo sampling design",
+    "https://argo.ucsd.edu/wp-content/uploads/sites/361/2020/05/argo-design.pdf",
+    "Spatial and temporal coverage determine how well a float sample can represent a basin. A large sample from a single float still follows one trajectory. When the float network changes, compare matched locations and seasons before interpreting a trend."
+  ],
+  [
+    "Argo profile quality flags",
+    "https://argo.ucsd.edu/data/how-to-use-argo-files/",
+    "A QC flag of 1 identifies a good measurement under Argo checks. The uncertainty of an adjusted measurement is recorded separately. A quality flag alone cannot rule out every source of bias."
+  ],
+  [
+    "Argo instrumentation",
+    "https://argo.ucsd.edu/about/framework-for-entering-argo/guidelines-for-argo-floats/",
+    "Core Argo floats measure pressure, temperature and salinity. Oxygen is a biogeochemical variable requiring an additional sensor, so oxygen observations are available for only part of the float network."
+  ],
+  [
+    "Acidity and pH",
+    "https://www.epa.gov/caddis/ph",
+    "The pH scale is logarithmic. A decrease of one pH unit corresponds to a tenfold increase in hydrogen ion activity on the same activity scale."
+  ],
+  [
+    "Statistical location",
+    "https://itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "A median locates the middle of ordered observations. For an even number of observations it averages the two central values. The maximum is the largest observation, so the two statistics answer different questions."
+  ],
+  [
+    "Density anomaly",
+    "https://www.teos-10.org/pubs/gsw/v3_04/html/gsw_sigma0.html",
+    "A potential density anomaly is potential density minus 1,000 kilograms per cubic metre. For sigma zero the reference pressure is zero dbar."
+  ],
+  [
+    "Conservative Temperature",
+    "https://teos-10.org/pubs/gsw/v3_04/pdf/TEOS-10_Manual.pdf#page=37",
+    "Conservative Temperature is proportional to the potential enthalpy of seawater. It provides a temperature variable for tracking ocean heat, distinct from the in situ temperature measured by a sensor."
+  ],
+  [
+    "Ocean heat content",
+    "https://www.climate.gov/news-features/understanding-climate/climate-change-ocean-heat-content",
+    "Ocean heat content is the thermal energy stored in a specified volume of ocean. Two regions with the same surface temperature can store different amounts of heat if their warm layers have different thicknesses."
+  ],
+  [
+    "Indian Ocean Dipole",
+    "https://www.cpc.ncep.noaa.gov/products/international/ocean_monitoring/indian/IO_monitoring_fcsts/description.html",
+    "The Indian Ocean Dipole is a climate pattern involving a contrast in sea surface temperature anomalies between the western and southeastern tropical Indian Ocean. It is associated with changes in winds across the basin."
+  ],
+  [
+    "Surface and subsurface measurements",
+    "https://argo.ucsd.edu/faq/",
+    "A profiling Argo float measures temperature as it ascends through the water column and transmits observations via satellite after surfacing. A satellite receiving the profile is distinct from an instrument directly measuring temperature at depth."
+  ],
+  [
+    "Salinity front",
+    "https://os.copernicus.org/articles/21/2041/2025/index.html",
+    "A salinity front is a narrow zone where salinity changes sharply across a horizontal distance. An example occurs along the edge of a river plume as fresh water spreads into saltier coastal water."
+  ],
+  [
+    "Water mass",
+    "https://datalab.marine.rutgers.edu/ooi-lab-exercises-2025/lab-7-water-masses/lab-7-3/",
+    "A water mass is a body of seawater with a characteristic range of temperature and salinity. These properties help distinguish different layers of the ocean."
+  ],
+  [
+    "Argo profile",
+    "https://argo.ucsd.edu/faq/",
+    "An Argo profile is a vertical series of measurements from a profiling float. As the float rises, it records temperature, salinity and pressure at successive levels and then transmits the profile from the surface."
+  ],
+  [
+    "Nitrate sensor",
+    "https://www.go-bgc.org/floats",
+    "A nitrate sensor on a biogeochemical float estimates the dissolved nitrate concentration from the absorption of ultraviolet light by seawater. Other substances absorb light too, so the instrument uses the pattern across wavelengths."
+  ],
+  [
+    "Mesoscale stirring",
+    "https://os.copernicus.org/articles/14/731/2018/",
+    "Mesoscale stirring is the redistribution of water and its properties by rotating eddies and related currents. An eddy can carry water with a distinctive oxygen concentration away from where it formed."
+  ],
+  [
+    "Barrier layer",
+    "https://os.copernicus.org/articles/17/1677/2021/",
+    "A barrier layer is the layer between a shallower density mixed layer and the deeper base of a nearly uniform temperature layer. Freshwater from rainfall can create this separation and reduce mixing of cold water into the warm surface layer."
+  ],
+  [
+    "Deep oxygen distribution",
+    "https://www.soest.hawaii.edu/krubin/GG325/lect23.pdf#page=10",
+    "Dissolved oxygen can rise beneath an intermediate oxygen minimum when deeper waters have been replenished by circulation from the surface. As a water mass ages, respiration consumes dissolved oxygen along its flow path."
+  ],
+  [
+    "Oxygen saturation",
+    "https://www.teos-10.org/pubs/gsw/html/gsw_O2sol_SP_pt.html",
+    "Oxygen saturation describes equilibrium with air at a given salinity and temperature. Percent saturation expresses measured oxygen relative to that reference concentration, with 100 percent corresponding to equilibrium."
+  ],
+  [
+    "Arabian Sea OMZ",
+    "https://doi.org/10.3389/fmars.2023.1122043",
+    "The Arabian Sea oxygen minimum zone (OMZ) is an intermediate layer of oxygen-poor water. Microbial breakdown of sinking organic matter consumes oxygen, while sluggish circulation limits replenishment."
+  ],
+  [
+    "Nutrient supply",
+    "https://os.copernicus.org/articles/17/1677/2021/",
+    "In the Bay of Bengal, freshening can strengthen density stratification. This resists vertical mixing and limits nutrient delivery from deeper layers. Local productivity can still increase near the coast."
+  ],
+  [
+    "Temperature inversions",
+    "https://os.copernicus.org/articles/17/1677/2021/",
+    "In the Bay of Bengal, salinity stratification can maintain a temperature inversion with warmer water below a cooler surface layer. Strong storm mixing can bring some of that stored heat to the surface."
+  ],
+  [
+    "Nitrogen loss",
+    "https://bg.copernicus.org/articles/18/4305/2021/bg-18-4305-2021.html",
+    "Denitrification and anammox are different pathways for nitrogen loss in oxygen-poor waters. Low oxygen alone cannot distinguish them. In a Peruvian coastal study, researchers used isotope-labelled incubations to separate the processes."
+  ],
+  [
+    "Ocean colour and biomass",
+    "https://oceancolor.gsfc.nasa.gov/docs/technical/atbd_mod19.pdf#page=6",
+    "Ocean colour measurements can be used to estimate chlorophyll concentration. Chlorophyll is a pigment and serves as an indicator of phytoplankton biomass, so an optical estimate of pigment concentration is an indirect measure of biomass."
+  ],
+  [
+    "Indian Ocean waves",
+    "https://os.copernicus.org/articles/13/483/2017/os-13-483-2017.html",
+    "In the Indian Ocean south of Australia, satellite altimetry revealed westward propagation of sea level anomalies associated with Rossby waves. These observations describe the sea surface signal and do not directly measure subsurface heat transport."
+  ],
+  [
+    "Sampling a moving ocean",
+    "https://argo.ucsd.edu/how-do-floats-work/",
+    "A standard Argo float drifts with ocean currents between profiles, typically sampling every ten days. Two floats can sample different locations or times. Compare the profile coordinates and dates before interpreting a difference in layer depth."
+  ],
+  [
+    "Surface heat balance",
+    "https://www.aoml.noaa.gov/phod/docs/2019ENCYC.pdf#page=5",
+    "Solar radiation supplies heat to the ocean. The surface heat balance also includes longwave radiation and sensible and latent heat exchange with the air. Winds can redistribute heat through mixing."
+  ],
+  [
+    "Salinity contrast",
+    "https://os.copernicus.org/articles/17/1677/2021/",
+    "Sea surface salinity varies geographically. Evaporation concentrates salt in the Arabian Sea while rain and river runoff dilute surface water in the Bay of Bengal."
+  ],
+  [
+    "Ekman pumping",
+    "https://os.copernicus.org/articles/18/193/2022/",
+    "Wind stress curl describes spatial variation in the stress that winds exert on the sea. Where the resulting Ekman transport diverges, water rises to replace it. Where it converges, water sinks. This vertical motion is called Ekman pumping. Near a coast, alongshore wind also matters."
+  ],
+  [
+    "Remote forcing",
+    "https://os.copernicus.org/articles/18/193/2022/",
+    "Remote forcing can affect coastal sea level when waves carry a disturbance along a boundary. In simulations of the Indian Ocean, coastal trapped waves propagated along western Australia. Local winds also contribute, so a sea level change cannot be assigned to remote forcing from one station alone."
+  ],
+  [
+    "Air sea exchange",
+    "https://repository.library.noaa.gov/view/noaa/29832/noaa_29832_DS1.pdf#page=4",
+    "Air\u2013sea exchange allows a dissolved gas to approach equilibrium with the atmosphere. Gas saturation also depends on temperature and pressure. Changes in temperature, bubbles and mixing can leave the water out of equilibrium."
+  ],
+  [
+    "Coastal winds",
+    "https://cimss.ssec.wisc.edu/wxwise/seabrz.html",
+    "Sea breezes develop when daytime heating raises land temperature faster than the temperature of nearby water. The resulting pressure difference drives air inland near the surface. The contrast in heating matters more than the surface heat flux over the ocean alone."
+  ],
+  [
+    "Monsoon circulation",
+    "https://os.copernicus.org/articles/17/1677/2021/",
+    "Seasonal monsoon reversals reorganize the Somali Current and its eddies. During the summer monsoon the Great Whirl and Southern Gyre influence different sections of the current. In the central section, local winds and remotely forced Rossby waves also matter."
+  ]
+]
