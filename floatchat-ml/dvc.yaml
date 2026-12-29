@@ -1,0 +1,14 @@
+# Data is kept between runs (persist); `dvc repro` rebuilds, `dvc commit` records current hashes.
+stages:
+  backfill:
+    cmd: .venv/bin/python backfill.py arabian_sea 2022
+    deps: [backfill.py, pipeline_worker.py, config.py]
+    outs:
+      - data/dac:
+          persist: true
+  model:
+    cmd: .venv/bin/python model.py
+    deps: [model.py, ml_interface.py, data/dac]
+    outs:
+      - data/forest.joblib:
+          persist: true

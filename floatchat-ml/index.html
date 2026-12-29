@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argo float anomalies</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--base:#c2c2c2;
+--ring:rgba(11,11,11,.10);--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--other:#8a8a8a}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;--page:#0b0b0b;--surface:#191919;
+--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--ring:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--other:#7a7a7a}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;
+--base:#474747;--ring:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--other:#7a7a7a}
+body{margin:0;padding:24px;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1040px;margin:0 auto}
+h1{font-size:20px;margin:0}h2{font-size:14px;margin:0 0 12px}
+.sub{color:var(--ink2);margin:0 0 16px}
+.grid{display:grid;gap:12px;margin-bottom:12px}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.charts{grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:8px;padding:16px;min-width:0}
+.tile span{color:var(--ink2)}.tile b{display:block;font-size:30px;font-weight:600}
+svg{display:block;max-width:100%}svg text{fill:var(--ink2);font-size:12px}
+.mark{outline:none}.mark:hover,.mark:focus-visible{filter:brightness(1.18)}
+.mark:focus-visible{text-decoration:underline}
+.donut{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+ul{list-style:none;margin:0;padding:0}li{display:flex;gap:8px;align-items:center;padding:2px 0}
+li i{width:10px;height:10px;border-radius:2px;flex:none}
+.scroll{overflow:auto;max-height:360px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:4px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--ink2);font-weight:500;position:sticky;top:0;background:var(--surface)}
+th:first-child,td:first-child{text-align:left}
+details{margin-bottom:12px}summary{cursor:pointer}
+#tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--base);border-radius:6px;padding:6px 10px}
+#tip b{display:block}#tip span{color:var(--ink2)}
+#tip[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Argo float anomalies</h1>
+<p class="sub" id="status" role="status">Loading…</p>
+<div class="grid tiles" id="tiles"></div>
+<div class="grid charts">
+  <section class="card"><h2>Temperature QC flag share (levels)</h2>
+    <div class="donut"><svg id="donut" width="160" height="160" viewBox="0 0 160 160" role="group" aria-label="Temperature QC flag share"></svg><ul id="legend"></ul></div>
+  </section>
+  <section class="card"><h2>Anomalies by region (top 10)</h2>
+    <svg id="bars" width="100%" height="0" role="group" aria-label="Anomalies by region"></svg>
+    <p class="sub" id="nobars" hidden>No anomalies yet.</p>
+  </section>
+</div>
+<details class="card"><summary>Table view of the charts</summary>
+  <div class="grid charts">
+    <div class="scroll"><table id="qctable"></table></div>
+    <div class="scroll"><table id="regiontable"></table></div>
+  </div>
+</details>
+<section class="card"><h2>Highest scoring anomalies (up to 100)</h2><div class="scroll"><table id="anomtable"></table></div></section>
+</main>
+<div id="tip" hidden><b></b><span></span></div>
+<script>
+"use strict";
+// All data strings go through textContent.
+const $ = id => document.getElementById(id);
+const NS = $("donut").namespaceURI;
+const num = n => n.toLocaleString("en-US");
+const fix = (v, d) => v == null ? "–" : v.toFixed(d);
+function el(tag, text, parent) {
+  const e = document.createElement(tag);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function svg(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+}
+function hover(node, value, label) {
+  const tip = $("tip");
+  const show = (x, y) => {
+    tip.firstChild.textContent = value;
+    tip.lastChild.textContent = label;
+    tip.hidden = false;
+    tip.style.left = Math.min(x + 12, innerWidth - tip.offsetWidth - 8) + "px";
+    tip.style.top = Math.min(y + 12, innerHeight - tip.offsetHeight - 8) + "px";
+  };
+  node.setAttribute("tabindex", "0");
+  node.setAttribute("aria-label", label + ": " + value);
+  node.classList.add("mark");
+  node.addEventListener("pointermove", e => show(e.clientX, e.clientY));
+  node.addEventListener("focus", () => { const r = node.getBoundingClientRect(); show(r.left, r.bottom); });
+  node.addEventListener("pointerleave", () => tip.hidden = true);
+  node.addEventListener("blur", () => tip.hidden = true);
+}
+function table(node, head, rows) {
+  node.replaceChildren();
+  const tr = el("tr", null, el("thead", null, node));
+  head.forEach(h => el("th", h, tr));
+  const body = el("tbody", null, node);
+  rows.forEach(r => { const row = el("tr", null, body); r.forEach(c => el("td", c, row)); });
+  if (!rows.length) el("td", "No data yet", el("tr", null, body)).colSpan = head.length;
+}
+function donut(qc) {
+  // Color follows the flag, not its rank. Flags outside 1-4 fold into "Other".
+  const named = [["1", "1 good"], ["2", "2 probably good"], ["3", "3 probably bad"], ["4", "4 bad"]];
+  const slices = named.map(([k, label], i) => ({label, n: qc[k] || 0, color: `var(--s${i + 1})`}));
+  slices.push({label: "Other flags", color: "var(--other)",
+    n: Object.entries(qc).reduce((s, [k, n]) => s + (named.some(f => f[0] === k) ? 0 : n), 0)});
+  const total = slices.reduce((s, x) => s + x.n, 0);
+  const chart = $("donut"), legend = $("legend");
+  chart.replaceChildren(); legend.replaceChildren();
+  const C = 2 * Math.PI * 62;
+  let at = 0;
+  const shown = slices.filter(s => s.n);
+  const share = n => total ? (100 * n / total).toFixed(n && n / total < .001 ? 2 : 1) + "%" : "–";
+  shown.forEach(s => {
+    const len = C * s.n / total;
+    const c = svg("circle", {cx: 80, cy: 80, r: 62, fill: "none", "stroke-width": 26,
+      "stroke-dasharray": `${Math.max(len - (shown.length > 1 ? 2 : 0), 1)} ${C}`,
+      "stroke-dashoffset": -at, transform: "rotate(-90 80 80)"}, chart);
+    c.style.stroke = s.color;
+    hover(c, `${num(s.n)} (${share(s.n)})`, s.label);
+    at += len;
+  });
+  if (!total) svg("circle", {cx: 80, cy: 80, r: 62, fill: "none", "stroke-width": 26}, chart).style.stroke = "var(--grid)";
+  slices.forEach(s => {
+    const li = el("li", null, legend);
+    el("i", null, li).style.background = s.color;
+    el("span", `${s.label}: ${share(s.n)}`, li);
+  });
+  table($("qctable"), ["Temp QC flag", "Levels", "Share"], slices.map(s => [s.label, num(s.n), share(s.n)]));
+}
+function bars(regions) {
+  const top = regions.filter(r => r.anomalies).slice(0, 10);
+  const chart = $("bars");
+  chart.replaceChildren();
+  $("nobars").hidden = top.length > 0;
+  // Drawn at the rendered width, never scaled, so labels stay 12px on narrow screens.
+  const W = chart.getBoundingClientRect().width, H = 28, X = 80, max = Math.max(...top.map(r => r.anomalies), 1);
+  chart.setAttribute("height", top.length * H);
+  top.forEach((r, i) => {
+    const g = svg("g", {}, chart), y = i * H, w = Math.max((W - X - 60) * r.anomalies / max, 2), c = Math.min(4, w);
+    svg("rect", {x: 0, y, width: W, height: H, fill: "transparent"}, g);
+    svg("text", {x: X - 8, y: y + 18, "text-anchor": "end"}, g).textContent = r.region;
+    svg("path", {d: `M${X} ${y + 5}h${w - c}q${c} 0 ${c} ${c}v${18 - 2 * c}q0 ${c} ${-c} ${c}H${X}z`}, g).style.fill = "var(--s1)";
+    svg("text", {x: X + w + 6, y: y + 18}, g).textContent = num(r.anomalies);
+    hover(g, `${num(r.anomalies)} anomalies`, `${r.region}, ${num(r.profiles)} profiles`);
+  });
+  if (top.length) svg("line", {x1: X, x2: X, y1: 0, y2: top.length * H}, chart).style.stroke = "var(--base)";
+}
+let last = "", regions = [];
+addEventListener("resize", () => bars(regions));
+async function load() {
+  try {
+    const [s, a] = await Promise.all(["/api/summary", "/api/anomalies"].map(async u => {
+      const r = await fetch(u);
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }));
+    $("status").textContent = s.updated ? "Last successful ingest " + s.updated : "No successful ingest recorded yet";
+    const key = JSON.stringify([{...s, updated: 0}, a]);
+    if (key === last) return;  // unchanged data: keep focus and tooltip
+    $("tip").hidden = true;
+    $("tiles").replaceChildren();
+    [["Profiles", s.profiles], ["Levels", s.levels], ["Rejected rows", s.rejects], ["Anomalies", s.anomalies]].forEach(([k, v]) => {
+      const card = el("div", null, $("tiles"));
+      card.className = "card tile";
+      el("span", k, card);
+      el("b", num(v), card);
+    });
+    donut(s.temp_qc);
+    bars(regions = s.regions);
+    table($("regiontable"), ["Region (SW corner)", "Profiles", "Anomalies"],
+      s.regions.map(r => [r.region, num(r.profiles), num(r.anomalies)]));
+    table($("anomtable"), ["Profile", "Prof", "Level", "Variable", "Score", "Value", "Pressure (dbar)", "Latitude", "Longitude", "Time"],
+      a.map(x => [x.profile_id, String(x.prof), String(x.level), x.variable, fix(x.score, 1), fix(x.value, 3), fix(x.pres, 1),
+        fix(x.latitude, 2), fix(x.longitude, 2), x.time || "–"]));
+    last = key;
+  } catch (e) {
+    $("status").textContent = "Could not load data, retrying (" + e.message + ")";
+  }
+}
+load();
+setInterval(load, 30000);
+</script>
+</body>
+</html>

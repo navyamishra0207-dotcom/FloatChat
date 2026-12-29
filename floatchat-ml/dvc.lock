@@ -1,0 +1,44 @@
+schema: '2.0'
+stages:
+  backfill:
+    cmd: .venv/bin/python backfill.py arabian_sea 2022
+    deps:
+    - path: backfill.py
+      hash: md5
+      md5: f87b8eadc99737968002ab49e8d8f9a0
+      size: 2936
+    - path: config.py
+      hash: md5
+      md5: 16b6451b759dbc62fda8a087337261d1
+      size: 2496
+    - path: pipeline_worker.py
+      hash: md5
+      md5: d3c30a52c46cbbecedb3d316684ec5b7
+      size: 13048
+    outs:
+    - path: data/dac
+      hash: md5
+      md5: f753f379c4c5a3fa49174ad26d53aa13.dir
+      size: 204542456
+      nfiles: 2606
+  model:
+    cmd: .venv/bin/python model.py
+    deps:
+    - path: data/dac
+      hash: md5
+      md5: f753f379c4c5a3fa49174ad26d53aa13.dir
+      size: 204542456
+      nfiles: 2606
+    - path: ml_interface.py
+      hash: md5
+      md5: e35bb75f4465e39e076af37482595596
+      size: 5466
+    - path: model.py
+      hash: md5
+      md5: 5f5502710c8dbb9959a8f809b9234f5e
+      size: 5621
+    outs:
+    - path: data/forest.joblib
+      hash: md5
+      md5: a91060cdd60933b9321c8cc57f41109d
+      size: 37104093
