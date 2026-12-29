@@ -13,6 +13,7 @@ import qc_policy as qc
 st.set_page_config(page_title='FloatChat V8 | Ocean intelligence', page_icon='🌊', layout='wide')
 from llm_engine import FloatChat
 from conversation_engine import Conversation
+import argo_connector
 from dotenv import load_dotenv
 from visualization import create_chart
 import plotly.io as pio
@@ -78,7 +79,8 @@ def show_response(entry,i):
             from review_ui import review
             review(entry,i)
             return
-        st.html('<div class="label">FloatChat · '+('Research' if action=='knowledge' else 'Analysis')+'</div>')
+        kind='Live Argo' if response.get('screening')=='Live Argo service' else 'Research' if action=='knowledge' else 'Analysis'
+        st.html('<div class="label">FloatChat · '+kind+'</div>')
         st.markdown(response['answer'])
         if response.get('sources'):
             st.caption('AI-reviewed citations. Check the supporting quotes against the original paper.')
@@ -218,7 +220,9 @@ if use_adjusted and not st.session_state.messages and (ROOT/'Data/v8_inventory/m
     st.caption('V10 · Ask for 2026 explicitly to use the separate partial-year Argo extracts. Use “shared months” or “equal weight per float” to check a regional mean.')
 missing=[name for name in ('incois_clean.parquet','doxy_clean.parquet','master_argo.parquet','cleaning_report.csv') if not (ROOT/'Data'/'processed'/name).is_file()]
 if missing and not use_adjusted:
-    st.error('Missing local data files: '+', '.join(missing)); st.stop()
+    st.error('Missing local data files: '+', '.join(missing))
+    # Live Argo questions come from the separate service and need none of these files.
+    if not argo_connector.enabled(): st.stop()
 if not os.getenv('GEMINI_API_KEY'):
     st.info('Offline mode. Local calculations and indexed reference notes are available in Adjusted Argo.')
 selected=None
@@ -273,6 +277,8 @@ if question and question.strip():
                 bot.last_response=st.session_state.messages[-1].get('response')
                 bot.regional_snapshot=st.session_state.get('regional_snapshot')
             bot.surface_window=st.session_state.get('surface_window',10)
+            if st.session_state.messages:
+                bot.previous_live=(st.session_state.messages[-1].get('response') or {}).get('live')
             bot.responses=st.session_state.setdefault('response_cache',{})
             bot._gemini_cache=st.session_state.setdefault('llm_cache',{})
             try:entry['response']=bot.ask(entry['question'])

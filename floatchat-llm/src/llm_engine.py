@@ -196,6 +196,9 @@ class FloatChat:
     def ask(self,question):
         if not question.strip() or len(question)>4000:
             raise ValueError('Enter a question of 1–4000 characters')
+        import argo_connector
+        live=argo_connector.answer(question,self)
+        if live:return live
         import qc_policy
         if qc_policy.adjusted.get():
             from assistant_engine import answer
