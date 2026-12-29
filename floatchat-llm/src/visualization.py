@@ -122,7 +122,7 @@ def create_chart(response):
     raise ValueError('Unknown chart action')
 
 if __name__=='__main__':
-    out=Path(__file__).resolve().parents[1]/'reports/charts'; out.mkdir(exist_ok=True)
+    out=Path(__file__).resolve().parents[1]/'reports/charts'; out.mkdir(parents=True,exist_ok=True)
     filters=dict(region='Arabian Sea',year=2022,pressure=100)
     profile_rows=qe.query_data('temperature',region='Arabian Sea',year=2022)
     if profile_rows.empty: profile=profile_rows
