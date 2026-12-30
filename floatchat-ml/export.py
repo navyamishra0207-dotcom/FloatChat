@@ -1,36 +1,45 @@
-"""Write the small JSON files the web app serves, by calling the functions in service.py.
+"""Write the small JSON files the web app serves.
+
+Anomalies and data status come from the functions in service.py. Monthly statistics are computed in one pass
+per area, year and variable with the same rules as service.query_stats (one quality-controlled value per
+profile, nearest to the depth, delayed and adjusted modes use the _adj columns). test_export.py checks that
+the two agree. Calling query_stats once per month and depth scans the whole database every time, which does
+not scale to several years.
 
 Usage: python export.py [output_dir]   (default: ../web/data)
 """
-import calendar
 import json
+import statistics
 import sys
 from pathlib import Path
 
 import config
 import service
 
-DEPTHS = (0, 10, 50, 100, 200, 500, 1000)  # dbar
-VARIABLES = ("temp", "psal")
+DEPTHS = (0, 10, 25, 50, 75, 100, 150, 200, 300, 500, 750, 1000)  # dbar
+VARIABLES = tuple(service.VARIABLES)
 DETECTORS = ("rule", "forest")
 TOP = 20
+MIN_COVERAGE = 0.92  # same threshold as service._area_and_range
 MAX_BYTES = 5_000_000
 DEFAULT_OUT = config.ROOT.parent / "web" / "data"
+STATS = {"mean": statistics.fmean, "min": min, "max": max, "median": statistics.median}
 
 
 def loaded_years():
-    """(area, year) pairs whose backfill is complete enough for service.py to answer."""
+    """Sorted (area, year) pairs loaded well enough for service.py to answer."""
     conn = config.connect()
     try:
-        keys = [k for (k,) in conn.execute("SELECT key FROM meta WHERE key LIKE 'backfill:%'")]
+        rows = conn.execute("SELECT key, value FROM meta WHERE key LIKE 'backfill:%'").fetchall()
     finally:
         conn.close()
     pairs = []
-    for key in sorted(keys):
+    for key, value in rows:
         _, area, year = key.split(":")
-        if area in config.AREAS:
+        record = json.loads(value)
+        if area in config.AREAS and record["matched"] and record["done"] / record["matched"] >= MIN_COVERAGE:
             pairs.append((area, int(year)))
-    return pairs
+    return sorted(pairs)
 
 
 def anomalies(area, year):
@@ -45,31 +54,67 @@ def anomalies(area, year):
     return out
 
 
-def monthly_stats(area, year):
-    """{variable: {depth: {month: {"mean": x, "n": profiles}}}}; months with no good data are left out."""
+def _profiles(conn, area, year, variable):
+    """{profile_id: (month, [(pressure, value)])} of good-quality readings for one area, year and variable."""
+    lat0, lat1, lon0, lon1 = config.AREAS[area]
+    adjusted = "p.data_mode IN ('D','A')"
+    rows = conn.execute(
+        f"""SELECT p.profile_id, CAST(substr(p.time,6,2) AS INTEGER),
+                   CASE WHEN {adjusted} THEN l.{variable}_adj ELSE l.{variable} END,
+                   CASE WHEN {adjusted} THEN l.{variable}_adj_qc ELSE l.{variable}_qc END,
+                   CASE WHEN {adjusted} THEN l.pres_adj ELSE l.pres END
+            FROM profiles p JOIN levels l USING(profile_id)
+            WHERE l.prof = 0 AND p.latitude BETWEEN ? AND ? AND p.longitude BETWEEN ? AND ?
+              AND substr(p.time,1,4) = ? ORDER BY p.profile_id""",
+        (lat0, lat1, lon0, lon1, str(year)))
+    out = {}
+    for pid, month, x, qc, z in rows:
+        if month and x is not None and z is not None and qc in service.GOOD_QC:
+            out.setdefault(pid, (month, []))[1].append((z, x))
+    return out
+
+
+def monthly_stats(conn, area, year):
+    """{variable: {depth: {month: {"mean", "min", "max", "median", "n"}}}}; empty months are left out."""
     out = {}
     for variable in VARIABLES:
+        profiles = _profiles(conn, area, year, variable)
         for depth in DEPTHS:
-            for month in range(1, 13):
-                last = calendar.monthrange(year, month)[1]
-                try:
-                    r = service.query_stats(variable, depth, area, f"{year}-{month:02d}-01",
-                                            f"{year}-{month:02d}-{last:02d}", "mean")
-                except service.Refused:
-                    continue
-                out.setdefault(variable, {}).setdefault(str(depth), {})[str(month)] = {
-                    "mean": r["value"], "n": r["n_profiles"]}
+            tolerance = max(10.0, depth * 0.05)
+            by_month = {}
+            for month, levels in profiles.values():
+                near = [(abs(z - depth), z, x) for z, x in levels if depth - tolerance <= z <= depth + tolerance]
+                if near:  # nearest level, the shallower one on a tie: the order service.query_stats uses
+                    by_month.setdefault(month, []).append(min(near)[2])
+            for month, values in by_month.items():
+                cell = {name: round(fn(values), 4) for name, fn in STATS.items()}
+                cell["n"] = len(values)
+                out.setdefault(variable, {}).setdefault(str(depth), {})[str(month)] = cell
     return out
+
+
+def profile_counts(conn, area, year):
+    lat0, lat1, lon0, lon1 = config.AREAS[area]
+    return conn.execute(
+        "SELECT COUNT(*) FROM profiles WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND ? "
+        "AND substr(time,1,4) = ?", (lat0, lat1, lon0, lon1, str(year))).fetchone()[0]
 
 
 def export(out_dir=DEFAULT_OUT):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     pairs = loaded_years()
-    files = {"status.json": service.data_status(), "anomalies.json": {}, "stats.json": {}}
-    for area, year in pairs:
-        files["anomalies.json"].setdefault(area, {})[str(year)] = anomalies(area, year)
-        files["stats.json"].setdefault(area, {})[str(year)] = monthly_stats(area, year)
+    status = service.data_status()
+    files = {"status.json": status, "anomalies.json": {}, "stats.json": {}}
+    status["profiles_by_year"] = {}
+    conn = config.connect()
+    try:
+        for area, year in pairs:
+            files["anomalies.json"].setdefault(area, {})[str(year)] = anomalies(area, year)
+            files["stats.json"].setdefault(area, {})[str(year)] = monthly_stats(conn, area, year)
+            status["profiles_by_year"].setdefault(area, {})[str(year)] = profile_counts(conn, area, year)
+    finally:
+        conn.close()
     files["stats.json"]["_units"] = service.VARIABLES
     files["stats.json"]["_depths_dbar"] = list(DEPTHS)
     total = 0

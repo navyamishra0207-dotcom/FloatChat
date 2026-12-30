@@ -20,7 +20,7 @@ versions fail with `couldn't find remote ref`. Other tools may not support SHA-2
 
 - `web/` is the Next.js app. It is deployed with the Amplify Gen 3 CLI (`aws amplifygen3`) from `web/`, using
   `web/amplify.jsonc`. The CLI uploads the source, so Amplify does not need to clone this SHA-256 repository.
-- `.github/workflows/data.yml` runs weekly, loads the years in the `DATA_YEARS` repository variable (default `2025`),
+- `.github/workflows/data.yml` runs weekly, loads the years in the `DATA_YEARS` repository variable (default `2019` to `2025`; the first run takes a few hours, later runs only fetch new files),
   runs `floatchat-ml/export.py`, and commits `web/data/`. Redeploy to publish new data (see below).
 - The language-model key (NVIDIA, OpenAI-compatible API) is an Amplify secret named `NVIDIA_API_KEY`, read from `process.env` on the server. Set it with
   `aws amplifygen3 var set NVIDIA_API_KEY --secret --env preview` (hidden prompt; never paste it into chat or Git).
