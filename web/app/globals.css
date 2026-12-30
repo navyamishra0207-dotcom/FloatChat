@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #1a1a1a; --card: #fff; --line: #d9d9d9; --accent: #0b5cad; }
+@media (prefers-color-scheme: dark) { :root { --bg: #121417; --fg: #e8e8e8; --card: #1b1e23; --line: #33383f; --accent: #6db1ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 6rem; }
+h1 { margin: 0 0 .25rem; }
+.lead { margin-top: 0; opacity: .8; }
+.examples { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.examples button { width: 100%; text-align: left; }
+.log { display: grid; gap: .75rem; margin: 1rem 0; }
+.msg { padding: .5rem .85rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); overflow-wrap: anywhere; }
+.msg.you { margin-left: 15%; border-color: var(--accent); }
+.msg p { margin: .4rem 0; }
+.msg small { opacity: .7; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; font-size: .875rem; }
+th, td { border: 1px solid var(--line); padding: .25rem .5rem; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+form { display: flex; gap: .5rem; position: sticky; bottom: 0; padding: .75rem 0; background: var(--bg); }
+input { flex: 1; font: inherit; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); color: inherit; }
+button { font: inherit; padding: .5rem .9rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:disabled { opacity: .5; cursor: default; }

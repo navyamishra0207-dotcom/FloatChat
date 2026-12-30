@@ -16,6 +16,15 @@ serves the web app. Nothing else runs in AWS.
 This repository uses SHA-256 object ids. Workflows need `actions/checkout@v6` (6.0.3 or later); older
 versions fail with `couldn't find remote ref`. Other tools may not support SHA-256 repositories either.
 
+## How the pieces fit
+
+- `web/` is the Next.js app. `amplify.yml` builds it with app root `web` (set `AMPLIFY_MONOREPO_APP_ROOT=web` in Amplify).
+- `.github/workflows/data.yml` runs weekly, loads the years in the `DATA_YEARS` repository variable (default `2025`),
+  runs `floatchat-ml/export.py`, and commits `web/data/`. Amplify rebuilds when `main` changes.
+- The Gemini key is read at run time from Parameter Store (`/floatchat/gemini-api-key`) by the SSR compute role.
+  Never put it in Git or an Amplify environment variable. Without it the site shows the figures only.
+- Amplify documents Next.js 12 to 15, so `web/` uses Next.js 15.
+
 ## AWS (account owner)
 
 1. Use a personal account. Note the region, for example `ap-south-1`.

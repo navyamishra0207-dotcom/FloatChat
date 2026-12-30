@@ -20,3 +20,5 @@ floatchat-llm/reports/logs/
 *.env.enc
 *unlock-code*
 *.zip
+
+floatchat-ml/data/
