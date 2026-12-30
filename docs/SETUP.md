@@ -13,8 +13,8 @@ serves the web app. Nothing else runs in AWS.
    Package settings. Connect it to this repository and set its visibility.
 5. **Branch protection** (optional): Settings, Branches. Require `test-ml` and `test-llm` on `main`.
 
-If checkout fails with `couldn't find remote ref`, the problem is on the repository side. Raise it with
-GitHub Support and quote the run id.
+This repository uses SHA-256 object ids. Workflows need `actions/checkout@v6` (6.0.3 or later); older
+versions fail with `couldn't find remote ref`. Other tools may not support SHA-256 repositories either.
 
 ## AWS (account owner)
 
@@ -45,6 +45,10 @@ Constraints
 - Work on a branch and open a pull request. Do not merge or push to main.
 - Ask me before creating any AWS resource, listing each one and whether it can cost money.
 - Look up current Amplify and Next.js documentation before writing configuration.
+
+Before building
+- This repository uses SHA-256 object ids. First confirm that Amplify Hosting can clone and build it. If it
+  cannot, stop and tell me; do not convert or recreate the repository.
 
 Build
 1. web/: a Next.js app with TypeScript. One chat page for anomaly, data status and statistics questions
