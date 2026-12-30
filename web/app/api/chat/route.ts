@@ -1,6 +1,6 @@
 import { answer } from "@/lib/answer";
 import { data } from "@/lib/data";
-import { narrate } from "@/lib/gemini";
+import { narrate } from "@/lib/llm";
 import { allow } from "@/lib/limit";
 import { MAX_QUESTION, parse } from "@/lib/route";
 

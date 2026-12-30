@@ -22,7 +22,7 @@ export default function Page() {
       const res = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question }) });
       const body = await res.json();
       setMessages((m) => [...m, res.ok
-        ? { who: "bot", text: body.text, note: body.narrated ? "Explained by Gemini; figures below are from the data." : "Figures only (no language-model explanation)." }
+        ? { who: "bot", text: body.text, note: body.narrated ? "Explained by a language model; figures below are from the data." : "Figures only (no language-model explanation)." }
         : { who: "bot", text: body.error ?? "Something went wrong." }]);
     } catch {
       setMessages((m) => [...m, { who: "bot", text: "Could not reach the server. Try again." }]);

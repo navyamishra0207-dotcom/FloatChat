@@ -22,8 +22,8 @@ versions fail with `couldn't find remote ref`. Other tools may not support SHA-2
   `web/amplify.jsonc`. The CLI uploads the source, so Amplify does not need to clone this SHA-256 repository.
 - `.github/workflows/data.yml` runs weekly, loads the years in the `DATA_YEARS` repository variable (default `2025`),
   runs `floatchat-ml/export.py`, and commits `web/data/`. Redeploy to publish new data (see below).
-- The Gemini key is an Amplify secret named `GEMINI_API_KEY`, read from `process.env` on the server. Set it with
-  `aws amplifygen3 var set GEMINI_API_KEY --secret --env preview` (hidden prompt; never paste it into chat or Git).
+- The language-model key (NVIDIA, OpenAI-compatible API) is an Amplify secret named `NVIDIA_API_KEY`, read from `process.env` on the server. Set it with
+  `aws amplifygen3 var set NVIDIA_API_KEY --secret --env preview` (hidden prompt; never paste it into chat or Git).
   Without it the site shows the figures only.
 - Access control is on for `preview` and `production`. Visitors sign in with IAM Identity Center and must be in the
   `floatchat-users` group.
