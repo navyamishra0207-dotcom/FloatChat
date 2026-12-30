@@ -18,18 +18,31 @@ versions fail with `couldn't find remote ref`. Other tools may not support SHA-2
 
 ## How the pieces fit
 
-- `web/` is the Next.js app. `amplify.yml` builds it with app root `web` (set `AMPLIFY_MONOREPO_APP_ROOT=web` in Amplify).
+- `web/` is the Next.js app. It is deployed with the Amplify Gen 3 CLI (`aws amplifygen3`) from `web/`, using
+  `web/amplify.jsonc`. The CLI uploads the source, so Amplify does not need to clone this SHA-256 repository.
 - `.github/workflows/data.yml` runs weekly, loads the years in the `DATA_YEARS` repository variable (default `2025`),
-  runs `floatchat-ml/export.py`, and commits `web/data/`. Amplify rebuilds when `main` changes.
-- The Gemini key is read at run time from Parameter Store (`/floatchat/gemini-api-key`) by the SSR compute role.
-  Never put it in Git or an Amplify environment variable. Without it the site shows the figures only.
-- Amplify documents Next.js 12 to 15, so `web/` uses Next.js 15.
+  runs `floatchat-ml/export.py`, and commits `web/data/`. Redeploy to publish new data (see below).
+- The Gemini key is an Amplify secret named `GEMINI_API_KEY`, read from `process.env` on the server. Set it with
+  `aws amplifygen3 var set GEMINI_API_KEY --secret --env preview` (hidden prompt; never paste it into chat or Git).
+  Without it the site shows the figures only.
+- Access control is on for `preview` and `production`. Visitors sign in with IAM Identity Center and must be in the
+  `floatchat-users` group.
+
+### Deploy and manage (run in `web/`, region `ap-south-1`)
+
+```text
+aws amplifygen3 deploy                 # preview
+aws amplifygen3 deploy --env production
+aws amplifygen3 app delete --app floatchat --yes   # removes the app and all environments
+```
+
+Amplify's Next.js adapter is `@aws-amplifygen3/adapter-nextjs`; `web/` uses Next.js 15.
 
 ## AWS (account owner)
 
 1. Use a personal account. Note the region, for example `ap-south-1`.
 2. Billing, Budgets: create a zero-spend budget with an email alert.
-3. In Amplify, "Deploy an app", GitHub. The repository owner must approve the Amplify GitHub App.
+3. Amplify Gen 3 is created from `web/` with `aws amplifygen3 create --name floatchat`. Connecting GitHub is optional.
 4. Give the agent below an AWS CLI profile. Do not paste keys into a chat.
 
 ## Free tier
