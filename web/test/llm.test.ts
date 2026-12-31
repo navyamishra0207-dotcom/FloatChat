@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { narrate } from "../lib/llm";
+import { classify, narrate } from "../lib/llm";
+import { sanitize } from "../lib/route";
 
 const evidence = { profile_id: "2902_14_AD", score: 9.87 };
 const reply = (content: string, ok = true) =>
@@ -28,5 +29,27 @@ describe("narrate", () => {
     vi.stubGlobal("fetch", reply("It scored 12.5.")); expect(await narrate("why", evidence)).toBeNull();
     vi.stubGlobal("fetch", reply("It scored 9.87.", false)); expect(await narrate("why", evidence)).toBeNull();
     vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new Error("timeout"))); expect(await narrate("why", evidence)).toBeNull();
+  });
+});
+
+describe("classify", () => {
+  const loaded = { years: { arabian_sea: ["2024", "2025"], bay_of_bengal: ["2025"] }, depths: [0, 100, 500] };
+  beforeEach(() => { vi.stubEnv("NVIDIA_API_KEY", "test-key"); });
+  afterEach(() => { vi.unstubAllEnvs(); vi.unstubAllGlobals(); });
+
+  it("returns nothing without a key", async () => {
+    vi.stubEnv("NVIDIA_API_KEY", "");
+    expect(await classify("how hot is it", loaded)).toBeNull();
+  });
+  it("reads JSON even inside a code fence, and sanitize drops anything unexpected", async () => {
+    vi.stubGlobal("fetch", reply('```json\n{"topic":"stats","areas":["arabian_sea","narnia"],"depth":130,"variable":"temp","view":"hack","years":["2025","x"]}\n```'));
+    const slots = sanitize(await classify("how hot is the deep arabian sea", loaded), loaded)!;
+    expect(slots).toMatchObject({ topic: "stats", areas: ["arabian_sea"], depth: 100, variable: "temp", years: ["2025"] });
+    expect(slots.view).toBeUndefined();
+  });
+  it("returns null for non-JSON or provider errors", async () => {
+    vi.stubGlobal("fetch", reply("I think it is warm.")); expect(await classify("q", loaded)).toBeNull();
+    vi.stubGlobal("fetch", reply("{bad json}")); expect(await classify("q", loaded)).toBeNull();
+    vi.stubGlobal("fetch", reply('{"topic":"stats"}', false)); expect(await classify("q", loaded)).toBeNull();
   });
 });
