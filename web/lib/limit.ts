@@ -1,6 +1,6 @@
 // Requests per minute per client. In memory, so it is per server instance: a brake, not a guarantee.
 const hits = new Map<string, number[]>();
-export const PER_MINUTE = 8;
+export const PER_MINUTE = 12;
 
 export function allow(client: string, now = Date.now()): boolean {
   const recent = (hits.get(client) ?? []).filter((t) => now - t < 60_000);
