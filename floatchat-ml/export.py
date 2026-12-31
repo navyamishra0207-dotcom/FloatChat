@@ -104,6 +104,8 @@ def export(out_dir=DEFAULT_OUT):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     pairs = loaded_years()
+    if not pairs:  # keep the data already published rather than replace it with nothing
+        raise SystemExit("no area and year is loaded well enough to export; web/data left as it was")
     status = service.data_status()
     files = {"status.json": status, "anomalies.json": {}, "stats.json": {}}
     status["profiles_by_year"] = {}

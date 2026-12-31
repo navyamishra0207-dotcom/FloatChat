@@ -136,3 +136,49 @@ def test_oversized_file_is_rejected(monkeypatch):
     monkeypatch.setattr(pw, "MAX_CELLS", 10)
     path = sorted((config.ROOT / "fixtures").glob("R*.nc"))[0]
     assert pw.parse_profile(path) == (None, [], [(-1, -1, "too large")])
+
+
+def test_download_retries_a_refused_connection(tmp_path, monkeypatch):
+    import urllib.error
+    calls = []
+
+    def flaky(file):
+        calls.append(file)
+        if len(calls) < 3:
+            raise urllib.error.URLError(ConnectionRefusedError(111, "Connection refused"))
+        return "ok"
+
+    monkeypatch.setattr(pw, "download_once", flaky)
+    monkeypatch.setattr(pw.time, "sleep", lambda s: None)
+    assert pw.download("a/1/profiles/x.nc") == "ok" and len(calls) == 3
+
+
+def test_download_does_not_retry_a_missing_file(monkeypatch):
+    import urllib.error
+    calls = []
+
+    def missing(file):
+        calls.append(file)
+        raise urllib.error.HTTPError("u", 404, "Not Found", None, None)
+
+    monkeypatch.setattr(pw, "download_once", missing)
+    monkeypatch.setattr(pw.time, "sleep", lambda s: None)
+    with pytest.raises(urllib.error.HTTPError):
+        pw.download("a/1/profiles/x.nc")
+    assert len(calls) == 1
+
+
+def test_download_gives_up_after_the_last_retry(monkeypatch):
+    import urllib.error
+    calls = []
+
+    def refused(file):
+        calls.append(file)
+        raise ConnectionRefusedError("no")
+
+    monkeypatch.setattr(pw, "download_once", refused)
+    monkeypatch.setattr(pw.time, "sleep", lambda s: None)
+    with pytest.raises(ConnectionRefusedError):
+        pw.download("a/1/profiles/x.nc")
+    assert len(calls) == len(pw.RETRY_DELAYS) + 1
+
