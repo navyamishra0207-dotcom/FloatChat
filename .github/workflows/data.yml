@@ -1,5 +1,5 @@
 name: data
-# Refreshes web/data/ from Argo and commits it. Amplify rebuilds the site when main changes.
+# Refreshes web/data/ from Argo and commits it. Redeploy the web app afterwards (see docs/SETUP.md).
 on:
   schedule:
     - cron: "17 3 * * 1" # Mondays 03:17 UTC
@@ -7,7 +7,7 @@ on:
     inputs:
       years:
         description: "Years to load, space separated"
-        default: "2025"
+        default: "2019 2020 2021 2022 2023 2024 2025"
 concurrency:
   group: data
   cancel-in-progress: false
@@ -16,12 +16,12 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
     defaults:
       run:
         working-directory: floatchat-ml
     env:
-      YEARS: ${{ inputs.years || vars.DATA_YEARS || '2025' }}
+      YEARS: ${{ inputs.years || vars.DATA_YEARS || '2019 2020 2021 2022 2023 2024 2025' }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -32,19 +32,27 @@ jobs:
           cache: pip
           cache-dependency-path: floatchat-ml/requirements.txt
       - run: pip install -r requirements.txt
-      # The database is not in Git. Keep it between runs so only new files are downloaded.
-      - uses: actions/cache@v4
+      # Only the database is kept between runs, so later runs download only new files. Progress is saved
+      # even if loading is cut short, and the next run carries on from there.
+      - uses: actions/cache/restore@v4
         with:
-          path: floatchat-ml/data
-          key: argo-data-${{ github.run_id }}
-          restore-keys: argo-data-
+          path: floatchat-ml/data/argo.db*
+          key: argo-db-${{ github.run_id }}
+          restore-keys: argo-db-
       - name: Load each area and year
+        timeout-minutes: 270
+        continue-on-error: true
         run: |
           for year in $YEARS; do
             for area in arabian_sea bay_of_bengal; do
-              python backfill.py "$area" "$year"
+              python backfill.py "$area" "$year" || echo "::warning::$area $year did not finish"
             done
           done
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: floatchat-ml/data/argo.db*
+          key: argo-db-${{ github.run_id }}
       - run: python ml_interface.py
       - run: python model.py
       - run: python export.py
