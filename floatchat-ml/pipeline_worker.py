@@ -9,6 +9,7 @@ import ssl
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -80,7 +81,28 @@ def open_url(url):
     return opener.open(url, timeout=config.HTTP_TIMEOUT)
 
 
+RETRY_DELAYS = (2, 6, 15, 40, 90)  # seconds; the data host sometimes refuses connections for a while
+
+
+def _transient(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code == 429 or exc.code >= 500
+    return isinstance(exc, (urllib.error.URLError, ConnectionError, TimeoutError))
+
+
 def download(file):
+    """download_once, trying again after a pause when the server refuses or drops the connection."""
+    for delay in RETRY_DELAYS:
+        try:
+            return download_once(file)
+        except Exception as exc:
+            if not _transient(exc):
+                raise
+            time.sleep(delay)
+    return download_once(file)
+
+
+def download_once(file):
     """Fetch the index or one profile file into DATA_DIR; the target only appears when complete."""
     if file in (config.INDEX_NAME, config.GLOBAL_INDEX):
         rel = file

@@ -9,7 +9,7 @@ import config
 import pipeline_worker as pw
 
 log = logging.getLogger("backfill")
-WORKERS = 6  # polite to a public server
+WORKERS = 4  # polite to a public server that refuses connections when pushed
 
 
 def select(lines, area, year):

@@ -69,9 +69,13 @@ def test_export_skips_unloaded_years_and_adds_counts(loaded, tmp_path):
     assert set(anomalies["arabian_sea"]["2022"]) <= {"rule", "forest"}
 
 
-def test_export_with_an_empty_database(tmp_path, monkeypatch):
+def test_export_with_an_empty_database_keeps_the_published_data(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DB_PATH", tmp_path / "argo.db")
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
-    export.export(tmp_path / "out")
-    assert json.loads((tmp_path / "out" / "stats.json").read_text())["_depths_dbar"]
+    out = tmp_path / "out"
+    out.mkdir()
+    (out / "stats.json").write_text("kept")
+    with pytest.raises(SystemExit):
+        export.export(out)
+    assert (out / "stats.json").read_text() == "kept"
     assert export.loaded_years() == []
