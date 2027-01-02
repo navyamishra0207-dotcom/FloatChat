@@ -1,16 +1,14 @@
 "use client";
-import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Chart } from "./Chart";
+import { Float } from "./Float";
+import { Check, Copy, Menu, Moon, Retry, Send, Sun } from "./Icons";
 import { Markdown } from "./Markdown";
-import type { Chart as ChartData, Intent } from "@/lib/types";
+import { Sidebar } from "./Sidebar";
+import { smallTalk } from "@/lib/chitchat";
+import { KEY, LEGACY_KEY, newConvo, newId, parseStore, serialise, titleOf, type Convo, type Msg } from "@/lib/history";
 
-type Msg = {
-  id: number; who: "you" | "bot"; text: string; chart?: ChartData | null; suggestions?: string[]; assumed?: string[];
-  narrated?: boolean; refused?: boolean; viaModel?: boolean; error?: boolean; retry?: string;
-};
 type Info = { years: string[]; areas: Record<string, string[]>; profiles: number; first: string | null; last: string | null };
-
-const STORE = "floatchat:v2";
 const MAX = 300;
 
 function starters(info: Info | null) {
@@ -24,127 +22,185 @@ function starters(info: Info | null) {
 }
 
 export default function Page() {
-  const [messages, setMessages] = useState<Msg[]>([]);
-  const [context, setContext] = useState<Intent | null>(null);
-  const [busy, setBusy] = useState(false);
+  const [convos, setConvos] = useState<Convo[]>([]);
+  const [activeId, setActiveId] = useState(() => newId());
+  const [busyId, setBusyId] = useState<string | null>(null);
+  const [ready, setReady] = useState(false);
   const [info, setInfo] = useState<Info | null>(null);
   const [text, setText] = useState("");
-  const [dark, setDark] = useState(false);
-  const input = useRef<HTMLInputElement>(null);
+  const [dark, setDark] = useState(true);
+  const [menu, setMenu] = useState(false);
+  const [copied, setCopied] = useState<number | null>(null);
+  const input = useRef<HTMLTextAreaElement>(null);
   const end = useRef<HTMLDivElement>(null);
-  const seq = useRef(1);
+  const scroller = useRef<HTMLDivElement>(null);
 
-  // restore the last conversation and theme, and load what data the site holds
+  const current = convos.find((c) => c.id === activeId) ?? null;
+  const messages = current?.messages ?? [];
+  const busy = busyId === activeId;
+  const empty = messages.length === 0;
+  const last = messages.at(-1);
+
+  // load saved chats (and the old single chat), the theme, and what data the site holds
   useEffect(() => {
-    try {
-      const saved = JSON.parse(localStorage.getItem(STORE) ?? "null");
-      if (saved?.messages?.length) { setMessages(saved.messages); setContext(saved.context ?? null); seq.current = Math.max(...saved.messages.map((m: Msg) => m.id)) + 1; }
-    } catch { /* ignore a damaged save */ }
-    setDark(document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+    try { setConvos(parseStore(localStorage.getItem(KEY), localStorage.getItem(LEGACY_KEY))); } catch { /* storage blocked */ }
+    setDark(document.documentElement.dataset.theme !== "light");
+    setReady(true);
     fetch("/api/chat").then((r) => (r.ok ? r.json() : null)).then(setInfo).catch(() => {});
   }, []);
   useEffect(() => {
-    try { localStorage.setItem(STORE, JSON.stringify({ messages: messages.slice(-30), context })); } catch { /* storage full or blocked */ }
+    if (!ready) return;
+    try { localStorage.setItem(KEY, serialise(convos)); } catch { /* storage full or blocked */ }
+  }, [convos, ready]);
+  useEffect(() => {
+    if (!messages.length) { scroller.current?.scrollTo({ top: 0 }); return; }
     end.current?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "end" });
-  }, [messages, context, busy]);
+  }, [messages.length, busy, activeId]);
+  useEffect(() => { document.title = current && current.title !== "New chat" ? `${current.title} · FloatChat` : "FloatChat"; }, [current]);
   // "/" jumps to the question box
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === "/" && document.activeElement?.tagName !== "INPUT") { e.preventDefault(); input.current?.focus(); } };
+    const onKey = (e: globalThis.KeyboardEvent) => {
+      const tag = document.activeElement?.tagName;
+      if (e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA") { e.preventDefault(); input.current?.focus(); }
+    };
     addEventListener("keydown", onKey);
     return () => removeEventListener("keydown", onKey);
   }, []);
+  // the box grows with what is typed, up to about six lines
+  useEffect(() => {
+    const el = input.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, 168)}px`;
+  }, [text]);
 
-  const ask = useCallback(async (question: string) => {
-    question = question.trim();
-    if (!question || busy) return;
+  const patch = (id: string, fn: (c: Convo) => Convo) => setConvos((all) => all.map((c) => (c.id === id ? fn(c) : c)));
+
+  const ask = useCallback(async (raw: string) => {
+    const question = raw.trim();
+    if (!question || busyId) return;
+    const id = activeId;
+    const now = Date.now();
+    const base = convos.find((c) => c.id === id) ?? newConvo(id, now);
+    const seqOf = (c: Convo) => Math.max(0, ...c.messages.map((m) => m.id)) + 1;
+    const add = (msg: Omit<Msg, "id">, extra: Partial<Convo> = {}) =>
+      setConvos((all) => {
+        const c = all.find((x) => x.id === id) ?? base;
+        const next = { ...c, ...extra, updated: Date.now(), messages: [...c.messages, { ...msg, id: seqOf(c) } as Msg] };
+        return all.some((x) => x.id === id) ? all.map((x) => (x.id === id ? next : x)) : [next, ...all];
+      });
     setText("");
-    setMessages((m) => [...m, { id: seq.current++, who: "you", text: question }]);
-    setBusy(true);
+    // a chat is named after its first real question, not after "hey"
+    add({ who: "you", text: question }, base.title === "New chat" && !smallTalk(question) ? { title: titleOf(question) } : {});
+    setBusyId(id);
     try {
-      const res = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question, context }) });
+      const res = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question, context: base.context }) });
       const body = await res.json().catch(() => ({}));
-      if (!res.ok) { setMessages((m) => [...m, { id: seq.current++, who: "bot", text: body.error ?? "Something went wrong.", error: true, retry: question }]); return; }
-      if (body.context) setContext(body.context);
-      setMessages((m) => [...m, { id: seq.current++, who: "bot", text: body.text, chart: body.chart, suggestions: body.suggestions, assumed: body.assumed, narrated: body.narrated, refused: body.refused, viaModel: body.understoodBy === "language model" }]);
+      if (!res.ok) { add({ who: "bot", text: body.error ?? "Something went wrong.", error: true, retry: question }); return; }
+      add({ who: "bot", text: body.text, chart: body.chart, suggestions: body.suggestions, assumed: body.assumed, narrated: body.narrated, refused: body.refused, viaModel: body.understoodBy === "language model" },
+        body.context ? { context: body.context } : {});
     } catch {
-      setMessages((m) => [...m, { id: seq.current++, who: "bot", text: "Could not reach the server.", error: true, retry: question }]);
+      add({ who: "bot", text: "Could not reach the server.", error: true, retry: question });
     } finally {
-      setBusy(false);
+      setBusyId(null);
       input.current?.focus();
     }
-  }, [busy, context]);
+  }, [busyId, activeId, convos]);
 
-  const submit = (e: FormEvent) => { e.preventDefault(); void ask(text); };
+  const submit = (e?: FormEvent) => { e?.preventDefault(); void ask(text); };
+  const onKey = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); submit(); }
+    else if (e.key === "ArrowUp" && !text && lastQuestion) { e.preventDefault(); setText(lastQuestion); }
+    else if (e.key === "Escape") setText("");
+  };
   const lastQuestion = [...messages].reverse().find((m) => m.who === "you")?.text;
+
+  const newChat = () => { setActiveId(newId()); setText(""); setMenu(false); input.current?.focus(); };
+  const select = (id: string) => { setActiveId(id); setMenu(false); input.current?.focus(); };
+  const remove = (id: string) => { setConvos((all) => all.filter((c) => c.id !== id)); if (id === activeId) setActiveId(newId()); };
   const toggleTheme = () => {
     const next = dark ? "light" : "dark";
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem("floatchat:theme", next); } catch { /* ignore */ }
     setDark(!dark);
   };
-  const reset = () => { setMessages([]); setContext(null); input.current?.focus(); };
-  const empty = messages.length === 0;
-  const last = messages.at(-1);
+  const copy = (m: Msg) => {
+    void navigator.clipboard?.writeText(m.text.replace(/\*\*/g, ""));
+    setCopied(m.id);
+    setTimeout(() => setCopied((c) => (c === m.id ? null : c)), 1600);
+  };
 
   return (
-    <div className="app">
-      <header>
-        <div className="brand"><span className="logo" aria-hidden>〰️</span><div><h1>FloatChat</h1><p>Argo float data · Arabian Sea &amp; Bay of Bengal</p></div></div>
-        <div className="tools">
-          {info && info.years.length > 0 && <span className="badge" title={`${info.profiles.toLocaleString("en-US")} profiles`}>{info.years[0]}–{info.years.at(-1)} · {info.profiles.toLocaleString("en-US")} profiles</span>}
-          <button type="button" onClick={toggleTheme} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} title="Theme">{dark ? "☀️" : "🌙"}</button>
-          {!empty && <button type="button" onClick={reset}>New chat</button>}
-        </div>
-      </header>
+    <div className="shell">
+      <Sidebar convos={convos} activeId={activeId} open={menu} dark={dark} busyId={busyId}
+        onNew={newChat} onSelect={select} onRename={(id, title) => patch(id, (c) => ({ ...c, title }))}
+        onDelete={remove} onClearAll={() => { setConvos([]); setActiveId(newId()); }} onTheme={toggleTheme} onClose={() => setMenu(false)} />
 
-      <main>
-        {empty && (
-          <section className="welcome" aria-label="Get started">
-            <h2>What would you like to know?</h2>
-            <p>Ask in your own words, or start from one of these. Follow-up questions remember what you were just looking at.</p>
-            <div className="cards">
-              {starters(info).map((g) => (
-                <div className="card" key={g.title}>
-                  <h3><span aria-hidden>{g.icon}</span> {g.title}</h3>
-                  {g.items.map((q) => <button key={q} type="button" className="prompt" onClick={() => ask(q)}>{q}</button>)}
+      <div className="main">
+        <div className="sea" aria-hidden><i /><i /><i /><b /><b /><b /><b /></div>
+        <header className="top">
+          <button type="button" className="icon-btn only-small" onClick={() => setMenu(true)} aria-label="Open menu"><Menu /></button>
+          <h1>{current && current.title !== "New chat" ? current.title : "FloatChat"}</h1>
+          <div className="top-right">
+            {info && info.years.length > 0 && <span className="badge" title={`${info.profiles.toLocaleString("en-US")} profiles`}>Argo · {info.years[0]}–{info.years.at(-1)} · {info.profiles.toLocaleString("en-US")} profiles</span>}
+            <button type="button" className="icon-btn only-wide" onClick={toggleTheme} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} title="Theme">{dark ? <Sun /> : <Moon />}</button>
+          </div>
+        </header>
+
+        <div className="scroller" ref={scroller}>
+          <div className="thread">
+            {empty && (
+              <section className="welcome" aria-label="Get started">
+                <Float size={84} className="bob" />
+                <h2>What would you like to know about the ocean?</h2>
+                <p>Ask in your own words about Argo float data in the Arabian Sea and the Bay of Bengal. Follow-up questions remember what you were just looking at.</p>
+                <div className="cards">
+                  {starters(info).map((g) => (
+                    <div className="card" key={g.title}>
+                      <h3><span aria-hidden>{g.icon}</span> {g.title}</h3>
+                      {g.items.map((q) => <button key={q} type="button" className="prompt" onClick={() => ask(q)}>{q}</button>)}
+                    </div>
+                  ))}
                 </div>
+              </section>
+            )}
+
+            <div className="log" aria-live="polite">
+              {messages.map((m) => (
+                <article key={m.id} className={`msg ${m.who}${m.error ? " error" : ""}`}>
+                  {m.who === "bot" && <span className="avatar" aria-hidden><Float size={22} /></span>}
+                  <div className="bubble">
+                    {m.assumed && m.assumed.length > 0 && <p className="assumed">Assumed: {m.assumed.join(" · ")}</p>}
+                    <Markdown text={m.text} lead={m.chart ? <Chart chart={m.chart} /> : null} />
+                    {m.who === "bot" && !m.error && (
+                      <footer>
+                        <span className="note">{m.refused ? "Not available" : m.narrated ? "Summary by a language model; every figure is checked against the data" : "Figures only"}{m.viaModel ? " · question interpreted by a language model" : ""}</span>
+                        <button type="button" className="link" onClick={() => copy(m)}>{copied === m.id ? <><Check />Copied</> : <><Copy />Copy</>}</button>
+                      </footer>
+                    )}
+                    {m.retry && <button type="button" className="chip" onClick={() => ask(m.retry!)}><Retry />Try again</button>}
+                  </div>
+                </article>
               ))}
-            </div>
-          </section>
-        )}
-
-        <div className="log" aria-live="polite">
-          {messages.map((m) => (
-            <article key={m.id} className={`msg ${m.who}${m.error ? " error" : ""}`}>
-              {m.assumed && m.assumed.length > 0 && <p className="assumed">Assumed: {m.assumed.join(" · ")}</p>}
-              <Markdown text={m.text} lead={m.chart ? <Chart chart={m.chart} /> : null} />
-              {m.who === "bot" && !m.error && (
-                <footer>
-                  <span className="note">{m.refused ? "Not available" : m.narrated ? "Summary by a language model; every figure is checked against the data" : "Figures only"}{m.viaModel ? " · question interpreted by a language model" : ""}</span>
-                  <button type="button" className="link" onClick={() => navigator.clipboard?.writeText(m.text.replace(/\*\*/g, ""))}>Copy</button>
-                </footer>
+              {busy && <div className="msg bot"><span className="avatar" aria-hidden><Float size={22} /></span><div className="bubble typing" role="status" aria-label="Looking at the data"><span /><span /><span /></div></div>}
+              {last?.who === "bot" && last.suggestions && !busy && (
+                <div className="chips" aria-label="Suggested follow-up questions">{last.suggestions.map((s) => <button key={s} type="button" className="chip" onClick={() => ask(s)}>{s}</button>)}</div>
               )}
-              {m.retry && <button type="button" className="chip" onClick={() => ask(m.retry!)}>Try again</button>}
-            </article>
-          ))}
-          {busy && <div className="msg bot typing" role="status" aria-label="Looking at the data"><span /><span /><span /></div>}
-          {last?.who === "bot" && last.suggestions && !busy && (
-            <div className="chips" aria-label="Suggested follow-up questions">{last.suggestions.map((s) => <button key={s} type="button" className="chip" onClick={() => ask(s)}>{s}</button>)}</div>
-          )}
-          <div ref={end} />
+              <div ref={end} />
+            </div>
+          </div>
         </div>
-      </main>
 
-      <form onSubmit={submit}>
-        <div className="field">
-          <input ref={input} value={text} maxLength={MAX} autoFocus autoComplete="off" placeholder="Ask about temperature, salinity or suspicious readings…" aria-label="Your question"
-            onChange={(e) => setText(e.target.value)}
-            onKeyDown={(e) => { if (e.key === "ArrowUp" && !text && lastQuestion) { e.preventDefault(); setText(lastQuestion); } if (e.key === "Escape") setText(""); }} />
-          {text.length >= 240 && <span className={`count${text.length >= MAX ? " full" : ""}`}>{text.length}/{MAX}</span>}
-        </div>
-        <button className="send" disabled={busy || !text.trim()}>{busy ? "…" : "Ask"}</button>
-        <p className="hint"><kbd>/</kbd> focus · <kbd>↑</kbd> last question · <kbd>Esc</kbd> clear</p>
-      </form>
+        <form className="composer" onSubmit={submit}>
+          <div className="box">
+            <textarea ref={input} rows={1} value={text} maxLength={MAX} autoFocus autoComplete="off" aria-label="Your question"
+              placeholder="Ask about the ocean data…" onChange={(e) => setText(e.target.value)} onKeyDown={onKey} />
+            {text.length >= 240 && <span className={`count${text.length >= MAX ? " full" : ""}`}>{text.length}/{MAX}</span>}
+            <button className="send" disabled={busyId !== null || !text.trim()} aria-label={busy ? "Answering" : "Send question"}>{busy ? <i className="spin" /> : <Send />}</button>
+          </div>
+          <p className="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line · <kbd>/</kbd> focus · <kbd>↑</kbd> last question</p>
+        </form>
+      </div>
     </div>
   );
 }
