@@ -1,4 +1,5 @@
 import { answer, suggestionsFor } from "@/lib/answer";
+import { smallTalk } from "@/lib/chitchat";
 import { data } from "@/lib/data";
 import { classify, hasKey, narrate } from "@/lib/llm";
 import { allow } from "@/lib/limit";
@@ -31,6 +32,12 @@ export async function POST(req: Request) {
   }
   if (!question) return Response.json({ error: "Ask a question." }, { status: 400 });
   if (question.length > MAX_QUESTION) return Response.json({ error: `Keep questions under ${MAX_QUESTION} characters.` }, { status: 400 });
+
+  const chat = smallTalk(question);
+  if (chat) { // greetings, thanks and the like: answered without touching the data or the language model
+    const starter: Intent = { topic: "stats", areas: [], years: [] };
+    return Response.json({ text: chat, narrated: false, refused: false, suggestions: suggestionsFor(starter, data), understoodBy: "patterns" });
+  }
 
   const loaded = loadedOf(data);
   let resolved: Resolved = parse(question, loaded, context);
